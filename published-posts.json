@@ -1,119 +1,127 @@
 {
-  "week": "2026-11-16/2026-11-22",
-  "generated_at": "2026-11-23T09:14:26",
+  "week": "2026-11-23/2026-11-29",
+  "generated_at": "2026-11-30T09:13:56",
   "note": "Seeded by lab_results_push.py from the pipeline's batch-week.json (attribution stamped at generation); permalinks filled from Zernio /posts.",
   "posts": [
     {
-      "day": "Tue 2026-11-17",
-      "ehn_topic": "Before a GLP-1 medicine: check why the weight came on, and protect your muscle",
-      "format": "report-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1820401863428891",
-          "posted_at": "2026-11-16T21:02:02.562Z"
-        },
-        "instagram": {
-          "kind": "single_image",
-          "url": "https://www.instagram.com/p/Df1WK_-gIfR/",
-          "posted_at": "2026-11-17T07:01:54.066Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpQQ1BmaUZwS0J4YV8taTdGelhqUFJB",
-          "posted_at": "2026-11-17T07:01:25.940Z"
-        }
-      }
-    },
-    {
-      "day": "Thu 2026-11-19",
-      "ehn_topic": "Normal on paper, low for you: why a folate result needs the right lens",
-      "format": "report-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1823030936499317",
-          "posted_at": "2026-11-18T21:02:27.194Z"
-        },
-        "instagram": {
-          "kind": "single_image",
-          "url": "https://www.instagram.com/p/Df6f8e1ih-y/",
-          "posted_at": "2026-11-19T07:03:20.567Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpCaXJjQUE0MGxWbnFEU2Z3bHh2NkR3",
-          "posted_at": "2026-11-19T07:03:01.674Z"
-        }
-      }
-    },
-    {
-      "day": "Sat 2026-11-21",
-      "ehn_topic": "Why I don't hand out fasting plans: for some women long fasts raise cortisol and slow the thyroid",
-      "format": "candid-photo-text",
-      "face_branded": true,
-      "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1825644049571339",
-          "posted_at": "2026-11-20T21:01:54.150Z"
-        },
-        "instagram": {
-          "kind": "single_image",
-          "url": "https://www.instagram.com/p/Df_pR6vClGv/",
-          "posted_at": "2026-11-21T07:01:14.385Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpOR3ZHTFk3ZGlybG8zcFVfX1N6VjhB",
-          "posted_at": "2026-11-21T07:00:47.664Z"
-        }
-      }
-    },
-    {
-      "day": "Sun 2026-11-22",
-      "ehn_topic": "End the year with answers, not another guess: what a first consult gives you",
+      "day": "Thu 2026-11-26",
+      "ehn_topic": "I'm fine, but I don't feel fine: which one sounds like you right now?",
       "format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
-        "type": "format_pattern",
-        "source": "pivot_library"
+        "type": "archetype",
+        "source": "brief_6",
+        "modelled_on": "natkringoudis",
+        "score": 4.6
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1826939656108445",
-          "posted_at": "2026-11-21T21:00:47.263Z"
+          "url": "https://www.facebook.com/635237239872498_1831901478945596",
+          "posted_at": "2026-11-25T21:00:59.938Z"
         },
         "instagram": {
           "kind": "carousel_4_slides",
-          "url": "https://www.instagram.com/p/DgCOXEpjJcn/",
-          "posted_at": "2026-11-22T07:03:41.355Z"
+          "url": "https://www.instagram.com/p/DgMhZm2l_xW/",
+          "posted_at": "2026-11-26T07:02:19.090Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpRdk1FRlNodnFnNEtpRUU0WHBHRDJB",
-          "posted_at": "2026-11-22T07:02:46.764Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpzZnVaUmloWG85S3diaU92UzRwM3ZB",
+          "posted_at": "2026-11-26T07:01:31.977Z"
         }
       }
     },
     {
-      "day": "Mon 2026-11-16",
-      "ehn_topic": "A 'normal' B12 can still be too low for your brain (homocysteine, active B12 vs serum B12)",
+      "day": "Fri 2026-11-27",
+      "ehn_topic": "Can't just let it go? When a stuck thought is a brain pattern, not stubbornness",
+      "format": "charcoal-card",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_1",
+        "modelled_on": "drdanielamen",
+        "score": 46.98
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1833220182147059",
+          "posted_at": "2026-11-26T21:00:58.605Z"
+        },
+        "instagram": {
+          "kind": "carousel_4_slides",
+          "url": "https://www.instagram.com/p/DgPGK-QjBrE/",
+          "posted_at": "2026-11-27T07:02:08.467Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDotaHpOQjFLZDJpSW02Vko3RENHSUtR",
+          "posted_at": "2026-11-27T07:01:33.958Z"
+        }
+      }
+    },
+    {
+      "day": "Sat 2026-11-28",
+      "ehn_topic": "The January crash: why so many people fall apart the moment the year stops",
+      "format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_8",
+        "modelled_on": "doctorwillcole",
+        "score": 3.72
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1834480298687714",
+          "posted_at": "2026-11-27T21:01:27.801Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DgRrEsdCBuI/",
+          "posted_at": "2026-11-28T07:03:04.726Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpMYl9QcUVfb2ZvaVFHUXBZN3dySXBB",
+          "posted_at": "2026-11-28T07:02:46.291Z"
+        }
+      }
+    },
+    {
+      "day": "Sun 2026-11-29",
+      "ehn_topic": "The best health plan is the one that fits your actual week",
+      "format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_7",
+        "modelled_on": "naturalhealthmedicine",
+        "score": 6.0
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1835656978570046",
+          "posted_at": "2026-11-28T21:01:19.546Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DgUP1oniGML/",
+          "posted_at": "2026-11-29T07:02:49.247Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp1NzFwNDNxSTVvemMxRFRkN2ktTFN3",
+          "posted_at": "2026-11-29T07:02:31.678Z"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-11-23",
+      "ehn_topic": "Strength training may slow how fast your brain ages, and you don't have to lift heavy",
       "format": "video",
       "face_branded": null,
       "lab_attribution": {
@@ -123,13 +131,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1137822235829560",
-          "posted_at": "2026-11-15T21:01:52.203Z"
+          "url": "https://www.facebook.com/watch/?v=3691041091036643",
+          "posted_at": "2026-11-22T21:01:39.287Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DfyxXpfCgII/",
-          "posted_at": "2026-11-16T07:02:15.570Z"
+          "url": "https://www.instagram.com/reel/DgEzHjCmdFd/",
+          "posted_at": "2026-11-23T07:03:44.494Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -139,8 +147,8 @@
       }
     },
     {
-      "day": "Fri 2026-11-20",
-      "ehn_topic": "Your night has two halves: cooling and deep sleep early, REM late, so you need the full hours for both",
+      "day": "Wed 2026-11-25",
+      "ehn_topic": "My TruAge result: pace of ageing 0.8, biological age 54, and why the two numbers mean different things",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -150,13 +158,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1790386018859305",
-          "posted_at": "2026-11-19T21:02:11.340Z"
+          "url": null,
+          "posted_at": null
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/Df9E7sTAMMn/",
-          "posted_at": "2026-11-20T07:05:33.893Z"
+          "url": null,
+          "posted_at": null
         },
         "googlebusiness": {
           "kind": "video",
@@ -166,8 +174,8 @@
       }
     },
     {
-      "day": "Wed 2026-11-18",
-      "ehn_topic": "Testing cortisol isn't the whole story: it's what you metabolise (DUTCH adrenal test)",
+      "day": "Tue 2026-11-24",
+      "ehn_topic": "Why I rarely test the MTHFR gene in clinic, and why B12, folate and homocysteine tell us more",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -177,13 +185,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1420746280047932",
-          "posted_at": "2026-11-17T21:00:57.394Z"
+          "url": "https://www.facebook.com/watch/?v=1148523997650197",
+          "posted_at": "2026-11-24T00:31:45.263Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/Df366JFHOK_/",
-          "posted_at": "2026-11-18T07:01:42.976Z"
+          "url": "https://www.instagram.com/reel/DgHXwT9E7Mj/",
+          "posted_at": "2026-11-24T07:02:33.470Z"
         },
         "googlebusiness": {
           "kind": "video",
