@@ -1,4 +1,5 @@
-// Weekly email to Maria (Natural Health Medicine): every post she made in the last 7 days
+// Weekly email to Maria (Natural Health Medicine): every post she made in the last full week
+// (Monday–Sunday before the most recent Monday data refresh, Adelaide dates)
 // on Instagram and Facebook, newest first, with the same columns as the dashboard table
 // (outlier score = engagement ÷ that account's median engagement).
 //
@@ -6,7 +7,7 @@
 //   node maria-summary.mjs             sends the email (needs GMAIL_SMTP_USER, GMAIL_SMTP_APP_PASSWORD, SUMMARY_TO)
 // Addresses live in env / GitHub secrets only — this repo is public.
 //
-// Scoring, mapping, dedupe and the 7-day window mirror index.html — keep them in sync.
+// Scoring, mapping and dedupe mirror index.html — keep them in sync.
 import Papa from 'papaparse';
 import nodemailer from 'nodemailer';
 import { writeFileSync } from 'node:fs';
@@ -21,10 +22,19 @@ const CSV_URLS = [
 const eng = r => (+r.likes || 0) + (+r.comments || 0) + (+r.shares || 0);
 const median = a => { if (!a.length) return 0; const s = a.slice().sort((x, y) => x - y); return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2; };
 const tierOf = s => s >= 4 ? 'breakout' : s >= 2 ? 'replicable' : s >= 1.3 ? 'working' : 'normal';
-const daysSincePost = t => t ? Math.floor((new Date() - new Date(t)) / 86400000) : null;
-const mapIG = r => ({ platform: 'instagram', account: r.ownerUsername || '', caption: (r.caption || '').slice(0, 200), url: r.url || '', timestamp: (r.timestamp || '').slice(0, 10), likes: +r.likesCount || 0, comments: +r.commentsCount || 0, shares: 0, views: +r.videoViewCount || 0 });
+// Dates: the scrape refreshes once a week (Sunday night → Monday), so the email covers the Mon–Sun week
+// before the most recent Monday, not "7 days before today". All dates are Adelaide dates (YYYY-MM-DD).
+const adl = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Australia/Adelaide' });
+const addDays = (ymd, k) => new Date(Date.parse(ymd + 'T00:00:00Z') + k * 86400000).toISOString().slice(0, 10);
+function lastFullWeek() {
+  const today = adl(Date.now());
+  const lastMonday = addDays(today, -((new Date(today + 'T00:00:00Z').getUTCDay() + 6) % 7));
+  return { start: addDays(lastMonday, -7), end: addDays(lastMonday, -1) };
+}
+const mapIG = r => ({ platform: 'instagram', account: r.ownerUsername || '', caption: (r.caption || '').slice(0, 200), url: r.url || '', timestamp: (r.timestamp || '').slice(0, 10), at: r.timestamp || '', likes: +r.likesCount || 0, comments: +r.commentsCount || 0, shares: 0, views: +r.videoViewCount || 0 });
+function fbAt(r) { if (r.time && /^\d{4}-\d{2}-\d{2}/.test(r.time)) return r.time; const ts = String(r.timestamp || ''); if (/^\d{10}$/.test(ts)) return new Date(+ts * 1000).toISOString(); if (/^\d{13}$/.test(ts)) return new Date(+ts).toISOString(); return ''; }
 function fbDate(r) { if (r.time && /^\d{4}-\d{2}-\d{2}/.test(r.time)) return r.time.slice(0, 10); const ts = String(r.timestamp || ''); if (/^\d{10}$/.test(ts)) return new Date(+ts * 1000).toISOString().slice(0, 10); if (/^\d{13}$/.test(ts)) return new Date(+ts).toISOString().slice(0, 10); return ts.slice(0, 10); }
-const mapFB = r => ({ platform: 'facebook', account: r.pageName || '', caption: (r.text || '').slice(0, 200), url: r.url || '', timestamp: fbDate(r), likes: +r.likes || 0, comments: +r.comments || 0, shares: +r.shares || 0, views: +r.viewsCount || 0 });
+const mapFB = r => ({ platform: 'facebook', account: r.pageName || '', caption: (r.text || '').slice(0, 200), url: r.url || '', timestamp: fbDate(r), at: fbAt(r), likes: +r.likes || 0, comments: +r.comments || 0, shares: +r.shares || 0, views: +r.viewsCount || 0 });
 const mapRow = r => 'ownerUsername' in r ? mapIG(r) : 'pageName' in r ? mapFB(r) : null;
 function dedupe(rows) { const seen = new Map(); rows.forEach(r => { const k = (r.url || '').trim() || (r.account + '|' + r.caption + '|' + r.timestamp); const c = seen.get(k); if (!c || eng(r) > eng(c)) seen.set(k, r); }); return [...seen.values()]; }
 
@@ -45,8 +55,8 @@ const num = x => { x = +x || 0; return x >= 1e6 ? (x / 1e6).toFixed(1) + 'M' : x
 const PILL = { breakout: ['#C2185B', '#FFE3EC', '#F8B4CB'], replicable: ['#C75000', '#FFEEDD', '#FFC999'], working: ['#8A6D00', '#FFF6D6', '#F0DC8C'], normal: ['#555', '#F2F2F2', '#DDD'] };
 const dmy = iso => iso ? iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4) : '';
 
-function buildEmail(posts) {
-  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Australia/Adelaide' }); // YYYY-MM-DD in Adelaide
+function buildEmail(posts, week) {
+  const range = `${dmy(week.start)} – ${dmy(week.end)}`;
   const rows = posts.map(p => {
     const [fg, bg, bd] = PILL[p._tier];
     return `<tr>
@@ -57,20 +67,20 @@ function buildEmail(posts) {
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right">${num(p.likes)}</td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right">${num(p.comments)}</td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right;font-weight:bold">${num(p._eng)}</td>
-      <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right;white-space:nowrap">${dmy(p.timestamp)}</td>
+      <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right;white-space:nowrap">${dmy(p._day)}</td>
     </tr>`;
   }).join('');
 
   const summary = posts.length
-    ? `<p>Here's everything you posted in the last 7 days: <b>${posts.length}</b> post${posts.length === 1 ? '' : 's'} across Instagram and Facebook, newest first.</p>`
-    : `<p>No new posts from your Instagram or Facebook were picked up in the last 7 days.</p>`;
+    ? `<p>Here's everything you posted from Monday ${dmy(week.start)} to Sunday ${dmy(week.end)}: <b>${posts.length}</b> post${posts.length === 1 ? '' : 's'} across Instagram and Facebook, newest first.</p>`
+    : `<p>No new posts from your Instagram or Facebook were picked up for Monday ${dmy(week.start)} to Sunday ${dmy(week.end)}.</p>`;
 
   const html = `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#f6f6f6;font-family:Arial,Helvetica,sans-serif;color:#222">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
   <table role="presentation" width="760" cellpadding="0" cellspacing="0" style="max-width:760px;background:#fff;border-radius:8px">
     <tr><td style="padding:24px 24px 8px">
-      <h2 style="margin:0 0 4px;font-size:20px">Your posts: last 7 days</h2>
-      <div style="color:#888;font-size:13px">Natural Health Medicine · week to ${dmy(today)}</div>
+      <h2 style="margin:0 0 4px;font-size:20px">Your posts: ${range}</h2>
+      <div style="color:#888;font-size:13px">Natural Health Medicine · Instagram and Facebook</div>
     </td></tr>
     <tr><td style="padding:8px 24px;font-size:14px;line-height:1.5">
       <p>Hi Maria,</p>
@@ -85,7 +95,7 @@ function buildEmail(posts) {
     </td></tr>
   </table></td></tr></table></body></html>`;
 
-  return { subject: `Your posts: week to ${dmy(today)}`, html };
+  return { subject: `Your posts: ${range}`, html };
 }
 
 async function main() {
@@ -99,10 +109,16 @@ async function main() {
     r._score = r._eng / (median(byAcct[r.account]) || 1);
     r._tier = tierOf(r._score);
   }
-  const posts = mine.filter(r => { const d = daysSincePost(r.timestamp); return d !== null && d <= 7; })
-    .sort((a, b) => (b.timestamp || '').localeCompare(a.timestamp || ''));
+  const week = lastFullWeek();
+  // Guard: if the weekly refresh hasn't landed, the newest post anywhere will be well before the week's end.
+  // Fail (GitHub emails the repo owner) rather than send Maria an incomplete week.
+  const newest = all.map(r => r.at).filter(Boolean).map(adl).sort().at(-1) || '';
+  if (newest < addDays(week.end, -2)) throw new Error(`Data looks stale: newest post ${newest}, week ends ${week.end}. Not sending.`);
+  mine.forEach(r => { r._day = r.at ? adl(r.at) : ''; });
+  const posts = mine.filter(r => r._day >= week.start && r._day <= week.end)
+    .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
 
-  const { subject, html } = buildEmail(posts);
+  const { subject, html } = buildEmail(posts, week);
   if (process.argv.includes('--preview')) {
     writeFileSync('maria-summary-preview.html', html);
     console.log(`Preview written: maria-summary-preview.html — ${posts.length} posts. Subject: ${subject}`);
