@@ -1,0 +1,33 @@
+name: Weekly summary email (Natural Health Medicine)
+
+# Monday 04:30 UTC = 3:00pm Adelaide in summer (ACDT), 2:00pm in winter (ACST).
+# Runs after the Sunday-night Apify refresh. Addresses and Gmail login are repo secrets.
+on:
+  schedule:
+    - cron: '30 4 * * 1'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Send to the test address (SUMMARY_TEST_TO) instead of the real recipient'
+        type: boolean
+        default: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Build and send the summary
+        env:
+          GMAIL_SMTP_USER: ${{ secrets.GMAIL_SMTP_USER }}
+          GMAIL_SMTP_APP_PASSWORD: ${{ secrets.GMAIL_SMTP_APP_PASSWORD }}
+          SUMMARY_TO: ${{ (github.event_name == 'workflow_dispatch' && inputs.test) && secrets.SUMMARY_TEST_TO || secrets.MARIA_SUMMARY_TO }}
+        run: node maria-summary.mjs
