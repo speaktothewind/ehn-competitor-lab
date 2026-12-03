@@ -11,7 +11,6 @@ import nodemailer from 'nodemailer';
 import { writeFileSync } from 'node:fs';
 
 const ACCOUNTS = ['natural_health_medicine', 'naturalhealthmedicine']; // IG, FB
-const DASHBOARD = 'https://speaktothewind.github.io/ehn-competitor-lab/';
 const CSV_URLS = [
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vSrxfB_2zHHAthnBrGiyTvHp0Rg-zQ3lYCZZ02lO4cNtuDyk32B54IWCpUrNkMpRyJfA7ehXz8hpeG2/pub?output=csv',
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vSrLbTQLJGNH9YAe2Cc3YAf_rfi0vylFGb7a00RwQVdimRO9J0vC7G3YvEoSRv_b-RDww_uk-Hvwudh/pub?output=csv',
@@ -79,7 +78,6 @@ function buildEmail(posts, medians) {
       ${rows}</table></td></tr>` : ''}
     <tr><td style="padding:8px 24px 24px;font-size:12.5px;line-height:1.5;color:#666">
       <p><b>How to read the score:</b> each post's likes + comments + shares, divided by your usual (median) for that account. 1× is a normal post for you. 2× means double your usual. 4× or more is a breakout. Your usual right now: Instagram ${Math.round(medians.instagram ?? 0)}, Facebook ${Math.round(medians.facebook ?? 0)}.</p>
-      <p>See everything on the dashboard: <a href="${DASHBOARD}" style="color:#E65100">${DASHBOARD}</a> (search "natural" and click both cards).</p>
       <p>Rohan</p>
     </td></tr>
   </table></td></tr></table></body></html>`;
