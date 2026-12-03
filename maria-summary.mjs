@@ -31,10 +31,10 @@ function lastFullWeek() {
   const lastMonday = addDays(today, -((new Date(today + 'T00:00:00Z').getUTCDay() + 6) % 7));
   return { start: addDays(lastMonday, -7), end: addDays(lastMonday, -1) };
 }
-const mapIG = r => ({ platform: 'instagram', account: r.ownerUsername || '', caption: (r.caption || '').slice(0, 200), url: r.url || '', timestamp: (r.timestamp || '').slice(0, 10), at: r.timestamp || '', likes: +r.likesCount || 0, comments: +r.commentsCount || 0, shares: 0, views: +r.videoViewCount || 0 });
+const mapIG = r => ({ platform: 'instagram', account: r.ownerUsername || '', caption: (r.caption || '').slice(0, 200), url: r.url || '', timestamp: (r.timestamp || '').slice(0, 10), at: r.timestamp || '', likes: +r.likesCount || 0, comments: +r.commentsCount || 0, shares: 0 });
 function fbAt(r) { if (r.time && /^\d{4}-\d{2}-\d{2}/.test(r.time)) return r.time; const ts = String(r.timestamp || ''); if (/^\d{10}$/.test(ts)) return new Date(+ts * 1000).toISOString(); if (/^\d{13}$/.test(ts)) return new Date(+ts).toISOString(); return ''; }
 function fbDate(r) { if (r.time && /^\d{4}-\d{2}-\d{2}/.test(r.time)) return r.time.slice(0, 10); const ts = String(r.timestamp || ''); if (/^\d{10}$/.test(ts)) return new Date(+ts * 1000).toISOString().slice(0, 10); if (/^\d{13}$/.test(ts)) return new Date(+ts).toISOString().slice(0, 10); return ts.slice(0, 10); }
-const mapFB = r => ({ platform: 'facebook', account: r.pageName || '', caption: (r.text || '').slice(0, 200), url: r.url || '', timestamp: fbDate(r), at: fbAt(r), likes: +r.likes || 0, comments: +r.comments || 0, shares: +r.shares || 0, views: +r.viewsCount || 0 });
+const mapFB = r => ({ platform: 'facebook', account: r.pageName || '', caption: (r.text || '').slice(0, 200), url: r.url || '', timestamp: fbDate(r), at: fbAt(r), likes: +r.likes || 0, comments: +r.comments || 0, shares: +r.shares || 0 });
 const mapRow = r => 'ownerUsername' in r ? mapIG(r) : 'pageName' in r ? mapFB(r) : null;
 function dedupe(rows) { const seen = new Map(); rows.forEach(r => { const k = (r.url || '').trim() || (r.account + '|' + r.caption + '|' + r.timestamp); const c = seen.get(k); if (!c || eng(r) > eng(c)) seen.set(k, r); }); return [...seen.values()]; }
 
@@ -55,7 +55,7 @@ const num = x => { x = +x || 0; return x >= 1e6 ? (x / 1e6).toFixed(1) + 'M' : x
 const PILL = { breakout: ['#C2185B', '#FFE3EC', '#F8B4CB'], replicable: ['#C75000', '#FFEEDD', '#FFC999'], working: ['#8A6D00', '#FFF6D6', '#F0DC8C'], normal: ['#555', '#F2F2F2', '#DDD'] };
 const dmy = iso => iso ? iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4) : '';
 
-function buildEmail(posts, week) {
+function buildEmail(posts, week, correction) {
   const range = `${dmy(week.start)} – ${dmy(week.end)}`;
   const rows = posts.map(p => {
     const [fg, bg, bd] = PILL[p._tier];
@@ -63,7 +63,6 @@ function buildEmail(posts, week) {
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;white-space:nowrap"><span style="display:inline-block;min-width:44px;text-align:center;padding:3px 8px;border-radius:12px;font-size:12px;font-weight:bold;color:${fg};background:${bg};border:1px solid ${bd}">${p._score.toFixed(1)}×</span></td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px">${esc(Array.from(p.caption).slice(0, 110).join('') || '(no caption)')}${Array.from(p.caption).length > 110 ? '…' : ''}<br><a href="${esc(p.url)}" style="color:#E65100;font-size:12px">View post</a></td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;white-space:nowrap">${p.platform === 'instagram' ? 'Instagram' : 'Facebook'}</td>
-      <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right;color:${p.views ? '#222' : '#aaa'}">${p.views ? num(p.views) : '-'}</td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right">${num(p.likes)}</td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right">${num(p.comments)}</td>
       <td style="padding:10px 6px;border-bottom:1px solid #eee;font-size:13px;text-align:right;font-weight:bold">${num(p._eng)}</td>
@@ -83,11 +82,12 @@ function buildEmail(posts, week) {
       <div style="color:#888;font-size:13px">Natural Health Medicine · Instagram and Facebook</div>
     </td></tr>
     <tr><td style="padding:8px 24px;font-size:14px;line-height:1.5">
+      ${correction ? '<p style="background:#FFF6D6;border:1px solid #F0DC8C;border-radius:6px;padding:10px 12px"><b>Correction:</b> this replaces the email I sent earlier, which missed some of your posts.</p>' : ''}
       <p>Hi Maria,</p>
       ${summary}
     </td></tr>
     ${posts.length ? `<tr><td style="padding:0 16px 8px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-      <tr><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Outlier</th><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Hook / caption</th><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Platform</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Views</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Likes</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Comments</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Eng</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Posted</th></tr>
+      <tr><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Outlier</th><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Hook / caption</th><th align="left" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Platform</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Likes</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Comments</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Eng</th><th align="right" style="padding:8px 6px;font-size:10.5px;color:#888;text-transform:uppercase;white-space:nowrap">Posted</th></tr>
       ${rows}</table></td></tr>` : ''}
     <tr><td style="padding:8px 24px 24px;font-size:12.5px;line-height:1.5;color:#666">
       <p><b>Outlier</b> = the post's engagement divided by your usual (median) engagement on that account. 1× is a normal post for you; 2× is double. <b>Eng</b> = likes + comments + shares.</p>
@@ -95,7 +95,7 @@ function buildEmail(posts, week) {
     </td></tr>
   </table></td></tr></table></body></html>`;
 
-  return { subject: `Your posts: ${range}`, html };
+  return { subject: `${correction ? 'Correction: ' : ''}Your posts: ${range}`, html };
 }
 
 async function main() {
@@ -118,7 +118,7 @@ async function main() {
   const posts = mine.filter(r => r._day >= week.start && r._day <= week.end)
     .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
 
-  const { subject, html } = buildEmail(posts, week);
+  const { subject, html } = buildEmail(posts, week, process.env.SUMMARY_CORRECTION === 'true');
   if (process.argv.includes('--preview')) {
     writeFileSync('maria-summary-preview.html', html);
     console.log(`Preview written: maria-summary-preview.html — ${posts.length} posts. Subject: ${subject}`);

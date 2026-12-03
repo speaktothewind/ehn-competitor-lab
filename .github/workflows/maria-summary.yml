@@ -11,6 +11,10 @@ on:
         description: 'Send to the test address (SUMMARY_TEST_TO) instead of the real recipient'
         type: boolean
         default: true
+      correction:
+        description: 'Label the email as a correction of an earlier send'
+        type: boolean
+        default: false
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -30,4 +34,5 @@ jobs:
           GMAIL_SMTP_USER: ${{ secrets.GMAIL_SMTP_USER }}
           GMAIL_SMTP_APP_PASSWORD: ${{ secrets.GMAIL_SMTP_APP_PASSWORD }}
           SUMMARY_TO: ${{ (github.event_name == 'workflow_dispatch' && inputs.test) && secrets.SUMMARY_TEST_TO || secrets.MARIA_SUMMARY_TO }}
+          SUMMARY_CORRECTION: ${{ github.event_name == 'workflow_dispatch' && inputs.correction }}
         run: node maria-summary.mjs
