@@ -1,0 +1,204 @@
+{
+  "week": "2026-11-23/2026-11-29",
+  "generated_at": "2026-11-30T09:13:56",
+  "note": "Seeded by lab_results_push.py from the pipeline's batch-week.json (attribution stamped at generation); permalinks filled from Zernio /posts.",
+  "posts": [
+    {
+      "day": "Thu 2026-11-26",
+      "ehn_topic": "I'm fine, but I don't feel fine: which one sounds like you right now?",
+      "format": "charcoal-card",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_6",
+        "modelled_on": "natkringoudis",
+        "score": 4.6
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1831901478945596",
+          "posted_at": "2026-11-25T21:00:59.938Z"
+        },
+        "instagram": {
+          "kind": "carousel_4_slides",
+          "url": "https://www.instagram.com/p/DgMhZm2l_xW/",
+          "posted_at": "2026-11-26T07:02:19.090Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpzZnVaUmloWG85S3diaU92UzRwM3ZB",
+          "posted_at": "2026-11-26T07:01:31.977Z"
+        }
+      }
+    },
+    {
+      "day": "Fri 2026-11-27",
+      "ehn_topic": "Can't just let it go? When a stuck thought is a brain pattern, not stubbornness",
+      "format": "charcoal-card",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_1",
+        "modelled_on": "drdanielamen",
+        "score": 46.98
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1833220182147059",
+          "posted_at": "2026-11-26T21:00:58.605Z"
+        },
+        "instagram": {
+          "kind": "carousel_4_slides",
+          "url": "https://www.instagram.com/p/DgPGK-QjBrE/",
+          "posted_at": "2026-11-27T07:02:08.467Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDotaHpOQjFLZDJpSW02Vko3RENHSUtR",
+          "posted_at": "2026-11-27T07:01:33.958Z"
+        }
+      }
+    },
+    {
+      "day": "Sat 2026-11-28",
+      "ehn_topic": "The January crash: why so many people fall apart the moment the year stops",
+      "format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_8",
+        "modelled_on": "doctorwillcole",
+        "score": 3.72
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1834480298687714",
+          "posted_at": "2026-11-27T21:01:27.801Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DgRrEsdCBuI/",
+          "posted_at": "2026-11-28T07:03:04.726Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpMYl9QcUVfb2ZvaVFHUXBZN3dySXBB",
+          "posted_at": "2026-11-28T07:02:46.291Z"
+        }
+      }
+    },
+    {
+      "day": "Sun 2026-11-29",
+      "ehn_topic": "The best health plan is the one that fits your actual week",
+      "format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_7",
+        "modelled_on": "naturalhealthmedicine",
+        "score": 6.0
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1835656978570046",
+          "posted_at": "2026-11-28T21:01:19.546Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DgUP1oniGML/",
+          "posted_at": "2026-11-29T07:02:49.247Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp1NzFwNDNxSTVvemMxRFRkN2ktTFN3",
+          "posted_at": "2026-11-29T07:02:31.678Z"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-11-23",
+      "ehn_topic": "Strength training may slow how fast your brain ages, and you don't have to lift heavy",
+      "format": "video",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "video_post"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "video",
+          "url": "https://www.facebook.com/watch/?v=3691041091036643",
+          "posted_at": "2026-11-22T21:01:39.287Z"
+        },
+        "instagram": {
+          "kind": "video",
+          "url": "https://www.instagram.com/reel/DgEzHjCmdFd/",
+          "posted_at": "2026-11-23T07:03:44.494Z"
+        },
+        "googlebusiness": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        }
+      }
+    },
+    {
+      "day": "Wed 2026-11-25",
+      "ehn_topic": "My TruAge result: pace of ageing 0.8, biological age 54, and why the two numbers mean different things",
+      "format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "talking_post"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        },
+        "instagram": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        },
+        "googlebusiness": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        }
+      }
+    },
+    {
+      "day": "Tue 2026-11-24",
+      "ehn_topic": "Why I rarely test the MTHFR gene in clinic, and why B12, folate and homocysteine tell us more",
+      "format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "talking_post"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "video",
+          "url": "https://www.facebook.com/watch/?v=1148523997650197",
+          "posted_at": "2026-11-24T00:31:45.263Z"
+        },
+        "instagram": {
+          "kind": "video",
+          "url": "https://www.instagram.com/reel/DgHXwT9E7Mj/",
+          "posted_at": "2026-11-24T07:02:33.470Z"
+        },
+        "googlebusiness": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        }
+      }
+    }
+  ]
+}

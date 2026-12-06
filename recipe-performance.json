@@ -1,16 +1,60 @@
 {
-  "week": "2026-11-16/2026-11-22",
-  "measurement_date": "2026-11-30",
+  "week": "2026-11-23/2026-11-29",
+  "measurement_date": "2026-12-07",
   "note": "Engagement from Zernio native /analytics (current cumulative) at the snapshot date. GBP excluded by Zernio /analytics. Compare on engagementRate, not raw counts \u2014 baseline weeks are older. Tiny sample: directional only.",
   "results": [
     {
-      "day": "Tue 2026-11-17",
-      "ehn_topic": "Before a GLP-1 medicine: check why the weight came on, and protect your muscle",
-      "winning_format": "report-card",
+      "day": "Thu 2026-11-26",
+      "ehn_topic": "I'm fine, but I don't feel fine: which one sounds like you right now?",
+      "winning_format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
+        "type": "archetype",
+        "source": "brief_6",
+        "modelled_on": "natkringoudis",
+        "score": 4.6
+      },
+      "engagement": {
+        "facebook": {
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "total": 1,
+          "url": "https://www.facebook.com/1587872033348543/posts/1831901478945596",
+          "days_post_publish": 11,
+          "saves": 0,
+          "reach": 73,
+          "impressions": 102,
+          "engagementRate": 0.98
+        },
+        "instagram": {
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "total": 1,
+          "url": "https://www.instagram.com/p/DgMhZm2l_xW/",
+          "days_post_publish": 11,
+          "saves": 0,
+          "reach": 54,
+          "impressions": 143,
+          "engagementRate": 0.7
+        },
+        "googlebusiness": {
+          "views": null,
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpzZnVaUmloWG85S3diaU92UzRwM3ZB"
+        }
+      }
+    },
+    {
+      "day": "Fri 2026-11-27",
+      "ehn_topic": "Can't just let it go? When a stuck thought is a brain pattern, not stubbornness",
+      "winning_format": "charcoal-card",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_1",
+        "modelled_on": "drdanielamen",
+        "score": 46.98
       },
       "engagement": {
         "facebook": {
@@ -18,154 +62,118 @@
           "comments": 0,
           "shares": 0,
           "total": 3,
-          "url": "https://www.facebook.com/1587872033348543/posts/1820401863428891",
-          "days_post_publish": 13,
+          "url": "https://www.facebook.com/1587872033348543/posts/1833220182147059",
+          "days_post_publish": 10,
           "saves": 0,
-          "reach": 102,
-          "impressions": 153,
-          "engagementRate": 1.96
+          "reach": 84,
+          "impressions": 146,
+          "engagementRate": 2.05
         },
         "instagram": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/p/Df1WK_-gIfR/",
-          "days_post_publish": 13,
-          "saves": 0,
-          "reach": 55,
-          "impressions": 83,
-          "engagementRate": 0
-        },
-        "googlebusiness": {
-          "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpQQ1BmaUZwS0J4YV8taTdGelhqUFJB"
-        }
-      }
-    },
-    {
-      "day": "Thu 2026-11-19",
-      "ehn_topic": "Normal on paper, low for you: why a folate result needs the right lens",
-      "winning_format": "report-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
-      },
-      "engagement": {
-        "facebook": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.facebook.com/1587872033348543/posts/1823030936499317",
-          "days_post_publish": 11,
-          "saves": 0,
-          "reach": 74,
-          "impressions": 111,
-          "engagementRate": 0
-        },
-        "instagram": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/p/Df6f8e1ih-y/",
-          "days_post_publish": 11,
-          "saves": 0,
-          "reach": 45,
-          "impressions": 61,
-          "engagementRate": 0
-        },
-        "googlebusiness": {
-          "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpCaXJjQUE0MGxWbnFEU2Z3bHh2NkR3"
-        }
-      }
-    },
-    {
-      "day": "Sat 2026-11-21",
-      "ehn_topic": "Why I don't hand out fasting plans: for some women long fasts raise cortisol and slow the thyroid",
-      "winning_format": "candid-photo-text",
-      "face_branded": true,
-      "lab_attribution": {
-        "type": "format_pattern",
-        "source": "visual_test"
-      },
-      "engagement": {
-        "facebook": {
-          "likes": 8,
-          "comments": 3,
-          "shares": 0,
-          "total": 11,
-          "url": "https://www.facebook.com/1587872033348543/posts/1825644049571339",
-          "days_post_publish": 9,
-          "saves": 0,
-          "reach": 249,
-          "impressions": 378,
-          "engagementRate": 2.91
-        },
-        "instagram": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0,
           "shares": 1,
-          "total": 3,
-          "url": "https://www.instagram.com/p/Df_pR6vClGv/",
-          "days_post_publish": 9,
+          "total": 4,
+          "url": "https://www.instagram.com/p/DgPGK-QjBrE/",
+          "days_post_publish": 10,
           "saves": 0,
-          "reach": 137,
-          "impressions": 221,
-          "engagementRate": 1.36
+          "reach": 46,
+          "impressions": 107,
+          "engagementRate": 3.74
         },
         "googlebusiness": {
           "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpOR3ZHTFk3ZGlybG8zcFVfX1N6VjhB"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDotaHpOQjFLZDJpSW02Vko3RENHSUtR"
         }
       }
     },
     {
-      "day": "Sun 2026-11-22",
-      "ehn_topic": "End the year with answers, not another guess: what a first consult gives you",
-      "winning_format": "charcoal-card",
-      "face_branded": false,
+      "day": "Sat 2026-11-28",
+      "ehn_topic": "The January crash: why so many people fall apart the moment the year stops",
+      "winning_format": "creative-headshot",
+      "face_branded": true,
       "lab_attribution": {
-        "type": "format_pattern",
-        "source": "pivot_library"
+        "type": "archetype",
+        "source": "brief_8",
+        "modelled_on": "doctorwillcole",
+        "score": 3.72
       },
       "engagement": {
         "facebook": {
+          "likes": 9,
+          "comments": 1,
+          "shares": 0,
+          "total": 10,
+          "url": "https://www.facebook.com/1587872033348543/posts/1834480298687714",
+          "days_post_publish": 9,
+          "saves": 0,
+          "reach": 473,
+          "impressions": 684,
+          "engagementRate": 1.46
+        },
+        "instagram": {
           "likes": 2,
           "comments": 0,
           "shares": 0,
           "total": 2,
-          "url": "https://www.facebook.com/1587872033348543/posts/1826939656108445",
-          "days_post_publish": 8,
+          "url": "https://www.instagram.com/p/DgRrEsdCBuI/",
+          "days_post_publish": 9,
           "saves": 0,
-          "reach": 81,
-          "impressions": 120,
-          "engagementRate": 1.67
-        },
-        "instagram": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/p/DgCOXEpjJcn/",
-          "days_post_publish": 8,
-          "saves": 0,
-          "reach": 25,
-          "impressions": 76,
-          "engagementRate": 0
+          "reach": 98,
+          "impressions": 164,
+          "engagementRate": 1.22
         },
         "googlebusiness": {
           "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpRdk1FRlNodnFnNEtpRUU0WHBHRDJB"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpMYl9QcUVfb2ZvaVFHUXBZN3dySXBB"
         }
       }
     },
     {
-      "day": "Mon 2026-11-16",
-      "ehn_topic": "A 'normal' B12 can still be too low for your brain (homocysteine, active B12 vs serum B12)",
+      "day": "Sun 2026-11-29",
+      "ehn_topic": "The best health plan is the one that fits your actual week",
+      "winning_format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "brief_7",
+        "modelled_on": "naturalhealthmedicine",
+        "score": 6.0
+      },
+      "engagement": {
+        "facebook": {
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "total": 7,
+          "url": "https://www.facebook.com/1587872033348543/posts/1835656978570046",
+          "days_post_publish": 8,
+          "saves": 0,
+          "reach": 138,
+          "impressions": 242,
+          "engagementRate": 2.89
+        },
+        "instagram": {
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "total": 4,
+          "url": "https://www.instagram.com/p/DgUP1oniGML/",
+          "days_post_publish": 8,
+          "saves": 0,
+          "reach": 61,
+          "impressions": 86,
+          "engagementRate": 4.65
+        },
+        "googlebusiness": {
+          "views": null,
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp1NzFwNDNxSTVvemMxRFRkN2ktTFN3"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-11-23",
+      "ehn_topic": "Strength training may slow how fast your brain ages, and you don't have to lift heavy",
       "winning_format": "video",
       "face_branded": null,
       "lab_attribution": {
@@ -178,24 +186,24 @@
           "comments": 0,
           "shares": 0,
           "total": 2,
-          "url": "https://www.facebook.com/reel/1137822235829560/",
+          "url": "https://www.facebook.com/reel/3691041091036643/",
           "days_post_publish": 14,
           "saves": 0,
-          "reach": 52,
-          "impressions": 62,
-          "engagementRate": 3.23
+          "reach": 74,
+          "impressions": 90,
+          "engagementRate": 2.22
         },
         "instagram": {
-          "likes": 0,
+          "likes": 1,
           "comments": 0,
           "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/reel/DfyxXpfCgII/",
+          "total": 1,
+          "url": "https://www.instagram.com/reel/DgEzHjCmdFd/",
           "days_post_publish": 14,
-          "saves": 1,
-          "reach": 187,
-          "impressions": 215,
-          "engagementRate": 0.47
+          "saves": 0,
+          "reach": 185,
+          "impressions": 207,
+          "engagementRate": 0.48
         },
         "googlebusiness": {
           "views": null,
@@ -204,8 +212,8 @@
       }
     },
     {
-      "day": "Fri 2026-11-20",
-      "ehn_topic": "Your night has two halves: cooling and deep sleep early, REM late, so you need the full hours for both",
+      "day": "Wed 2026-11-25",
+      "ehn_topic": "My TruAge result: pace of ageing 0.8, biological age 54, and why the two numbers mean different things",
       "winning_format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -214,68 +222,68 @@
       },
       "engagement": {
         "facebook": {
-          "likes": 14,
-          "comments": 0,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
+        },
+        "instagram": {
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
+        },
+        "googlebusiness": {
+          "views": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "day": "Tue 2026-11-24",
+      "ehn_topic": "Why I rarely test the MTHFR gene in clinic, and why B12, folate and homocysteine tell us more",
+      "winning_format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "talking_post"
+      },
+      "engagement": {
+        "facebook": {
+          "likes": 43,
+          "comments": 7,
+          "shares": 2,
+          "total": 52,
+          "url": "https://www.facebook.com/reel/1148523997650197/",
+          "days_post_publish": 13,
+          "saves": 0,
+          "reach": 3152,
+          "impressions": 3757,
+          "engagementRate": 1.38
+        },
+        "instagram": {
+          "likes": 13,
+          "comments": 1,
           "shares": 0,
           "total": 14,
-          "url": "https://www.facebook.com/reel/1790386018859305/",
-          "days_post_publish": 10,
-          "saves": 0,
-          "reach": 373,
-          "impressions": 417,
-          "engagementRate": 3.36
-        },
-        "instagram": {
-          "likes": 3,
-          "comments": 0,
-          "shares": 0,
-          "total": 3,
-          "url": "https://www.instagram.com/reel/Df9E7sTAMMn/",
-          "days_post_publish": 10,
+          "url": "https://www.instagram.com/reel/DgHXwT9E7Mj/",
+          "days_post_publish": 13,
           "saves": 3,
-          "reach": 77,
-          "impressions": 88,
-          "engagementRate": 6.82
-        },
-        "googlebusiness": {
-          "views": null,
-          "url": null
-        }
-      }
-    },
-    {
-      "day": "Wed 2026-11-18",
-      "ehn_topic": "Testing cortisol isn't the whole story: it's what you metabolise (DUTCH adrenal test)",
-      "winning_format": "talking-head",
-      "face_branded": null,
-      "lab_attribution": {
-        "type": "video",
-        "source": "talking_post"
-      },
-      "engagement": {
-        "facebook": {
-          "likes": 7,
-          "comments": 0,
-          "shares": 0,
-          "total": 7,
-          "url": "https://www.facebook.com/reel/1420746280047932/",
-          "days_post_publish": 12,
-          "saves": 0,
-          "reach": 107,
-          "impressions": 127,
-          "engagementRate": 5.51
-        },
-        "instagram": {
-          "likes": 4,
-          "comments": 0,
-          "shares": 0,
-          "total": 4,
-          "url": "https://www.instagram.com/reel/Df366JFHOK_/",
-          "days_post_publish": 12,
-          "saves": 1,
-          "reach": 231,
-          "impressions": 269,
-          "engagementRate": 1.86
+          "reach": 321,
+          "impressions": 401,
+          "engagementRate": 4.24
         },
         "googlebusiness": {
           "views": null,
@@ -285,28 +293,38 @@
     }
   ],
   "analysis": {
-    "computed_at": "2026-11-30T09:14:07",
+    "computed_at": "2026-12-07T09:14:17",
     "method": "avg over posts of (FB total + IG total), grouped by attribution type:source. GBP excluded (no Zernio analytics). Tiny sample \u2014 judge on the Lab's \u00d7median outlier primary, ENG secondary.",
     "by_attribution": {
-      "format_pattern:pivot_library": {
+      "archetype:brief_1": {
+        "posts": 1,
+        "avg_engagement": 7.0,
+        "avg_ig_engagement_rate": 3.74
+      },
+      "archetype:brief_6": {
         "posts": 1,
         "avg_engagement": 2.0,
-        "avg_ig_engagement_rate": 0.0
+        "avg_ig_engagement_rate": 0.7
       },
-      "format_pattern:visual_test": {
-        "posts": 3,
-        "avg_engagement": 5.67,
-        "avg_ig_engagement_rate": 0.45
+      "archetype:brief_7": {
+        "posts": 1,
+        "avg_engagement": 11.0,
+        "avg_ig_engagement_rate": 4.65
+      },
+      "archetype:brief_8": {
+        "posts": 1,
+        "avg_engagement": 12.0,
+        "avg_ig_engagement_rate": 1.22
       },
       "video:talking_post": {
         "posts": 2,
-        "avg_engagement": 14.0,
-        "avg_ig_engagement_rate": 4.34
+        "avg_engagement": 66.0,
+        "avg_ig_engagement_rate": 4.24
       },
       "video:video_post": {
         "posts": 1,
-        "avg_engagement": 2.0,
-        "avg_ig_engagement_rate": 0.47
+        "avg_engagement": 3.0,
+        "avg_ig_engagement_rate": 0.48
       }
     }
   }

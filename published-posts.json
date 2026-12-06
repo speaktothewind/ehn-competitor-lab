@@ -1,127 +1,127 @@
 {
-  "week": "2026-11-23/2026-11-29",
-  "generated_at": "2026-11-30T09:13:56",
+  "week": "2026-11-30/2026-12-06",
+  "generated_at": "2026-12-07T09:14:07",
   "note": "Seeded by lab_results_push.py from the pipeline's batch-week.json (attribution stamped at generation); permalinks filled from Zernio /posts.",
   "posts": [
     {
-      "day": "Thu 2026-11-26",
-      "ehn_topic": "I'm fine, but I don't feel fine: which one sounds like you right now?",
-      "format": "charcoal-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "brief_6",
-        "modelled_on": "natkringoudis",
-        "score": 4.6
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1831901478945596",
-          "posted_at": "2026-11-25T21:00:59.938Z"
-        },
-        "instagram": {
-          "kind": "carousel_4_slides",
-          "url": "https://www.instagram.com/p/DgMhZm2l_xW/",
-          "posted_at": "2026-11-26T07:02:19.090Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpzZnVaUmloWG85S3diaU92UzRwM3ZB",
-          "posted_at": "2026-11-26T07:01:31.977Z"
-        }
-      }
-    },
-    {
-      "day": "Fri 2026-11-27",
-      "ehn_topic": "Can't just let it go? When a stuck thought is a brain pattern, not stubbornness",
+      "day": "Mon 2026-11-30",
+      "ehn_topic": "Six months after the baby and still running on empty: the depletion nobody re-checks",
       "format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
         "type": "archetype",
         "source": "brief_1",
-        "modelled_on": "drdanielamen",
-        "score": 46.98
+        "modelled_on": "natkringoudis",
+        "score": 31.85
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1833220182147059",
-          "posted_at": "2026-11-26T21:00:58.605Z"
+          "url": "https://www.facebook.com/635237239872498_1836921828443561",
+          "posted_at": "2026-11-29T21:01:38.909Z"
         },
         "instagram": {
-          "kind": "carousel_4_slides",
-          "url": "https://www.instagram.com/p/DgPGK-QjBrE/",
-          "posted_at": "2026-11-27T07:02:08.467Z"
+          "kind": "carousel_5_slides",
+          "url": "https://www.instagram.com/p/DgW0rydDVha/",
+          "posted_at": "2026-11-30T07:03:11.686Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDotaHpOQjFLZDJpSW02Vko3RENHSUtR",
-          "posted_at": "2026-11-27T07:01:33.958Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2Nk9VWjZUS3dmZmtxampOSUMzNWt3",
+          "posted_at": "2026-11-30T07:04:17.151Z"
         }
       }
     },
     {
-      "day": "Sat 2026-11-28",
-      "ehn_topic": "The January crash: why so many people fall apart the moment the year stops",
+      "day": "Thu 2026-12-03",
+      "ehn_topic": "What health habit did you pick up from your parents, good or bad?",
       "format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
         "type": "archetype",
         "source": "brief_8",
-        "modelled_on": "doctorwillcole",
-        "score": 3.72
+        "modelled_on": "figuringout.co",
+        "score": 10.04
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1834480298687714",
-          "posted_at": "2026-11-27T21:01:27.801Z"
+          "url": "https://www.facebook.com/635237239872498_1840664084736002",
+          "posted_at": "2026-12-02T21:01:01.871Z"
         },
         "instagram": {
           "kind": "single_image",
-          "url": "https://www.instagram.com/p/DgRrEsdCBuI/",
-          "posted_at": "2026-11-28T07:03:04.726Z"
+          "url": "https://www.instagram.com/p/Dgei2NZEX8u/",
+          "posted_at": "2026-12-03T07:01:19.960Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpMYl9QcUVfb2ZvaVFHUXBZN3dySXBB",
-          "posted_at": "2026-11-28T07:02:46.291Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpyY2hDUThQZjA0MmxSLU9YOElYMFFn",
+          "posted_at": "2026-12-03T07:01:02.784Z"
         }
       }
     },
     {
-      "day": "Sun 2026-11-29",
-      "ehn_topic": "The best health plan is the one that fits your actual week",
+      "day": "Fri 2026-12-04",
+      "ehn_topic": "Light dinner, broken sleep: why a proper dinner with carbs can help you sleep through",
+      "format": "charcoal-card",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "format_pattern",
+        "source": "pivot_library",
+        "modelled_on": null,
+        "score": null
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1841924441276633",
+          "posted_at": "2026-12-03T21:00:59.929Z"
+        },
+        "instagram": {
+          "kind": "carousel_5_slides",
+          "url": "https://www.instagram.com/p/DghHx5IiNdz/",
+          "posted_at": "2026-12-04T07:02:31.399Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2YklWWnpqc01YU1VvOTJKYXhXSlNn",
+          "posted_at": "2026-12-04T07:01:33.970Z"
+        }
+      }
+    },
+    {
+      "day": "Sun 2026-12-06",
+      "ehn_topic": "Pace of ageing myth-bust: simple strategies beat NMN-style longevity supplements",
       "format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
-        "type": "archetype",
-        "source": "brief_7",
-        "modelled_on": "naturalhealthmedicine",
-        "score": 6.0
+        "type": "format_pattern",
+        "source": "pivot_library",
+        "modelled_on": null,
+        "score": null
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1835656978570046",
-          "posted_at": "2026-11-28T21:01:19.546Z"
+          "url": "https://www.facebook.com/635237239872498_1844600501009027",
+          "posted_at": "2026-12-05T21:01:20.583Z"
         },
         "instagram": {
           "kind": "single_image",
-          "url": "https://www.instagram.com/p/DgUP1oniGML/",
-          "posted_at": "2026-11-29T07:02:49.247Z"
+          "url": "https://www.instagram.com/p/DgmReXGDG7Z/",
+          "posted_at": "2026-12-06T07:03:24.496Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp1NzFwNDNxSTVvemMxRFRkN2ktTFN3",
-          "posted_at": "2026-11-29T07:02:31.678Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDoxUWFTeE9YVVdSZUE2VGtmUDd5c2ZB",
+          "posted_at": "2026-12-06T07:03:10.667Z"
         }
       }
     },
     {
-      "day": "Mon 2026-11-23",
-      "ehn_topic": "Strength training may slow how fast your brain ages, and you don't have to lift heavy",
+      "day": "Wed 2026-12-02",
+      "ehn_topic": "Your gums and your brain: what 59 studies say about gum disease, tooth loss and dementia",
       "format": "video",
       "face_branded": null,
       "lab_attribution": {
@@ -131,13 +131,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=3691041091036643",
-          "posted_at": "2026-11-22T21:01:39.287Z"
+          "url": "https://www.facebook.com/watch/?v=1092797360436191",
+          "posted_at": "2026-12-01T21:02:27.260Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DgEzHjCmdFd/",
-          "posted_at": "2026-11-23T07:03:44.494Z"
+          "url": "https://www.instagram.com/reel/Dgb-LLHBNk9/",
+          "posted_at": "2026-12-02T07:02:41.749Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -147,8 +147,8 @@
       }
     },
     {
-      "day": "Wed 2026-11-25",
-      "ehn_topic": "My TruAge result: pace of ageing 0.8, biological age 54, and why the two numbers mean different things",
+      "day": "Sat 2026-12-05",
+      "ehn_topic": "My TruAge result (biological age 54 at nearly 51, pace of ageing 0.8) and why the best-researched longevity supplements are the boring ones: fish oil and a multivitamin (DO-HEALTH, COSMOS)",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -158,13 +158,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": null,
-          "posted_at": null
+          "url": "https://www.facebook.com/watch/?v=1840508393848324",
+          "posted_at": "2026-12-04T21:02:21.712Z"
         },
         "instagram": {
           "kind": "video",
-          "url": null,
-          "posted_at": null
+          "url": "https://www.instagram.com/reel/Dgjss2IBYt_/",
+          "posted_at": "2026-12-05T07:04:23.929Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -174,8 +174,8 @@
       }
     },
     {
-      "day": "Tue 2026-11-24",
-      "ehn_topic": "Why I rarely test the MTHFR gene in clinic, and why B12, folate and homocysteine tell us more",
+      "day": "Tue 2026-12-01",
+      "ehn_topic": "New Australian study (Shine et al., JMIR Form Res 2026): 78.5% of 1,000 posts from 100 big nutrition influencers on Instagram and TikTok were misinformation; 76 of 100 promoted supplements; only 24 of 100 had a verifiable nutrition qualification.",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -185,13 +185,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1148523997650197",
-          "posted_at": "2026-11-24T00:31:45.263Z"
+          "url": "https://www.facebook.com/watch/?v=2605570359929602",
+          "posted_at": "2026-12-01T00:18:59.171Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DgHXwT9E7Mj/",
-          "posted_at": "2026-11-24T07:02:33.470Z"
+          "url": "https://www.instagram.com/reel/DgZZTxgBQ3G/",
+          "posted_at": "2026-12-01T07:02:43.795Z"
         },
         "googlebusiness": {
           "kind": "video",
