@@ -1,0 +1,7 @@
+name = "maria-email-timer"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+crons = ["30 4 * * 1", "30 5 * * 1"]

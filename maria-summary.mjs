@@ -1,5 +1,5 @@
-// Weekly email to Maria (Natural Health Medicine): every post she made in the last full week
-// (Monday–Sunday before the most recent Monday data refresh, Adelaide dates)
+// Weekly email to Maria (Natural Health Medicine): every post she made in the week before last
+// (Monday–Sunday, so every post has been live at least 7 days at the Monday data refresh; Adelaide dates)
 // on Instagram and Facebook, newest first, with the same columns as the dashboard table
 // (outlier score = engagement ÷ that account's median engagement).
 //
@@ -22,14 +22,15 @@ const CSV_URLS = [
 const eng = r => (+r.likes || 0) + (+r.comments || 0) + (+r.shares || 0);
 const median = a => { if (!a.length) return 0; const s = a.slice().sort((x, y) => x - y); return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2; };
 const tierOf = s => s >= 4 ? 'breakout' : s >= 2 ? 'replicable' : s >= 1.3 ? 'working' : 'normal';
-// Dates: the scrape refreshes once a week (Sunday night → Monday), so the email covers the Mon–Sun week
-// before the most recent Monday, not "7 days before today". All dates are Adelaide dates (YYYY-MM-DD).
+// Dates: the scrape refreshes once a week (Sunday night → Monday) and re-reads the last 30 days of posts.
+// The email covers the Mon–Sun week that ended 8 days before the most recent Monday, so even a Sunday post
+// has had 7+ days to collect engagement. All dates are Adelaide dates (YYYY-MM-DD).
 const adl = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Australia/Adelaide' });
 const addDays = (ymd, k) => new Date(Date.parse(ymd + 'T00:00:00Z') + k * 86400000).toISOString().slice(0, 10);
 function lastFullWeek() {
   const today = adl(Date.now());
   const lastMonday = addDays(today, -((new Date(today + 'T00:00:00Z').getUTCDay() + 6) % 7));
-  return { start: addDays(lastMonday, -7), end: addDays(lastMonday, -1) };
+  return { start: addDays(lastMonday, -14), end: addDays(lastMonday, -8), refreshedTo: addDays(lastMonday, -1) };
 }
 const mapIG = r => ({ platform: 'instagram', account: r.ownerUsername || '', caption: (r.caption || '').slice(0, 200), url: r.url || '', timestamp: (r.timestamp || '').slice(0, 10), at: r.timestamp || '', likes: +r.likesCount || 0, comments: +r.commentsCount || 0, shares: 0 });
 function fbAt(r) { if (r.time && /^\d{4}-\d{2}-\d{2}/.test(r.time)) return r.time; const ts = String(r.timestamp || ''); if (/^\d{10}$/.test(ts)) return new Date(+ts * 1000).toISOString(); if (/^\d{13}$/.test(ts)) return new Date(+ts).toISOString(); return ''; }
@@ -71,7 +72,7 @@ function buildEmail(posts, week, correction) {
   }).join('');
 
   const summary = posts.length
-    ? `<p>Here's everything you posted from Monday ${dmy(week.start)} to Sunday ${dmy(week.end)}: <b>${posts.length}</b> post${posts.length === 1 ? '' : 's'} across Instagram and Facebook, newest first.</p>`
+    ? `<p>Here's everything you posted from Monday ${dmy(week.start)} to Sunday ${dmy(week.end)}: <b>${posts.length}</b> post${posts.length === 1 ? '' : 's'} across Instagram and Facebook, newest first. Every post has been live for at least a week, so the numbers have had time to settle.</p>`
     : `<p>No new posts from your Instagram or Facebook were picked up for Monday ${dmy(week.start)} to Sunday ${dmy(week.end)}.</p>`;
 
   const html = `<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#f6f6f6;font-family:Arial,Helvetica,sans-serif;color:#222">
@@ -113,7 +114,7 @@ async function main() {
   // Guard: if the weekly refresh hasn't landed, the newest post anywhere will be well before the week's end.
   // Fail (GitHub emails the repo owner) rather than send Maria an incomplete week.
   const newest = all.map(r => r.at).filter(Boolean).map(adl).sort().at(-1) || '';
-  if (newest < addDays(week.end, -2)) throw new Error(`Data looks stale: newest post ${newest}, week ends ${week.end}. Not sending.`);
+  if (newest < addDays(week.refreshedTo, -2)) throw new Error(`Data looks stale: newest post ${newest}, refresh should reach ${week.refreshedTo}. Not sending.`);
   mine.forEach(r => { r._day = r.at ? adl(r.at) : ''; });
   const posts = mine.filter(r => r._day >= week.start && r._day <= week.end)
     .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
