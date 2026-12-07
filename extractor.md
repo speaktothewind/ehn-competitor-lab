@@ -5,7 +5,7 @@ Headless twin of `index.html`. Turns the same two live CSV feeds into one struct
 bucketed, and tagged by **hook / topic / register + a reproducible visual recipe**.
 
 ```
-Apify (Mon ~7am)  →  2 Google Sheets CSVs  →  extract.mjs (Tue, GitHub Action)  →  weekly-patterns.json
+Apify (Sun night)  →  2 Google Sheets CSVs  →  extract.mjs (Mon ~7am, GitHub Action)  →  weekly-patterns.json
                                                 fetch · score · dedupe · stratify · Claude vision tag
 ```
 

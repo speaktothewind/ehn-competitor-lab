@@ -1,11 +1,13 @@
 name: Weekly pattern extract
 
 # Runs after the Apify refresh (Apify: weekly, Sunday night Adelaide — corrected 2026-06-11).
-# Tuesday 02:00 UTC ≈ Tuesday lunchtime Adelaide — a full day of buffer so the CDN
-# image URLs in the feed are still fresh enough for the vision step to fetch.
+# MONDAY early morning Adelaide (moved from Tuesday 07/12/2026): the clinic pipeline now
+# runs on Mondays, so the extract must land before the Monday brief (~9am Adelaide).
+# Sunday 20:30 UTC = Monday 07:00 ACDT (summer) / 06:00 ACST (winter). Running sooner
+# after the scrape also keeps the signed CDN image URLs fresh for the vision step.
 on:
   schedule:
-    - cron: '0 2 * * 2'
+    - cron: '30 20 * * 0'
   workflow_dispatch: {}   # manual "Run workflow" button
 
 permissions:
