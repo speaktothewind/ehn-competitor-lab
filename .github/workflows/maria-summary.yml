@@ -1,10 +1,9 @@
 name: Weekly summary email (Natural Health Medicine)
 
-# Monday 04:30 UTC = 3:00pm Adelaide in summer (ACDT), 2:00pm in winter (ACST).
+# Started at 3:00pm Adelaide every Monday by the Cloudflare Worker in scheduler/ (workflow_dispatch, test=false).
+# No GitHub schedule here: GitHub's cron ran 1–16 hours late. Keep it off, or Maria gets the email twice.
 # Runs after the Sunday-night Apify refresh. Addresses and Gmail login are repo secrets.
 on:
-  schedule:
-    - cron: '30 4 * * 1'
   workflow_dispatch:
     inputs:
       test:
