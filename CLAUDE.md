@@ -135,6 +135,13 @@ both fired by schedule "my-schedule" (`@weekly`). Inputs: `onlyPostsNewerThan: "
 
 ## Conventions & gotchas
 
+- **Maria's weekly email (`maria-summary.yml`) is started by a Cloudflare Worker, not GitHub cron** (08/12/2026).
+  GitHub's cron ran 1–16 h late. `scheduler/` = Worker `maria-email-timer`, crons 04:30 + 05:30 UTC Monday,
+  sends only on the one that is 3pm Adelaide; secret `GITHUB_TOKEN` (fine-grained, this repo, Actions R/W,
+  ~1-year expiry). The email covers the week before last so every post is 7+ days old.
+  Cloudflare free plan = **5 cron triggers per account** (this Worker uses 2); to test, swap a cron, don't add one,
+  and allow ~15 min for a cron change to go live.
+
 - **The dashboard is one file:** `index.html` (HTML + CSS + JS inline). Scoring/mapping logic lives
   in `compute()`, `mapIG()`, `mapFB()`, `mapRow()`. Recency filtering in `filtered()`.
 - **The generator is one file:** `extract.mjs` (Node.js). Routes winners through vision classification,
