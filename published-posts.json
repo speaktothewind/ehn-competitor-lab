@@ -1,143 +1,170 @@
 {
-  "week": "2026-11-30/2026-12-06",
-  "generated_at": "2026-12-07T09:14:07",
+  "week": "2026-12-07/2026-12-13",
+  "generated_at": "2026-12-14T09:32:51",
   "note": "Seeded by lab_results_push.py from the pipeline's batch-week.json (attribution stamped at generation); permalinks filled from Zernio /posts.",
   "posts": [
     {
-      "day": "Mon 2026-11-30",
-      "ehn_topic": "Six months after the baby and still running on empty: the depletion nobody re-checks",
-      "format": "charcoal-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "brief_1",
-        "modelled_on": "natkringoudis",
-        "score": 31.85
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1836921828443561",
-          "posted_at": "2026-11-29T21:01:38.909Z"
-        },
-        "instagram": {
-          "kind": "carousel_5_slides",
-          "url": "https://www.instagram.com/p/DgW0rydDVha/",
-          "posted_at": "2026-11-30T07:03:11.686Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2Nk9VWjZUS3dmZmtxampOSUMzNWt3",
-          "posted_at": "2026-11-30T07:04:17.151Z"
-        }
-      }
-    },
-    {
-      "day": "Thu 2026-12-03",
-      "ehn_topic": "What health habit did you pick up from your parents, good or bad?",
+      "day": "Tue 2026-12-08",
+      "ehn_topic": "Almost 14 years in practice: what I'd tell myself in my first year",
       "format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
         "type": "archetype",
-        "source": "brief_8",
-        "modelled_on": "figuringout.co",
-        "score": 10.04
+        "source": "pivot_library",
+        "modelled_on": "drmarkhyman",
+        "score": 6.36
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1840664084736002",
-          "posted_at": "2026-12-02T21:01:01.871Z"
+          "url": "https://www.facebook.com/635237239872498_1847351010733976",
+          "posted_at": "2026-12-07T21:01:54.213Z"
         },
         "instagram": {
           "kind": "single_image",
-          "url": "https://www.instagram.com/p/Dgei2NZEX8u/",
-          "posted_at": "2026-12-03T07:01:19.960Z"
+          "url": "https://www.instagram.com/p/DgrazL_DJ2K/",
+          "posted_at": "2026-12-08T07:01:05.053Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpyY2hDUThQZjA0MmxSLU9YOElYMFFn",
-          "posted_at": "2026-12-03T07:01:02.784Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpHakx1NjJKYWVjbmhyOGlCTC1zcGh3",
+          "posted_at": "2026-12-08T07:00:51.682Z"
         }
       }
     },
     {
-      "day": "Fri 2026-12-04",
-      "ehn_topic": "Light dinner, broken sleep: why a proper dinner with carbs can help you sleep through",
+      "day": "Thu 2026-12-10",
+      "ehn_topic": "Three good things before bed: gratitude, sleep, and when it won't be enough",
       "format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
-        "type": "format_pattern",
+        "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": null,
-        "score": null
+        "modelled_on": "doctorwillcole",
+        "score": 29.85
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1841924441276633",
-          "posted_at": "2026-12-03T21:00:59.929Z"
+          "url": "https://www.facebook.com/635237239872498_1850207790448298",
+          "posted_at": "2026-12-09T21:01:49.197Z"
         },
         "instagram": {
           "kind": "carousel_5_slides",
-          "url": "https://www.instagram.com/p/DghHx5IiNdz/",
-          "posted_at": "2026-12-04T07:02:31.399Z"
+          "url": "https://www.instagram.com/p/DgwkpGRiLoE/",
+          "posted_at": "2026-12-10T07:03:23.314Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2YklWWnpqc01YU1VvOTJKYXhXSlNn",
-          "posted_at": "2026-12-04T07:01:33.970Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDplVFE5SDRqMi1wbnZoalN0LV95bnpB",
+          "posted_at": "2026-12-10T07:03:02.674Z"
         }
       }
     },
     {
-      "day": "Sun 2026-12-06",
-      "ehn_topic": "Pace of ageing myth-bust: simple strategies beat NMN-style longevity supplements",
+      "day": "Sat 2026-12-12",
+      "ehn_topic": "Glyphosate on our food, without the panic",
       "format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
-        "type": "format_pattern",
+        "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": null,
-        "score": null
+        "modelled_on": "doctorwillcole",
+        "score": 66.53
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
       },
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1844600501009027",
-          "posted_at": "2026-12-05T21:01:20.583Z"
+          "url": "https://www.facebook.com/635237239872498_1852927646842979",
+          "posted_at": "2026-12-11T21:01:18.415Z"
         },
         "instagram": {
           "kind": "single_image",
-          "url": "https://www.instagram.com/p/DgmReXGDG7Z/",
-          "posted_at": "2026-12-06T07:03:24.496Z"
+          "url": "https://www.instagram.com/p/Dg1uM-PDaAu/",
+          "posted_at": "2026-12-12T07:03:07.205Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDoxUWFTeE9YVVdSZUE2VGtmUDd5c2ZB",
-          "posted_at": "2026-12-06T07:03:10.667Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpObTYtSTFzRVpRWHZHVlZ2eGlrMXZn",
+          "posted_at": "2026-12-12T07:02:47.619Z"
         }
       }
     },
     {
-      "day": "Wed 2026-12-02",
-      "ehn_topic": "Your gums and your brain: what 59 studies say about gum disease, tooth loss and dementia",
+      "day": "Sun 2026-12-13",
+      "ehn_topic": "Felt flat all year? The five blood tests I'd want before 2027",
+      "format": "creative-design",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drmarkhyman",
+        "score": 19.04
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1854308543371556",
+          "posted_at": "2026-12-12T21:01:09.116Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/Dg4SytGiBhP/",
+          "posted_at": "2026-12-13T07:01:16.668Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp5RkQ2ZkM3VGZfWUxuS0hhR3pBdXp3",
+          "posted_at": "2026-12-13T07:00:58.816Z"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-12-07",
+      "ehn_topic": "Your teenage daughter is flat, tired and teary: check her iron first",
       "format": "video",
       "face_branded": null,
       "lab_attribution": {
-        "type": "video",
-        "source": "video_post"
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drdanielamen",
+        "score": 24.34
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
       },
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1092797360436191",
-          "posted_at": "2026-12-01T21:02:27.260Z"
+          "url": null,
+          "posted_at": null
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/Dgb-LLHBNk9/",
-          "posted_at": "2026-12-02T07:02:41.749Z"
+          "url": "https://www.instagram.com/reel/Dgo2QxUIkXr/",
+          "posted_at": "2026-12-07T07:03:43.268Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -147,24 +174,29 @@
       }
     },
     {
-      "day": "Sat 2026-12-05",
-      "ehn_topic": "My TruAge result (biological age 54 at nearly 51, pace of ageing 0.8) and why the best-researched longevity supplements are the boring ones: fish oil and a multivitamin (DO-HEALTH, COSMOS)",
+      "day": "Fri 2026-12-11",
+      "ehn_topic": "What's the best diet? There's no one diet for everyone; eat whole foods and small amounts of lots of different things (plant variety and the gut)",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
         "type": "video",
         "source": "talking_post"
       },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1840508393848324",
-          "posted_at": "2026-12-04T21:02:21.712Z"
+          "url": "https://www.facebook.com/watch/?v=2215590532728067",
+          "posted_at": "2026-12-10T21:01:15.439Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/Dgjss2IBYt_/",
-          "posted_at": "2026-12-05T07:04:23.929Z"
+          "url": "https://www.instagram.com/reel/DgzJiHcz1eg/",
+          "posted_at": "2026-12-11T07:04:32.912Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -174,24 +206,65 @@
       }
     },
     {
-      "day": "Tue 2026-12-01",
-      "ehn_topic": "New Australian study (Shine et al., JMIR Form Res 2026): 78.5% of 1,000 posts from 100 big nutrition influencers on Instagram and TikTok were misinformation; 76 of 100 promoted supplements; only 24 of 100 had a verifiable nutrition qualification.",
+      "day": "Wed 2026-12-09",
+      "ehn_topic": "ADHD that shows up in your 40s: why perimenopause can unmask it",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
-        "type": "video",
-        "source": "talking_post"
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drdanielamen",
+        "score": 15.32
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
       },
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=2605570359929602",
-          "posted_at": "2026-12-01T00:18:59.171Z"
+          "url": "https://www.facebook.com/watch/?v=1871431343857570",
+          "posted_at": "2026-12-08T21:02:20.093Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DgZZTxgBQ3G/",
-          "posted_at": "2026-12-01T07:02:43.795Z"
+          "url": "https://www.instagram.com/reel/Dgt_xzoMMIv/",
+          "posted_at": "2026-12-09T07:03:15.204Z"
+        },
+        "googlebusiness": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        }
+      }
+    },
+    {
+      "day": "Fri 2026-12-11",
+      "ehn_topic": "Most of what I look for comes down to two questions: what's too much, and what's missing",
+      "format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "extra_reel",
+        "modelled_on": "drmarkhyman",
+        "score": 8.99
+      },
+      "slot_times": {
+        "facebook": "12:45",
+        "instagram": "12:45",
+        "googlebusiness": "17:30"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "video",
+          "url": "https://www.facebook.com/watch/?v=3399156876937630",
+          "posted_at": "2026-12-11T02:15:48.034Z"
+        },
+        "instagram": {
+          "kind": "video",
+          "url": "https://www.instagram.com/reel/DgyojxSB1LE/",
+          "posted_at": "2026-12-11T02:16:27.484Z"
         },
         "googlebusiness": {
           "kind": "video",
