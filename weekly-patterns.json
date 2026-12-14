@@ -1,6 +1,6 @@
 {
   "week": "2026-12-14",
-  "generated_at": "2026-12-14T01:22:38.228Z",
+  "generated_at": "2026-12-14T09:01:29.590Z",
   "dry_run": false,
   "counts": {
     "posts_scored": 1168,
@@ -26,11 +26,11 @@
     "n": 52,
     "hook": {
       "value": "myth-bust",
-      "count": 20
+      "count": 21
     },
     "topic": {
       "value": "mental-health",
-      "count": 14
+      "count": 13
     },
     "register": {
       "value": "hope",
@@ -40,7 +40,7 @@
       "value": "reel/video",
       "count": 19
     },
-    "faceless_share": 0.23
+    "faceless_share": 0.25
   },
   "trending_au": {
     "n": 20,
@@ -49,8 +49,8 @@
       "count": 4
     },
     "topic": {
-      "value": "other",
-      "count": 6
+      "value": "hormones/perimenopause",
+      "count": 5
     },
     "register": {
       "value": "hope",
@@ -85,14 +85,14 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "question-bait",
-      "topic": "other",
+      "topic": "lab-interpretation",
       "register": "humour",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Solid rose/coral pink background (#E85A7F) with subtle diagonal fabric/texture overlay. White sans-serif bold text (medium-heavy weight, ~18-24pt relative to frame) centered in upper-middle third of frame with generous line spacing. Text renders as 2-3 short paragraphs. White domain name (natkringoudis.com) in small text at bottom center. Minimal, clean medical/wellness aesthetic with humorous copy.",
+      "visual_recipe": "Solid rose/coral pink background (#E85A7F) with diagonal light-to-dark gradient overlay. Large bold white sans-serif text centered on frame, medium-high font weight, approximately 45 words arranged in 5-6 lines. Small white website URL footer (natkringoudis.com) at bottom. No imagery, faces, or illustrations—pure text-on-colour design.",
       "dominant_colors": [
         "#E85A7F",
-        "#D94570",
+        "#F5A6C1",
         "white"
       ],
       "text_word_count_est": 45,
@@ -121,12 +121,12 @@
       "register": "humour",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Solid dusty rose/coral pink background (#E85A7A) with diagonal light gradient overlay. Centered white bold sans-serif text (heavy weight, large size ~36-40px) delivering a relatable humour hook about body iron vs chin hair growth. White footer text with website domain at bottom. No images, faces, or illustrations—pure text-on-colour card design.",
+      "visual_recipe": "Solid mauve-pink background with diagonal wave texture overlay. Centered white sans-serif bold text (approx 48-56pt, medium-heavy weight) spanning 6 lines. Text uses humorous irony about iron deficiency paradox. Minimal branding/domain text at bottom in small white font.",
       "dominant_colors": [
-        "#E85A7A",
+        "#E85D7B",
         "white"
       ],
-      "text_word_count_est": 48,
+      "text_word_count_est": 42,
       "image_classified": true,
       "exemplar": "Interesting allocation of resources, quite frankly. 😂\n\nWell, you guys asked for it, so we’re doing it. Right up against Christmas because iron waits for nobody.\n\nThe Iron Edit is happening on Decembe",
       "url": "https://www.instagram.com/p/DghVMPRuhiY/",
@@ -152,7 +152,7 @@
       "register": "validation",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "No image available. Based on caption alone: likely a reel/video format featuring women's testimonial stories about healthcare experiences. The post leans on narrative authenticity and empathetic listening as the hook. Without visual confirmation, assume simple text overlay or testimonial-style editing with focus on emotional resonance and relatability rather than visual design.",
+      "visual_recipe": "No image available. Based on caption alone: a personal-story driven post centered on women's healthcare experiences and the emotional impact of being heard. Likely a reel/video format with text overlay or captions highlighting individual stories, with a CTA linking to Hers. The validation register suggests warm, empathetic tone emphasizing listener connection rather than clinical details.",
       "dominant_colors": null,
       "text_word_count_est": null,
       "image_classified": false,
@@ -177,16 +177,16 @@
       "is_you": false,
       "hook": "question-bait",
       "topic": "other",
-      "register": "hope",
+      "register": "relatable",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head shot of a middle-aged man in a beige/tan jacket against a soft blurred background. He's gesturing expressively with his hand near his face, displaying a surprised/engaged expression. Bold white sans-serif text overlay at bottom reads \"THUMBS UP.\" (12 words). High contrast, warm neutral tones with emphasis on facial expression and hand gesture to convey relatability and engagement.",
+      "visual_recipe": "Close-up talking head video of a middle-aged man in a beige/tan shirt with hand raised to face in an expressive, surprised gesture. White subtitle text overlay reading \"THUMBS UP.\" at the bottom in bold sans-serif font. Warm, neutral indoor lighting with blurred background. The gesture and facial expression convey relatability and emphasis—a \"caught you!\" moment that mirrors the relatable problem posed in the caption.",
       "dominant_colors": [
         "beige",
         "tan",
         "black"
       ],
-      "text_word_count_est": 12,
+      "text_word_count_est": 2,
       "image_classified": true,
       "exemplar": "Do you ever hold your phone or a menu further away just to read it? 👇🏾\n\nDr Bryce Appelbaum is a pioneering neuro-optometrist and Adjunct Clinical Professor at the Southern College of Optometry. He b",
       "url": "https://www.facebook.com/reel/2205132420159566/",
@@ -208,17 +208,17 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "myth-bust",
-      "topic": "mental-health",
+      "topic": "longevity",
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Outdoor park setting (grass field, blue sky, autumn trees) with a man in light blue shirt sitting on grass in relatable, grounded pose. Semi-transparent white text overlay (~18-22pt sans-serif, medium weight) positioned at top half of frame, breaking down the EBV/long-COVID connection with clinical authority. No branded graphics—pure environmental credibility through natural setting and approachable body language paired with technical medical information.",
+      "visual_recipe": "Outdoor park setting with bright blue sky and autumn foliage canopy overhead. Man in light blue shirt seated on grass in foreground, reading/holding document. White text overlay (~72 words, medium-weight font) positioned in upper half of frame, explaining EBV reactivation and long COVID findings. Natural daylight, warm golden hour tones in tree canopy contrasting cool blue sky. Readable text, authoritative/clinical tone without being sterile. Casual pose (man on grass) humanizes expert knowledge.",
       "dominant_colors": [
         "blue",
         "green",
-        "#87CEEB"
+        "white"
       ],
-      "text_word_count_est": 75,
+      "text_word_count_est": 72,
       "image_classified": true,
       "exemplar": "Wild new studies are showing what I’ve seen clinically for a long time now and what many of you have experienced in real life. Two-thirds of people with long COVID had Epstein-Barr virus reactivation.",
       "url": "https://www.facebook.com/reel/1465211435207831/",
@@ -244,11 +244,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video thumbnail featuring a bald male clinician in a black shirt against a beige/tan wall with blue monitor blurred in background. Bold sans-serif text overlay at top (\"so if you're struggling with add!\") and bottom (\"Adult ADHD & You Don't Want to Take Medication - Try This...\") in white text on semi-transparent black bars. Approx 90% face fill in frame, intimate eye-contact engagement posture. High-contrast text for mobile readability.",
+      "visual_recipe": "Talking-head video thumbnail featuring a bald man in a black shirt seated indoors, shot at close range with warm indoor lighting and soft-focus interior background. White text overlay at bottom reads \"Adult ADHD & You Don't Want to Take Medication - Try This...\" in bold sans-serif. Smaller white text above head reads \"you're struggling with adhd\". Layout uses high contrast text-on-video with center framing on face to maximize engagement.",
       "dominant_colors": [
         "blue",
-        "#000000",
-        "tan"
+        "#FFD9B3",
+        "black"
       ],
       "text_word_count_est": 12,
       "image_classified": true,
@@ -276,7 +276,7 @@
       "register": "hope",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Dark charcoal/slate solid background (#3d3f42) with centered, large-weight sans-serif white text. Main headline \"Ten things I'd do first if I wanted to feel better in thirty days.\" spans approximately 50-60% of frame height, positioned center-left. Minimal accent: small white arrow in bottom-right corner. Typography-only approach, no imagery or faces—pure text hierarchy.",
+      "visual_recipe": "Dark charcoal/slate background (#3d3f42) with centered, large bold white sans-serif text reading \"Ten things I'd do first if I wanted to feel better in thirty days.\" Small white arrow icon in bottom right corner. Minimal, typographic design with generous negative space. Text is approximately 48-56pt bold weight.",
       "dominant_colors": [
         "#3d3f42",
         "white"
@@ -304,16 +304,16 @@
       "is_you": false,
       "hook": "myth-bust",
       "topic": "other",
-      "register": "hope",
+      "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal clean layout with circular profile photo (headshot of professional) on left side against white background. Bold sans-serif headline text in black, medium-large font weight, positioned right of photo. Text is center-aligned vertically with the profile image. Subtle checkmark/verification badge next to name. Primarily typography-driven with no background image or photo; relies on clean contrast and professional credibility signals.",
+      "visual_recipe": "Minimal clean layout with circular profile photo (headshot of MD in professional attire) on left, verified checkmark badge, name and handle in bold sans-serif. Main text in large (~32-40px) black sans-serif on white background: \"A reversal of ALS should get the attention of every neurologist.\" Pure white/off-white background with no additional graphics or overlays. Twitter-style post presentation emphasizing the authority figure and bold declarative statement.",
       "dominant_colors": [
         "white",
-        "black",
-        "light blue"
+        "#f0f0f0",
+        "black"
       ],
-      "text_word_count_est": 16,
+      "text_word_count_est": 12,
       "image_classified": true,
       "exemplar": "This ALS case demands attention.\n\nI recently spoke with Dr. M. Marc Abreu about an extraordinary case involving a patient with ALS who reportedly experienced a remarkable reversal of symptoms followin",
       "url": "https://www.facebook.com/DavidPerlmutterMd/posts/pfbid0319kKU9NJYWbcXVSU95nyfqezLExabkaDLwBTKVH6XBRLuwRsASVE4G94DtArVVQZl",
@@ -339,13 +339,13 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Left-aligned circular headshot (professional male portrait on light blue background) with verified checkmark and handle below. Right side contains bold black sans-serif listicle of 8 quoted statements paired with ages (13-30), progressing through normalization, medication prescriptions, and diagnoses. Bottom third shifts to italic body text in black criticizing conventional medicine's approach to women's health. Clean white background, high contrast typography for readability and scannability.",
+      "visual_recipe": "Profile card layout with verified authority figure (Dr. Josh Axe) headshot in circular frame on left side, followed by a listicle of 8 quota-marked statements spanning ages 13–30, each debunking conventional medical advice with bold sans-serif font (~90-100% frame width). Two sentences of italicized commentary at bottom create emotional resonance around systemic failure. White background with black text for maximum contrast and readability.",
       "dominant_colors": [
         "white",
         "black",
         "light blue"
       ],
-      "text_word_count_est": 82,
+      "text_word_count_est": 120,
       "image_classified": true,
       "exemplar": "When I first got into functional medicine 20 years ago, I was shocked by how many women came into my practice struggling with hypothyroidism, PMOS, and so many other hormonal issues. One diagnosis aft",
       "url": "https://www.instagram.com/p/DgqW8f0pJ2y/",
@@ -371,11 +371,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal clean layout on off-white/light grey background. Circular profile photo (headshot of professional man in blazer and blue shirt) positioned left, approximately 120px diameter with thin light border. Name \"David Perlmutter, MD\" with blue verified checkmark in bold black sans-serif (~36pt), handle @DavidPerlmutter in lighter grey text below (~18pt). Main body text centered right: \"A reversal of ALS should get the attention of every neurologist.\" in large black sans-serif (~48-52pt, medium-to-bold weight), approximately 16 words, positioned vertically centered in upper-middle portion of frame. Lots of whitespace, premium/authority aesthetic.",
+      "visual_recipe": "Minimal white background with circular profile photo (headshot of verified MD professional) positioned left, name/credentials/handle in bold black text to the right, followed by a single powerful claim in large sans-serif font (approx 14-18 words). Clean, Twitter-like layout that emphasizes authority through credential signaling and restraint.",
       "dominant_colors": [
         "white",
         "black",
-        "light grey"
+        "blue"
       ],
       "text_word_count_est": 16,
       "image_classified": true,
@@ -403,11 +403,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Shirtless fit male model (67 years old) sitting in a gym holding dumbbells, smiling at camera against neutral cream/wood background. Large white serif headline text overlaid in lower half: \"I just turned 67. Here's everything I eat in a day to feel 40 years younger...\" Creates aspirational longevity/vitality narrative through before/after age claim paired with health/fitness visual proof.",
+      "visual_recipe": "Shirtless fit male in home gym setting (sun-lit, wood paneling backdrop) holding dumbbell, smiling directly at camera. Large serif white text overlay in lower-left quadrant: \"I just turned 67. Here's everything I eat in a day to feel 40 years younger...\" Bold, tall letterform (sans-serif or slab serif), high contrast against warm neutral background.",
       "dominant_colors": [
         "cream",
-        "brown",
-        "tan"
+        "tan",
+        "dark brown"
       ],
       "text_word_count_est": 16,
       "image_classified": true,
@@ -432,12 +432,12 @@
       "is_you": false,
       "hook": "myth-bust",
       "topic": "autoimmune",
-      "register": "authority",
+      "register": "hope",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Text-only post, no image available. Format: multi-paragraph carousel-style caption with opening hook (\"A virus most of us carry...\"), research credentialing (Stanford study + PMID citation), clinical pattern explanation, numbered 3-step protocol, and CTA (\"Comment CALM\"). Estimated 240+ words rendered as text. Would typically use clean sans-serif font on light background, moderate line spacing for readability, with possible accent colour (red/warm) on hearts and hashtags.",
+      "visual_recipe": "Text-only Facebook post with no image media. Multi-paragraph carousel/caption-style content structured as: opening hook (myth-bust on EBV), credibility layer (Stanford study + clinical observation), numbered 3-step protocol, and call-to-action (comment CALM). Likely displayed as plain white/off-white background with black text; designed for scrolling engagement and comment harvesting.",
       "dominant_colors": null,
-      "text_word_count_est": null,
+      "text_word_count_est": 0,
       "image_classified": false,
       "exemplar": "A virus most of us carry may be doing a lot more than we thought...\n\nEpstein-Barr is the virus behind mono, but it doesn’t stop there. In a landmark Stanford study, people with autoimmune conditions h",
       "url": "https://www.facebook.com/doctorwillcole/posts/pfbid0pbxGU2F1FJga4GpSEQSexf8Fwz5RBQJ5WfKgxSuXmVrSe6LgEznHEvEdBZSxWd8nl",
@@ -463,13 +463,13 @@
       "register": "hope",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Cream/off-white background with a listicle-style layout featuring a bold teal headline (\"Everything your body does to heal itself\") followed by 8 stacked items in alternating font weights—bold teal main text paired with lighter italic teal subtext explaining the mechanism. Clean typographic hierarchy with generous vertical spacing, logo/handle at bottom. No imagery or faces, purely text-based card with professional sans-serif typography.",
+      "visual_recipe": "Cream/off-white background with a listicle of 8 bold teal-blue statements in heavy-weight sans-serif (60-80% frame width), each paired with a lighter italic secondary line explaining the mechanism. The structure alternates visual weight with intro headline \"Everything your body does to heal itself\" in largest bold, followed by stacked claim-and-explanation pairs. Bottom right corner displays \"Happy Gut\" branding and bottom left \"@drpedre\" handle. No imagery, faces, or decorative elements—pure typographic hierarchy designed for scanning and sharing.",
       "dominant_colors": [
-        "#F5F5F5",
-        "#006BA6",
-        "#7FB3D5"
+        "#F5F5F0",
+        "#0066A1",
+        "#004D7A"
       ],
-      "text_word_count_est": 180,
+      "text_word_count_est": 145,
       "image_classified": true,
       "exemplar": "Your body has an incredible capacity to heal, but you have to create the right environment for it.\n\nOne of the biggest mistakes I see people make is focusing on supplements before addressing the daily",
       "url": "https://www.instagram.com/p/Df8WWNKhgiX/",
@@ -491,15 +491,15 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "myth-bust",
-      "topic": "fasting/nutrition",
+      "topic": "toxins/mould/microplastics",
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head format with a woman wearing clear-framed glasses and dark cardigan against a bright, airy background (windows with sheer curtains, plant in background). Two text overlays: serif font heading \"Reduce inflammation\" in dark navy on cream rounded box at top (medium weight, ~15% of frame), and sans-serif subheading \"simple way to reduce\" in white on semi-transparent dark navy box at bottom (~10% of frame). Clean, minimalist, professional setup with natural daylight.",
+      "visual_recipe": "Talking-head shot of woman with glasses in natural window light, shot from shoulders up against bright interior background. Two text overlays: bold white rounded box at top with serif font reading \"Reduce inflammation\", dark navy rounded box at bottom with sans-serif white text \"simple way to reduce\". Clean, minimalist aesthetic with plant in background, feminine authority positioning.",
       "dominant_colors": [
-        "cream",
-        "#2a2a2a",
-        "white"
+        "white",
+        "black",
+        "beige"
       ],
       "text_word_count_est": 12,
       "image_classified": true,
@@ -527,11 +527,10 @@
       "register": "validation",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Handwritten-style blue script on warm cream/off-white background. Light, conversational cursive font at medium-large size centered in frame. Minimal branding (Function logo in warm brown at bottom). No photography or faces—pure text card with intimate, personal tone conveyed entirely through typography and negative space.",
+      "visual_recipe": "Handwritten script in navy blue ink on a cream/beige textured background. Casual, intimate cursive font rendered at medium-large size (approx 40-50% of frame height). Minimal negative space with text centered. Function logo in burnt sienna placed at bottom. No photography, faces, or overlays—purely typographic with organic paper texture.",
       "dominant_colors": [
-        "cream",
-        "#2c3e8f",
-        "tan"
+        "#F5F1ED",
+        "#003DA5"
       ],
       "text_word_count_est": 25,
       "image_classified": true,
@@ -559,11 +558,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video frame of a woman in a light grey blazer with a microphone against a deep blue gradient background. White rounded text card overlay at bottom with teal/turquoise typography reading \"Marriage Is Not The End Of Romance\" in bold, medium-sized sans-serif font. Professional, interview-style setting emphasizing credibility and warmth.",
+      "visual_recipe": "Talking-head video frame of a professional woman in a grey/beige blazer against a solid gradient blue background (royal to cobalt), shot from shoulders-up with a contemplative expression. White rounded text card overlay at lower third in teal/turquoise sans-serif font (medium-bold weight, ~14-18pt) reading \"Marriage Is Not The End Of Romance\". Minimal text, maximum focus on the speaker's authority and introspective presence.",
       "dominant_colors": [
-        "#1e5f7f",
-        "#c0a080",
-        "#f5f5f5"
+        "#1e5a96",
+        "#7cb9d4",
+        "white"
       ],
       "text_word_count_est": 9,
       "image_classified": true,
@@ -591,11 +590,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head shot of an older male expert (Dr. Amen) against a soft blurred gray/blue background, shot in a conversational/interview style. Two bold white text overlays positioned lower-third: \"everybody\" (lighter weight) stacked above \"The Dark Side of Marijuana\" (heavier, sentence-case in a white speech bubble). High contrast between subject and background, intimate framing to build authority and trustworthiness.",
+      "visual_recipe": "Close-up talking-head shot of an older male expert (grey hair, slight forward lean suggesting urgency) against a soft blue-grey blurred background. Two short text overlays in white: \"everybody\" positioned upper-centre in light sans-serif, and \"The Dark Side of Marijuana\" in a white rounded pill-shaped callout box in the lower centre. Minimal text, high contrast, authoritative body language.",
       "dominant_colors": [
-        "gray",
-        "#FFFFFF",
-        "black"
+        "#5a6b7d",
+        "#000000",
+        "#ffffff"
       ],
       "text_word_count_est": 7,
       "image_classified": true,
@@ -623,10 +622,10 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video: woman with curly red hair, glasses, and black v-neck top shot against soft warm beige/cream background with subtle lighting. Two text overlays in white boxes/banners: \"Sleep better\" at top (larger, serif font) and \"a really simple way\" at bottom (white sans-serif). Minimal, clean aesthetic with focus on presenter's face and direct eye contact. Warm, professional home-office setting with framed artwork visible in background.",
+      "visual_recipe": "Talking-head video of a woman with curly reddish-brown hair wearing clear-framed glasses and black V-neck top, shot from shoulders up against a cream/beige textured background with soft warm lighting. Two text overlays in white/dark sans-serif: \"Sleep better\" at top center, and \"a really simple way\" mid-chest. Warm, inviting, expert-presenter aesthetic suggesting practical, actionable health advice.",
       "dominant_colors": [
-        "beige",
-        "white",
+        "cream",
+        "#F5E6D3",
         "black"
       ],
       "text_word_count_est": 7,
@@ -650,18 +649,18 @@
       "format": "image",
       "is_format_school": false,
       "is_you": false,
-      "hook": "personal-story",
+      "hook": "myth-bust",
       "topic": "sleep",
-      "register": "hope",
+      "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal white background with circular headshot portrait (tan/beige tones) positioned upper left, followed by name \"Mark Hyman, M.D.\" and verified handle @drmarkhyman in black sans-serif. Main body text in large, light-weight black sans-serif (approximately 48-56pt), split into two paragraphs with breathing room. First paragraph is permission statement (\"You're allowed to rest...\"), second is empowering call-out (\"Some of the most important...\"). No overlays, no imagery beyond the portrait circle.",
+      "visual_recipe": "Circular headshot portrait (tan/beige background) of a smiling male professional in top-left with name and verified badge, followed by two text blocks in heavy black sans-serif (medium to large font) on clean white background. First block is the main permission-granting statement, second is a smaller supporting statement. High contrast, minimal design with breathing room around text.",
       "dominant_colors": [
         "white",
         "black",
         "tan"
       ],
-      "text_word_count_est": 54,
+      "text_word_count_est": 72,
       "image_classified": true,
       "exemplar": "The holidays have a way of filling every open space on the calendar. Parties, travel, shopping, late nights, and the pressure to show up for everyone, all while the days get shorter and darker.\n\nWinte",
       "url": "https://www.instagram.com/p/Dgq4tB6BLPr/",
@@ -687,11 +686,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head shot of male presenter wearing blue-grey zip sweater and glasses, looking directly at camera with serious/thoughtful expression in well-lit indoor setting. Bottom third of frame overlaid with semi-transparent dark charcoal banner containing white sans-serif text \"Hey guys,\" (intro hook for video). Soft-focus background with colourful abstract wall art. Clean, credible aesthetic emphasising authority and expertise.\"",
+      "visual_recipe": "Talking-head format: man with glasses in dark navy/blue sweater against minimalist beige/white interior wall, shot close-up from chest up. Casual authority aesthetic (intellectual glasses, thoughtful expression). Text overlay \"Hey guys,\" in white sans-serif on semi-transparent dark banner at bottom. Clean, professional but approachable setting with soft natural lighting.",
       "dominant_colors": [
-        "navy",
-        "#4a4a4a",
-        "white"
+        "white",
+        "dark navy",
+        "blue"
       ],
       "text_word_count_est": 3,
       "image_classified": true,
@@ -715,17 +714,17 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "listicle",
-      "topic": "gut/SIBO",
-      "register": "authority",
+      "topic": "other",
+      "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal cream/off-white background with large bold teal/dark cyan headline at top (\"5 everyday habits that fight inflammation\"), smaller credential line below in matching teal. Bottom 60% shows a talking-head photo of a smiling male expert at a desk with microphone, wearing slate-blue henley. Bright lime-green accent badge with white handle/username in bottom left corner. Clean, clinical-meets-approachable aesthetic.",
+      "visual_recipe": "Minimal off-white background with large bold teal headline (~40-50pt, medium-heavy weight) stacked across upper third: \"5 everyday habits that fight inflammation\". Smaller teal subline below (~14pt, medium weight) establishing credibility: \"Triple board-certified gastroenterologist • 20+ years in medicine\". Bottom two-thirds features photo of a smiling male expert at desk with microphone in relaxed, approachable posture. Bright lime-green accent box with white handle/username positioned bottom-left. Clean, professional layout balancing text authority with relatable human presence.",
       "dominant_colors": [
-        "#F5F1E8",
+        "#F5F5F0",
         "#1B5A6B",
-        "#7AC2B8"
+        "#7BC366"
       ],
-      "text_word_count_est": 22,
+      "text_word_count_est": 35,
       "image_classified": true,
       "exemplar": "Most anti-inflammatory advice is a grocery list. I've written three books about food, and it's the biggest lever I have. But it isn't the only one.\n\nHere are 5 everyday habits that fight inflammation.",
       "url": "https://www.instagram.com/p/DgYniqCiGqQ/",
@@ -747,16 +746,16 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "comment-to-DM",
-      "topic": "other",
+      "topic": "toxins/mould/microplastics",
       "register": "authority",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Solid muted sage-green background with white serif text centered on frame. Small caps header \"MAST CELLS & HISTAMINE\" at top (light weight). Large body text in serif (mixed weights: regular and italic) dominates center: \"Why MCAS and Histamine Intolerance Aren't the Same Thing (and Why the Difference Changes Treatment)\" with key phrases italicized for emphasis. Brand handle \"@STEVENJUDGENATURPATH\" in caps at bottom. Minimal, clean, premium aesthetic with generous whitespace.",
+      "visual_recipe": "Solid muted sage-green background with centered white typography. Small all-caps header \"MAST CELLS & HISTAMINE\" in light weight at top. Main title in large serif font (mix of regular and italicized words) spanning center: \"Why MCAS and Histamine Intolerance Aren't the Same Thing (and Why the Difference Changes Treatment)\" with strategic italics on key terms. Creator handle \"@STEVENJUDGENATURPATH\" in small caps at bottom. Minimal, educational layout emphasizing the myth-bust angle through contrast of italics.",
       "dominant_colors": [
-        "#5a7d6e",
+        "#5a7d6f",
         "white"
       ],
-      "text_word_count_est": 27,
+      "text_word_count_est": 35,
       "image_classified": true,
       "exemplar": "Comment HISTAMINE to join the waitlist for my upcoming FREE webinar on all things mast cells & histamine intolerance 🔥",
       "url": "https://www.instagram.com/p/Df4MZnolCai/",
@@ -782,13 +781,13 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video format: woman with glasses and dark cardigan shot against bright, minimalist background with windows/plant; text overlays in white rounded boxes—headline \"Reduce inflammation\" positioned upper-third, secondary text \"simple way to reduce\" lower-third; warm neutral colour palette (white, cream, natural wood tones); friendly, approachable direct-to-camera framing suggesting insider knowledge.",
+      "visual_recipe": "Talking-head video of a woman with shoulder-length hair and glasses, seated indoors with bright natural light from windows behind her and potted plants visible. She wears a black cardigan over a cream/beige ribbed top. Two text overlays: \"Reduce inflammation\" in white at the top, and \"simple way to reduce\" in white at bottom. Clean, minimalist aesthetic with high natural lighting creating a trustworthy, approachable expert presence.",
       "dominant_colors": [
         "white",
-        "cream",
-        "#8B7355"
+        "black",
+        "beige"
       ],
-      "text_word_count_est": 9,
+      "text_word_count_est": 12,
       "image_classified": true,
       "exemplar": "A simple way to calm inflammation. If you're on medication or have a health condition, check with your practitioner first.",
       "url": "https://www.facebook.com/reel/1926014314784567/",
@@ -814,13 +813,13 @@
       "register": "validation",
       "has_face": false,
       "is_text_card": false,
-      "visual_recipe": "Dark background with close-up wet skin texture (droplets/moisture). Large serif white text overlay centred in frame, breaking into two stanzas: main myth-bust headline (~25 words, light weight) followed by supporting statement (~15 words, lighter italic style). Small source attribution at bottom in sans-serif. Minimal branding (top left pill-shaped label, top right icon). The wet, glistening skin creates intimate, vulnerable visual that emotionally validates the topic of body/appetite.",
+      "visual_recipe": "Close-up photo of wet/glistening skin with water droplets on dark background, with large serif white text overlay centered on the image. Main headline (~40 words, light weight) states the core myth-bust message, followed by supporting subtext. Cream pill-shaped label in top-left corner with category tag. Minimal, high-contrast composition with photo providing sensual/bodily imagery while text delivers validating message about women's hormonal cravings.",
       "dominant_colors": [
-        "brown",
-        "tan",
-        "black"
+        "#8B6F47",
+        "#000000",
+        "#FFFFFF"
       ],
-      "text_word_count_est": 45,
+      "text_word_count_est": 42,
       "image_classified": true,
       "exemplar": "“It’s not simply a lack of willpower. Your hormones, genetics, sleep, stress and stage of life all influence how hungry you feel and what you fancy eating.”\n\nIn this week’s Substack, Dr Jana Pittman b",
       "url": "https://www.instagram.com/p/DgMdzu5k3r1/",
@@ -846,13 +845,13 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking head shot of a middle-aged male against a warm wood bookshelf background (soft focus, out of frame). Overlaid white sans-serif text in medium-weight font positioned lower third: \"The Most Underrated\" (larger, upper line), \"Parkinson's Treatment\" (smaller, lower line). Clean, authoritative presentation with high contrast text against natural background. Minimal overlay, face front-and-centre establishing credibility and trust.",
+      "visual_recipe": "Close-up talking-head portrait of a credible older male professional (bookshelf background for authority) wearing dark navy blazer over black shirt. Large bold white sans-serif text overlay in two lines: \"The Most Underrated\" (top third) and \"Parkinson's Treatment\" (lower third, with \"Parkinson's\" slightly smaller), positioned center-left of frame. Clean, clinical yet accessible aesthetic.",
       "dominant_colors": [
-        "navy",
-        "white",
-        "warm beige/wood"
+        "skin tone",
+        "navy/dark blue",
+        "warm wood brown"
       ],
-      "text_word_count_est": 12,
+      "text_word_count_est": 7,
       "image_classified": true,
       "exemplar": "The most underrated Parkinson’s treatment isn’t a drug.\n\nIt doesn’t require a prescription, it’s available to almost everyone and new research suggests it may do more than just help manage symptoms.\n\n",
       "url": "https://www.facebook.com/reel/1123146263867073/",
@@ -877,14 +876,14 @@
       "topic": "longevity",
       "register": "hope",
       "has_face": true,
-      "is_text_card": false,
-      "visual_recipe": "Minimal serif typography on a soft beige/cream background. Large, elegant grey serif font (60-70% frame height) for opening narrative text. Key closing phrase \"Enjoying your life is part of taking care of it\" highlighted in teal/turquoise serif font (medium weight, ~25% frame). Small circular profile photo (Dr. Kara Fitzgerald with verified badge) at top left with username. Generous white space. No photography or illustration—pure typography-focused design with sophisticated colour blocking.",
+      "is_text_card": true,
+      "visual_recipe": "Minimal off-white/cream background with large serif typography (medium-to-heavy weight) in taupe-grey for the main narrative, then a final 2-line statement in bold teal serif as a call-to-action. Creator profile thumbnail top-left with verified badge. No photography or illustration—purely text-based with generous whitespace. High contrast between the supporting text and the emphasized conclusion to guide eye-flow.",
       "dominant_colors": [
         "#F5F1ED",
-        "#8B9A9E",
-        "#2B8A8A"
+        "#9B9B99",
+        "#1D8B8B"
       ],
-      "text_word_count_est": 62,
+      "text_word_count_est": 72,
       "image_classified": true,
       "exemplar": "What do you want to be able to say yes to 30 years from now?\n\nA trip with your oldest friend. An afternoon on the floor with your grandkids. A dinner that turns into three hours around the table.\nKeep",
       "url": "https://www.instagram.com/p/Dfzo-TviIgw/",
@@ -910,7 +909,7 @@
       "register": "validation",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Minimal text-on-white card with black serif or clean sans-serif font. Left-aligned body text in multiple short paragraphs, building from a punchy opening hook (\"I WISH MORE PEOPLE KNEW...\") through 6-7 short statements about emotional release and nervous system regulation. Attribution line at bottom in smaller, lighter grey text. No images, faces, or colour overlays—pure typography-driven design emphasizing readability and emotional impact through whitespace.",
+      "visual_recipe": "Minimal white card with left-aligned, all-caps serif or sans-serif body text in black. Opening statement in larger weight catches attention, followed by 6 stacked short paragraphs (2-4 lines each) breaking down the nervous system science. Attribution line at bottom in smaller grey text. No imagery, no faces—pure typography on clean white background emphasizing the message itself.",
       "dominant_colors": [
         "white",
         "black"
@@ -941,11 +940,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "White/light grey background with verified authority figure (Dr. Josh Axe) in circular profile photo on left side. Bold, sans-serif headline-weight black text centered right side stating the core belief-shift (\"Your brain is wired to focus on what's wrong. But you can train it to look for what's right.\"). Followed by 3 stacked body paragraphs in slightly smaller black text with high contrast. Clean, minimal layout emphasizing readability and punchy messaging with no decorative elements or overlays.",
+      "visual_recipe": "Left-aligned circular profile photo of man in light blue shirt. Main text in bold sans-serif (heavy weight, large) on clean white background, breaking copy into distinct thought blocks. Text hierarchy emphasizes core insight (\"It's called gratitude\") with generous whitespace between paragraphs. No overlays or graphics—pure typography-driven layout with authority figure credibility via photo presence.",
       "dominant_colors": [
         "white",
         "black",
-        "light grey"
+        "light blue"
       ],
       "text_word_count_est": 72,
       "image_classified": true,
@@ -973,13 +972,13 @@
       "register": "fear/urgency",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video still: middle-aged male expert in navy t-shirt, seated in office/home setting with plants and framed photos visible in soft-focused background. Bold white text overlay banner across chest with black sans-serif type (~14-18pt): \"ADHD Tied to Higher Risk of Dementia, new study finds\". Warm, natural indoor lighting. Close framing on face and upper torso to create intimacy and direct eye contact with viewer.",
+      "visual_recipe": "Talking-head format: male presenter in navy t-shirt, seated indoors with office background (windows, plants, framed pictures). Bold white text overlay on chest reads \"ADHD Tied to Higher Risk of Dementia, new study finds\" in sans-serif font. Direct camera gaze, conversational posture creates authority and engagement for stat-driven health claim.",
       "dominant_colors": [
-        "navy blue",
-        "#f5f5f0",
-        "white"
+        "#1e3a8a",
+        "#f5f5f5",
+        "#90ee90"
       ],
-      "text_word_count_est": 12,
+      "text_word_count_est": 9,
       "image_classified": true,
       "exemplar": "A new study led by University of Pittsburgh School of Medicine researchers finds that adults with attention-deficit/hyperactivity disorder (ADHD) face a significantly higher risk of developing dementi",
       "url": "https://www.facebook.com/reel/2512601199563514/",
@@ -1005,12 +1004,12 @@
       "register": "authority",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Minimal, premium text-on-solid design with deep midnight blue background (#1a0d4d). Three lines of centered, all-caps serif text: main topic in light weight (\"THE IMMUNE SYSTEM OF THE VAGINA\") followed by bold, heavier weight authority attribution (\"MOIRA BRADFIELD\"). Approximately 12 words total, vertically centered with generous whitespace. No imagery, faces, or overlays—pure typography establishing credibility and expertise.",
+      "visual_recipe": "Minimal text-card design on deep navy/midnight background. Title in thin, uppercase sans-serif (approx 30-40pt) centered mid-frame, followed by author name in bold heavy-weight sans-serif (approx 50-60pt) below. All white text, generous vertical spacing. No photography, faces, or overlays—purely typographic hierarchy emphasizing the expert authority.",
       "dominant_colors": [
         "#1a0d4d",
         "white"
       ],
-      "text_word_count_est": 12,
+      "text_word_count_est": 9,
       "image_classified": true,
       "exemplar": "If you have BV, thrush, HSV or HPV you’re going to want to support the immune system of the vagina. In this episode of The Shift vaginal ecology expert Moira @intimateecology discusses the that the sc",
       "url": "https://www.instagram.com/p/Df6UvHYyxhp/",
@@ -1036,11 +1035,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video of bearded male health practitioner (age 40-50s) in office setting wearing tan cardigan over light blue shirt, seated with professional background (bookshelf visible). Minimal text overlay: white speech bubble at bottom centre with single high-contrast line of dark text (~7 words) reading \"I rarely test MTHFR\" with green underline accent. Warm indoor lighting, neutral beige/tan palette. Close-to-mid shot framing torso and face.",
+      "visual_recipe": "Talking-head video of male practitioner in neutral cardigan against beige/cream office background with bookshelf visible behind. Minimal text overlay in white box with black sans-serif text (7 words: \"I rarely test MTHFR\") positioned lower third of frame. Warm, clinical-but-approachable setting. Direct eye contact, calm demeanor establishing credibility and authority.",
       "dominant_colors": [
         "beige",
-        "#8B7355",
-        "#4A90E2"
+        "#f5f1e8",
+        "gray"
       ],
       "text_word_count_est": 7,
       "image_classified": true,
@@ -1065,13 +1064,13 @@
       "is_you": false,
       "hook": "announcement",
       "topic": "mental-health",
-      "register": "hope",
+      "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Formal institutional setting (ornate hallway with black iron fence detail, yellow walls, polished marble floor) with a single figure in dark suit standing centered in doorway. American flags flank the composition on both sides. Lush green floral garland decorations line the sides of the corridor. Seal of office visible at top center. High-authority, establishment aesthetic—the composition reads as official/governmental announcement space with warm, stately color palette.",
+      "visual_recipe": "Formal institutional setting (official government corridor with Oval Office aesthetic): symmetrical hallway with pale yellow walls, flanked by lush green flowering topiaries on both sides. Center: man in dark suit walking through doorframe beneath official presidential seal and flags (US flag and presidential flag). Black decorative iron grille overhead, classical white pillars frame the passage. High-gloss reflective marble floor. Zero text overlay—pure authority-through-venue visual storytelling.",
       "dominant_colors": [
         "gold/yellow",
-        "black",
+        "dark navy/black",
         "white"
       ],
       "text_word_count_est": 0,
@@ -1100,11 +1099,11 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal social card with circular professional headshot portrait (top left, ~100px) of male doctor with blue checkmark verification badge, paired with simple sans-serif body text in black on white background. Text is left-aligned below the profile section, medium-weight font sized large enough to dominate the frame. No overlay, no visual effects—pure text-based announcement designed for rapid mobile scanning and shareability.",
+      "visual_recipe": "Minimal clean layout with circular cropped headshot portrait (doctor in blue shirt) positioned left, paired with large-format sans-serif body text in dark gray on white background. Subtle blue verification checkmark accent. Text is sparse and bold—approximately 12 words in medium-to-heavy weight font, sized to dominate the frame. No photo overlay or background imagery; pure typography-driven design with professional authority cues.",
       "dominant_colors": [
         "white",
-        "black",
-        "gray"
+        "dark gray",
+        "light blue"
       ],
       "text_word_count_est": 12,
       "image_classified": true,
@@ -1132,11 +1131,11 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Two-frame carousel showing a podcast interview setting. Top frame: woman in red traditional dress at microphone against weathered wood wall with shelving, caption in white sans-serif overlay (~16 words, medium-weight). Bottom frame: older man in navy at microphone, same studio background. Warm, intimate lighting emphasizing authenticity and conversation.",
+      "visual_recipe": "Two-frame carousel setup: Top frame shows a woman in a red embroidered kurta at a podcast microphone in a bright, minimalist studio with wooden paneling and brass shelving; caption overlaid in white bold sans-serif (~16 words) introducing the father's wisdom quote. Bottom frame mirrors the setup with a smiling older man in navy at the same podcast setup, maintaining visual consistency in background, lighting, and production quality. Both frames feature warm wood tones, clean shelving, and professional microphone equipment to establish credibility and intimacy of a podcast interview format.",
       "dominant_colors": [
         "cream/beige",
         "red",
-        "black"
+        "navy"
       ],
       "text_word_count_est": 16,
       "image_classified": true,
@@ -1164,13 +1163,13 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Circular headshot portrait (Dr. Josh Axe) positioned top-left in a light blue-grey background with verified checkmark. Main text body displayed in large, bold black sans-serif font on clean white background below the profile section. Text is left-aligned with generous spacing. Opening hook (\"Your brain is wired to focus on what's wrong...\") in largest font, followed by supporting statements in slightly smaller but still prominent sizing. Minimal design, high contrast, emphasis on readability over visual decoration.\"",
+      "visual_recipe": "Circular headshot of Dr. Josh Axe (verified checkmark) in top-left corner on a clean white background, with 4-5 short bold statements in large black sans-serif font stacked vertically down the frame. Text includes opening hook about brain wiring, definition of gratitude, neurochemical benefits (cortisol, serotonin), and actionable implementation tip. Minimal design, high contrast text-to-background, professional but approachable headshot.",
       "dominant_colors": [
         "white",
-        "blue",
-        "black"
+        "black",
+        "light-blue"
       ],
-      "text_word_count_est": 62,
+      "text_word_count_est": 45,
       "image_classified": true,
       "exemplar": "Gratitude costs nothing.\n\nAnd if it isn’t already an everyday habit for you, consider this your encouragement to start today.\n\nSome people gratitude journal, writing down 3 or more things they’re grat",
       "url": "https://www.facebook.com/DrJoshAxe/posts/pfbid02hAuB4sQPYExHyV8oZYytYrEp8jPLAxBXTitfcQsWMzusKJNKPvTzUTGm8UAVqmnsl",
@@ -1196,13 +1195,13 @@
       "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head portrait of an older male with beard against a soft, painted nature background (greens and blues). Bold white sans-serif text overlay at bottom in two lines: \"PARASITES AND OUR EVERYDAY HABITS\" with \"EVERYDAY HABITS\" highlighted in bright green. Minimal text, high contrast, professional health practitioner framing.",
+      "visual_recipe": "Talking-head portrait of bearded middle-aged man (shoulders up, slight head tilt) against a soft-focus illustrated nature background with muted greens and blues. Bold sans-serif text overlay in white and bright green (\"PARASITES AND OUR EVERYDAY HABITS\") positioned across lower third in high contrast, medium-heavy font weight. Minimal branding visible top-right corner. Clean, clinical but accessible aesthetic.",
       "dominant_colors": [
-        "skin tone",
+        "skin-tone",
         "blue",
         "green"
       ],
-      "text_word_count_est": 5,
+      "text_word_count_est": 7,
       "image_classified": true,
       "exemplar": "𝗔𝗿𝗲 𝗪𝗲 𝗢𝘃𝗲𝗿𝗹𝗼𝗼𝗸𝗶𝗻𝗴 𝗘𝘃𝗲𝗿𝘆𝗱𝗮𝘆 𝗛𝗲𝗮𝗹𝘁𝗵 𝗥𝗶𝘀𝗸𝘀?\n\nWe pay close attention to our pets' health, but how often do we reflect on our own everyday habits?\n\nIn this conversation ",
       "url": "https://www.facebook.com/reel/1675841720854979/",
@@ -1228,7 +1227,7 @@
       "register": "hope",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Text-only post, no image available. Simple warm seasonal greeting with heart emoji. Minimal copy (3-4 words) creating personal connection through direct address (\"our family to yours\"). High engagement likely driven by timing (Thanksgiving), emotional warmth, and community-building sentiment rather than visual assets.",
+      "visual_recipe": "Text-only post with no image available. Caption reads \"Happy Thanksgiving from our family to yours! ♥️\" — simple, warm seasonal announcement with heart emoji. Likely rendered in account's default font/styling on plain background or white space.",
       "dominant_colors": null,
       "text_word_count_est": null,
       "image_classified": false,
@@ -1252,11 +1251,11 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "myth-bust",
-      "topic": "other",
-      "register": "authority",
+      "topic": "movement/walking",
+      "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head portrait of a middle-aged male expert in dark blazer and black shirt, shot from shoulders up against a bookshelf background (signaling credibility/authority). Bold white italicized text overlay in lower half reading \"The Most Underrated Parkinson's Treatment\" with high contrast for readability on the subject's torso. Direct eye contact with camera, neutral-authoritative expression. Professional setting with curated book collection visible behind.",
+      "visual_recipe": "Talking-head portrait of an older male authority figure in black blazer against a home bookshelf backdrop. White text overlay in bold italic sans-serif positioned lower-left to center, stating \"The Most Underrated Parkinson's Treatment\" in approx 40-50pt font. High contrast, clean framing with direct eye contact and calm expression to convey expertise and trustworthiness.",
       "dominant_colors": [
         "black",
         "white",
@@ -1288,13 +1287,13 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head portrait of a smiling woman in traditional red embroidered attire with pearl necklace and bindi, with a microphone held at chest level against a soft-focus indoor background. Teal/turquoise rounded pill-shaped text overlay at bottom reading 'Sadhguru's life advice!' in white sans-serif font. Warm, authentic interview setting with natural indoor lighting.",
+      "visual_recipe": "Close-up talking-head shot of a smiling woman with dark hair wearing a red embroidered traditional Indian garment and pearl necklace, with warm indoor lighting. Bottom third features a teal/turquoise rounded pill-shaped text overlay in white sans-serif font reading \"Sadhguru's life advice!\" with the person holding a podcast microphone visible at frame edge.",
       "dominant_colors": [
         "red",
         "#7DD3C0",
         "gold"
       ],
-      "text_word_count_est": 4,
+      "text_word_count_est": 5,
       "image_classified": true,
       "exemplar": "Have you ever put someone on a pedestal, or quietly written someone off? 👇🏾\n\nRadhe Jaggi is an internationally renowned Bharatanatyam dancer and the daughter of Sadhguru. When I asked her for the be",
       "url": "https://www.instagram.com/p/DguUqOJxjDq/",
@@ -1320,13 +1319,13 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Warm, monochromatic gold/ochre photograph of a woman in a linen shirt curled up in bed, holding her abdomen in a gesture of discomfort or pain. The soft, diffused lighting and muted yellow tones create an intimate, relatable mood. Bold black sans-serif headline (~25 words) overlaid at the top in heavy font weight stating the research finding about migraine-endometriosis connection. No additional graphics or overlays—clean, photo-forward composition that conveys vulnerability and lived experience.",
+      "visual_recipe": "Warm, monochromatic golden-yellow palette shot. Close-up of a person in a soft linen shirt holding their abdomen/pelvic area in bed sheets, conveying discomfort or introspection. The image uses rich ochre and mustard tones throughout fabric and skin. Minimal text overlay (headline at top in bold black sans-serif). Intimate, vulnerable framing with shallow depth of field suggests personal health struggle.",
       "dominant_colors": [
         "#D4A574",
-        "#C9A05F",
-        "gold"
+        "#C9985F",
+        "#B8860B"
       ],
-      "text_word_count_est": 25,
+      "text_word_count_est": 16,
       "image_classified": true,
       "exemplar": "According to a new study, women with an endometriosis diagnosis are more likely to also experience migraines.\n\nOne possible explanation is that pelvic pain and migraines share underlying neuroimmune m",
       "url": "https://www.instagram.com/p/DgCQdQ-C829/",
@@ -1352,11 +1351,11 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Left-aligned circular headshot (professional photo) of a man in light blue shirt with verified checkmark and handle below. Right side: black body text on white background, organized as a bulleted listicle of prescriptive statements paired with ages (13, 15, 17, etc.), followed by italicized commentary in smaller font. Clean, minimal design with strong typography hierarchy using sans-serif font.",
+      "visual_recipe": "White background with a circular profile photo (headshot of Dr. Josh Axe in blue shirt) positioned top-left, followed by his name and handle in black sans-serif. The body is a listicle-style series of quoted statements in black text, each attributed to an age (13–30), creating an escalating narrative arc. Text is left-aligned, medium-weight sans-serif. Bottom section shifts to italic body copy in black, creating contrast and emotional weight. No additional graphics or overlays—pure text hierarchy and whitespace.\"",
       "dominant_colors": [
         "white",
-        "dark gray",
-        "light blue"
+        "black",
+        "blue"
       ],
       "text_word_count_est": 120,
       "image_classified": true,
@@ -1381,16 +1380,16 @@
       "is_you": false,
       "hook": "myth-bust",
       "topic": "mental-health",
-      "register": "fear/urgency",
+      "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal light grey/white background with verified MD authority figure (circular headshot, left-aligned) paired with large, clean sans-serif black headline text centered right. Approximately 16 words rendered in medium-to-bold weight. No additional visual elements—pure text-and-face authority design that prioritizes clarity and trustworthiness.",
+      "visual_recipe": "Circular headshot portrait of an MD (authority figure with blue verification checkmark) positioned left side, paired with clean sans-serif body text in black (medium-weight, ~20 words) centered right on pure white background. Minimal, clinical layout emphasizing credibility and clarity. Text reads: \"The same bacteria that causes gum disease has been found in the brains of people with Alzheimer's.\"",
       "dominant_colors": [
         "white",
         "black",
-        "light grey"
+        "light gray"
       ],
-      "text_word_count_est": 16,
+      "text_word_count_est": 22,
       "image_classified": true,
       "exemplar": "Here's another reason to floss.\n\nResearchers have detected Porphyromonas gingivalis, a bacterium associated with gum disease, in the brains of people with Alzheimer's disease. They've also identified ",
       "url": "https://www.instagram.com/p/Df-LckJt4qA/",
@@ -1413,14 +1412,14 @@
       "is_you": false,
       "hook": "personal-story",
       "topic": "mental-health",
-      "register": "validation",
+      "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Couple photo set in snowy holiday setting at night (Jackson Hole, WY) framed by warm cream/yellow illuminated archway structure. Two people posed together facing camera, wearing winter coats in earth tones and black. White text overlay split across two lines in bold sans-serif (black text, white background bars): \"Things We Don't Do / After 21 Years Together.\" Warm festive lighting and architectural framing creates intimate, aspirational moment.",
+      "visual_recipe": "Couple photo shot outdoors at night in a snowy, festive setting (Jackson Hole, WY). Text overlay in bold sans-serif (black text on white banner) reads \"Things We Don't Do / After 21 Years Together.\" The scene is framed by decorative illuminated archways or structures in warm cream/gold tones, creating a romantic, intimate atmosphere. Two people centered in frame, smiling, wearing winter casual wear—creates validation through relationship longevity and togetherness.",
       "dominant_colors": [
         "cream/beige",
         "black",
-        "blue"
+        "white"
       ],
       "text_word_count_est": 12,
       "image_classified": true,
@@ -1448,13 +1447,13 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Minimal white/light gray background with verified profile header (circular avatar, name, handle, blue checkmark) positioned top-left, followed by 4 left-aligned body text blocks in black sans-serif font (medium-to-large weight). Text progresses from study setup → intervention detail → control → cliffhanger ending. No images or overlays, pure text-on-white hierarchy. Clean, clinical layout that mimics social media thread structure.",
+      "visual_recipe": "Minimal clean layout with circular profile photo (headshot) top-left in light blue tint, verified checkmark and handle below. Body text in heavy black sans-serif (high contrast against white background), arranged in 4 short paragraphs with generous line spacing. Text builds narrative tension with short statements leading to cliffhanger (\"What happened after 24 weeks is remarkable...\"). No background image or overlay—pure white space with typography-driven design.",
       "dominant_colors": [
-        "#F5F5F5",
+        "white",
         "black",
-        "#4A90E2"
+        "light blue"
       ],
-      "text_word_count_est": 82,
+      "text_word_count_est": 72,
       "image_classified": true,
       "exemplar": "Is this the natural secret to thick, healthy hair? \n\nI’ve said it a thousand times, but I’ll say it again: Food. Is. Medicine.\n\nAnd it’s time we started using it like it is.\n\nWhen it comes to hair los",
       "url": "https://www.instagram.com/p/DgswLQ2mWGB/",
@@ -1480,13 +1479,13 @@
       "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head shot of a bearded man in a checkered shirt, shot from chest-up in a warm, cream/beige-toned home office with bookshelves in background. Minimal text overlay: white rounded rectangle card with large bold black sans-serif text (\"ADHD in your 40s?\") and a small green underline accent, positioned lower-third of frame. Clean, credible authority aesthetic with soft natural lighting.",
+      "visual_recipe": "Talking-head shot of a bearded man in a checkered shirt (white/grey) against warm beige interior backdrop with colourful bookshelf behind. Text overlay at bottom in white rounded box with large bold sans-serif: \"ADHD in your 40s?\" with small green underline accent. Close framing on face, natural lighting, approachable eye contact.",
       "dominant_colors": [
         "#D4A574",
         "#FFFFFF",
         "#4A4A4A"
       ],
-      "text_word_count_est": 6,
+      "text_word_count_est": 7,
       "image_classified": true,
       "exemplar": "ADHD that shows up in your 40s? Oestrogen helps your brain use dopamine, so when it swings and falls in perimenopause, focus and memory can slip. Women with ADHD tend to feel perimenopause harder and ",
       "url": "https://www.instagram.com/p/Dgt_xzoMMIv/",
@@ -1512,11 +1511,11 @@
       "register": "fear/urgency",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Video still of a man sitting on a bed in a modern hotel/bedroom setting with warm ambient lighting (golden sunset tones backlighting the headboard). Heavy white sans-serif text overlay at top (60+ pt) on semi-transparent dark band reads shocking stat about nervous system problem explosion since 2020. Bottom third shows the person in casual pose (black jacket, blue jeans) demonstrating/presenting. Natural wood and minimalist decor visible. Warm orange/golden backlit ambiance creates urgency and premium feel.",
+      "visual_recipe": "Cinematic bedroom setting with warm ambient lighting (orange/amber glow at headboard). Male creator sitting on white bed against dark wood headboard, casual attire (black/grey layers). Large white bold sans-serif text overlay (60-70pt equivalent) positioned in upper 60% of frame with orange accent stripe/bar behind key phrase \"causing brain fog, fatigue dizziness, migraines, anxiety & gut problems.\" Green potted plant visible in background right. Modern minimalist hotel/bedroom aesthetic with high ceiling and concrete/wood tones.",
       "dominant_colors": [
-        "tan",
+        "tan/beige",
         "white",
-        "#FF9500"
+        "orange/amber"
       ],
       "text_word_count_est": 72,
       "image_classified": true,
@@ -1544,11 +1543,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Speaking event footage featuring a female presenter at a podium in neutral/cream blazer. Split-screen with large burgundy branded banner (Kelora) on left showing \"Restoration over Restriction\" messaging in white serif font, and live slide on right displaying listicle-style numbered points in light blue and white text (point 02 visible with myth-busting examples like \"Can't is often...\"). Warm, professional setting with water glass and podium. Approximately 12 words visible on screen across banner and slide overlays.",
+      "visual_recipe": "Video frame of a female speaker in cream/beige linen shirt presenting at a podium during a live event. A burgundy branded banner (Kelora) with white serif typography reading \"Restoration over Restriction\" is prominently displayed stage-left. The background screen shows listicle-style text overlay in light blue and white. Warm, professional lighting with wooden podium and water pitcher foreground. Shot captures the authority and community aspect of a large practitioner event.",
       "dominant_colors": [
         "#8B4A5C",
         "#D4B5A0",
-        "#87CEEB"
+        "white"
       ],
       "text_word_count_est": 12,
       "image_classified": true,
@@ -1576,10 +1575,10 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Two smiling professionals (male in navy/khaki, female in cream wrap dress) standing shoulder-to-shoulder at a branded booth with \"kelora Restoration over restriction\" signage in dark burgundy/brown. Warm, neutral indoor event setting with curtains and professional backdrop. Clean, authentic moment-in-time photography with natural lighting emphasizing warmth and connection between the two figures.",
+      "visual_recipe": "Two professional practitioners posed smiling together at a branded event booth (Kelora \"Restoration over Restriction\" backdrop with maroon table). Woman in cream wrap dress, man in navy shirt with khaki trousers and event lanyard. Neutral warm-toned venue setting with curtains and marble flooring. Clean, aspirational event photography with no text overlaid on the image itself.",
       "dominant_colors": [
         "cream",
-        "#2d1b1b",
+        "#2d2d2d",
         "tan"
       ],
       "text_word_count_est": 0,
@@ -1608,13 +1607,13 @@
       "register": "authority",
       "has_face": false,
       "is_text_card": false,
-      "visual_recipe": "Close-up product shot of a bright magenta/pink lab tube with a checklist label showing B12 metabolic markers (Folate, Vitamin B12, Haptoglobin, Transferrin). A red/orange overlay highlight box marks \"Vitamin B12\" with a checkmark on white background. Minimal text overlay (12 words max), high contrast photography with lab specimen aesthetic. Clean, clinical but visually bold.",
+      "visual_recipe": "Close-up product shot of a bright magenta/hot-pink lab test tube or vial with a lid, angled diagonally across a white printed lab report showing vitamin B12, folate, transferrin, and haptoglobin test results with checkboxes. Warm gradient lighting creates subtle shadow. Minimal text visible on the printed form itself (lab labels). Clean, clinical aesthetic emphasizing precision and testing detail.",
       "dominant_colors": [
-        "magenta",
-        "#FF6B35",
-        "white"
+        "#FF1493",
+        "#FF6347",
+        "#F5F5F5"
       ],
-      "text_word_count_est": 12,
+      "text_word_count_est": 45,
       "image_classified": true,
       "exemplar": "Your vitamin B12 result is within the reference range.\n\nWhat exactly does that tell you? 🔍\n\nA standard serum B12 test measures the total concentration of vitamin B12 circulating in your blood. Howeve",
       "url": "https://www.facebook.com/mthfrsupportglobal/posts/pfbid02MEhAkTfWjKCSmKPJSezvrVJVtoX9n4wdaMjapyYUx9NpaD18TPj7o1j1dHFd7orfl",
@@ -1640,7 +1639,7 @@
       "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Black background with white bold sans-serif headline \"REFINED VS\" (medium-large weight), followed by bright green text \"UNREFINED SALT\" (large, eye-catching). Below: two side-by-side video thumbnails of two men in home office/library settings with bookshelves behind them. Bottom left and right corners have small white label boxes with names. Bottom right corner has green \"Unstress\" branding. Clean, educational podcast/interview format with high contrast typography.",
+      "visual_recipe": "Black background with bold white sans-serif text at top reading \"REFINED VS\" with \"UNREFINED SALT\" in bright lime green below. Two talking-head portraits of men in home/office settings with bookshelves, side-by-side in lower half. Small text labels with names beneath each face. Bright green \"Unstress\" branding badge in bottom right corner. Simple, clinical comparison-style layout.",
       "dominant_colors": [
         "black",
         "white",
@@ -1672,10 +1671,10 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video frame of a professional woman with long dark hair with grey streaks, wearing a teal/turquoise top, sitting at a microphone in an office/studio setting. White text overlay at bottom reads \"BABIES WHO\" in bold sans-serif font (heavy weight). Soft blurred background with neutral grey/white tones. Nourishing Organics logo watermark in top left corner.",
+      "visual_recipe": "Talking-head video format: woman in teal/turquoise top seated against neutral blurred office background, speaking directly to camera with microphone. Minimal text overlay in white bold sans-serif at bottom (\"BABIES WHO\"). Nourishing Organics branded logo top-left. Clean, professional setup establishing credibility and expertise.",
       "dominant_colors": [
         "teal",
-        "white",
+        "#FFFFFF",
         "black"
       ],
       "text_word_count_est": 3,
@@ -1704,11 +1703,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Two smiling women positioned shoulder-to-shoulder against a cream/off-white background, shot from torso up. One wears olive-green, the other caramel-brown; both in neutral, warm tones. Large cream speech bubble with black sans-serif text (\"Because of you, we get to keep doing what we love\") overlays their chests. Black rounded text box beneath reads \"A little end-of-year love letter from Body Institute.\" Clean, minimal typography; warm, approachable aesthetic emphasizing authenticity and community.",
+      "visual_recipe": "Two smiling women in warm neutral tones (olive, caramel, cream) against a soft beige wall, photographed shoulder-up. Large light-grey rounded speech bubble overlay centred with ~25 words in black sans-serif (medium weight, ~32pt): \"Because of you, we get to keep doing what we love.\" Below, a black rounded banner in white sans-serif text identifies source: \"A little end-of-year love letter from Body Institute.\" Clean, authentic, intimate framing emphasizing community and gratitude.",
       "dominant_colors": [
-        "cream",
-        "#D4A574",
-        "#8B7355"
+        "cream/beige",
+        "olive/khaki",
+        "caramel brown"
       ],
       "text_word_count_est": 25,
       "image_classified": true,
@@ -1736,11 +1735,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Woman in white bikini shot from behind at beach, standing in power pose overlooking ocean and shoreline. Clear blue sky fills upper 60% of frame, sandy beach and turquoise water in lower 40%. Strong contrast between skin tone, white swimwear, and deep blue sky. Shot from low angle looking upward to emphasize strength and athleticism. No text overlays on image itself.",
+      "visual_recipe": "Full-body shot of fit female subject in bikini standing on sandy beach, shot from low angle against clear bright blue sky and ocean backdrop. Subject faces away with head turned toward camera, displaying athletic physique. Bright natural sunlight creates strong contrast between tanned skin and sky. Minimal text overlay (text appears in caption only). Clean, aspirational fitness/lifestyle photography with high production value and professional composition.",
       "dominant_colors": [
-        "#1e5a96",
+        "#1a5a8a",
         "#d4a574",
-        "#f5f1e8"
+        "#87ceeb"
       ],
       "text_word_count_est": 0,
       "image_classified": true,
@@ -1768,13 +1767,13 @@
       "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking head shot of a middle-aged male practitioner wearing glasses, blurred/soft background. Bold green sans-serif text overlay at bottom in two lines: \"NORMAL BLOOD TESTS:\" (green) and \"BEYOND THE NUMBERS\" (white), approximately 10-12% of frame height. Small branded header badge top right corner. High contrast text ensures readability over face.",
+      "visual_recipe": "Close-up talking head of middle-aged male wearing glasses against soft-blurred background. Large bold green text overlay reading \"NORMAL BLOOD TESTS:\" at mid-frame with white text below reading \"BEYOND THE NUMBERS\" in all-caps. Small branding badge in top-right corner. Dark/black lower frame with minimal text overlay. High contrast green-on-dark typography designed for mobile vertical video format.",
       "dominant_colors": [
         "black",
         "green",
-        "tan/beige"
+        "flesh-tone"
       ],
-      "text_word_count_est": 6,
+      "text_word_count_est": 5,
       "image_classified": true,
       "exemplar": "Normal Tests, Still Unwell?\n\nThere’s more to understanding our health than simply looking at numbers.\n\nIn my conversation with Dr Andrew Neville, we explore why blood test results are best considered ",
       "url": "https://www.facebook.com/reel/955326607663711/",
@@ -1800,9 +1799,9 @@
       "register": "curiosity",
       "has_face": false,
       "is_text_card": false,
-      "visual_recipe": "Three-part vertical composition with bold white sans-serif text on solid purple background (top and bottom thirds), framed around a central product shot: \"Creatine is not just about muscles\" (headline with red underline accent) over a moody grayscale photo of creatine powder in a white scoop against dark textured surface, capped with \"There's a methylation connection too\" text at bottom. High contrast, premium product photography with clean typography hierarchy.",
+      "visual_recipe": "Three-part vertical card with bold purple (#7B4EDE) top and bottom sections framing a grayscale product photo. Top section: small label \"Nutritional medicine\" in light text, then large white bold headline \"Creatine is not just about muscles\" with a red underline accent. Center: high-contrast photograph of white creatine powder in a measuring scoop on dark textured surface. Bottom section: white bold text \"There's a methylation connection too\" with brand logo. Clean, modern contrast between vibrant purple typography and neutral product photography.",
       "dominant_colors": [
-        "purple",
+        "#7B4EDE",
         "white",
         "black"
       ],
@@ -1832,13 +1831,13 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Dark charcoal background with white sans-serif text on the left side. A vertical timeline with green dots at start (2013) and end (2026), connected by thin white lines with milestone labels. Professional headshot of a bearded man in glasses and navy blazer positioned on the right half. Large headline at top (\"What I'd tell myself...\"), followed by 5 key insights in white text, with 2013 and 2026 anchoring points in green. Clean, minimal layout balancing text hierarchy with authoritative professional portraiture.",
+      "visual_recipe": "Dark charcoal background with a professional headshot of a bearded man wearing glasses and a navy blazer positioned on the right side. Left side features a vertical timeline in white text with green accent dots at 2013 and 2026, connecting 5 key learnings in a clean sans-serif font (semi-bold for labels). Title at top in large white text. Minimal, clinical layout suggesting credibility and professional expertise.",
       "dominant_colors": [
-        "dark gray/charcoal",
-        "white",
-        "green"
+        "#2a3a3f",
+        "#ffffff",
+        "#1abc9c"
       ],
-      "text_word_count_est": 35,
+      "text_word_count_est": 45,
       "image_classified": true,
       "exemplar": "I saw my first patients in 2013. Almost 14 years on, this is what I'd tell the version of me sitting in that first clinic room.\n\nListen for longer than feels necessary. The detail that explains a case",
       "url": "https://www.facebook.com/elementalhealthandnutrition/posts/pfbid0LBY5rButH6GMpNkX1yj3G3q8JH1RjLzgE6ykochEiZVE5LViY8Cy7umTZD7Btwvrl",
@@ -1861,13 +1860,13 @@
       "is_you": false,
       "hook": "personal-story",
       "topic": "gut/SIBO",
-      "register": "validation",
+      "register": "hope",
       "has_face": false,
       "is_text_card": false,
-      "visual_recipe": "Close-up product shot of a clear glass jar containing layered kombucha: pale beige/tan SCOBY mother at top with floating fabric cover, golden-amber fermented liquid filling 70% of jar, shot from front with natural daylight showing liquid depth and translucence. Minimal text overlay. Warm, natural lighting emphasizing the amber glow of the fermented brew.",
+      "visual_recipe": "Close-up product shot of a glass jar containing layered Jun kombucha culture—golden-amber liquid in the lower two-thirds with a cream/beige gelatinous SCOBY layer floating on top. Shot in natural daylight against a cream/neutral linen textile background. No text overlays; pure product photography emphasizing translucency and cultural layers.",
       "dominant_colors": [
         "amber",
-        "#F5A623",
+        "#FFA500",
         "beige"
       ],
       "text_word_count_est": 0,
@@ -1896,13 +1895,13 @@
       "register": "curiosity",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head shot of smiling woman with long reddish-brown hair wearing casual grey sleeveless top, natural indoor lighting. Overlaid white serif text centered on lower half of frame, approximately 22 words split across 4 lines: \"You know what low ferritin means physiologically. But have you ever considered what it represents energetically?\" Text uses high contrast, medium-to-large font size relative to frame. Warm neutral background with muted interior setting visible behind subject.",
+      "visual_recipe": "Close-up talking-head video of a smiling woman with long auburn hair wearing a grey tank top against a neutral home background. White serif text overlaid centrally reads: \"You know what low ferritin means physiologically. But have you ever considered what it represents energetically?\" The composition creates intimacy and vulnerability through the facial expression and near-camera positioning, with high contrast white text.",
       "dominant_colors": [
-        "#8B6F47",
-        "#C9B4A0",
-        "#A0A0A0"
+        "#8B4513",
+        "#A9A9A9",
+        "#D2B48C"
       ],
-      "text_word_count_est": 22,
+      "text_word_count_est": 30,
       "image_classified": true,
       "exemplar": "Having experienced a ferritin of 2 whilst pregnant with Geordie, I know firsthand just how debilitating iron deficiency can be. From around 20 weeks, I was getting out of breath whilst SITTING.\n\nBut b",
       "url": "https://www.instagram.com/p/DgroyLAz2xE/",
@@ -1924,13 +1923,13 @@
       "is_format_school": false,
       "is_you": false,
       "hook": "myth-bust",
-      "topic": "methylation/MTHFR",
+      "topic": "lab-interpretation",
       "register": "authority",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Text-only post on Facebook (no image available). Long-form educational caption structured as progressive reveal: opens with contrasting scenario (2 patients, same medication, different responses), then uses emoji breaks (🧬 🔬) and hierarchical chunking to separate concepts (pharmacogenomics definition → specific gene example CYP2C19 → mechanism → clinical nuance → broader context → CTA). Dense, professional font; medium-to-long paragraphs transitioning to shorter punchy lines. No colour palette or visual treatment—pure text with strategic line breaks and emoji as visual anchors. Authority-driven, credibility-building structure that positions the institution as expert educator.",
+      "visual_recipe": "Text-only post on Facebook (no image available). Long-form educational caption structured as a progressive reveal: opens with a scenario/puzzle (two patients, same medication, different responses), moves through scientific explanation (pharmacogenomics, CYP2C19 gene mechanism), then layers nuance (genetics isn't the whole story—interactions, age, organ function matter), and closes with thought leadership + soft CTA. Approximately 220 words rendered in body text, likely single or double-line breaks for scannability. Emojis used sparingly (🧬, 🔬) to signal scientific credibility. High authority register through technical precision balanced with accessibility.",
       "dominant_colors": null,
-      "text_word_count_est": 230,
+      "text_word_count_est": 220,
       "image_classified": false,
       "exemplar": "Two patients receive the same medication. At the same dose. Yet their responses may differ considerably.\n\nWhy?\n\n🧬 Pharmacogenomics explores how genetic variation can influence an individual's respons",
       "url": "https://www.facebook.com/mthfrsupportglobal/posts/pfbid06hUyatFnDsbVwHuuMtER7gwgTvLxVFrvEzqUWtVLp4efRdJzbSEXujGdkYHf9C69l",
@@ -1956,13 +1955,13 @@
       "register": "humour",
       "has_face": false,
       "is_text_card": false,
-      "visual_recipe": "Lifestyle flat-lay on white background featuring a bright yellow sticky note with handwritten blue text (\"Note to self: stop buying tiny yoghurt tubs. Make 1 litre overnight.\") as the focal point, surrounded by casual desk elements (phone with beach photo, kiwi figurine, children's drawings with rainbow/smiley, blue wave sticker). Bold sans-serif text overlay at top reads \"POV: you did the maths on store-bought yoghurt\" in heavy black font on white rounded rectangle background. Clean, relatable aesthetic mixing personal scribbles with product-focused copy.",
+      "visual_recipe": "Flat-lay composition on a neutral white/grey background. White rounded rectangle banner at top with black bold sans-serif text (\"POV: you did the maths on store-bought yoghurt\"). Bright yellow sticky note in center with blue handwritten-style text (\"Note to self: stop buying tiny yoghurt tubs. Make 1 litre overnight.\"). Surrounding elements include lifestyle props (phone screenshot of beach, kiwi bird figurine, children's drawings with rainbow/smiley, blue water illustration) arranged casually around the note to convey a home/personal aesthetic. Minimal overlays, natural lighting with slight shadows.\"",
       "dominant_colors": [
         "white",
         "yellow",
-        "#71c71c"
+        "#2E5090"
       ],
-      "text_word_count_est": 35,
+      "text_word_count_est": 27,
       "image_classified": true,
       "exemplar": "Did the maths on yoghurt tubs and honestly… never again 😅\n1 litre of milk + a starter culture + one night = a week of yoghurt.\nComment YOGHURT and I'll DM you my step-by-step recipe 👇\n\n#homemadeyogh",
       "url": "https://www.instagram.com/p/DgqkS79jS8L/",
@@ -1988,11 +1987,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up talking-head selfie of a bearded man in a car wearing a gray plaid shirt and black cap, shot in natural daylight. White rounded speech bubble overlay at bottom with large black sans-serif text reading \"The best diet?\" and a small green accent line beneath. Casual, authentic environment (car interior) with soft, neutral tones builds trust and approachability.",
+      "visual_recipe": "Close-up talking-head selfie shot from inside a car with natural daylight. Man with beard wearing a plaid/checkered button-up shirt and black baseball cap, direct eye contact with camera. White rounded text box with bold black sans-serif text (\"The best diet?\") positioned lower center with a horizontal green accent line. Casual, authentic setting establishes credibility.",
       "dominant_colors": [
         "gray",
         "#4CAF50",
-        "beige"
+        "white"
       ],
       "text_word_count_est": 3,
       "image_classified": true,
@@ -2020,13 +2019,13 @@
       "register": "validation",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Close-up portrait of a woman with minimal makeup and neutral expression against a neutral gray background. Two lines of bold white sans-serif text: opening statement \"I've been plant based for over 10 years\" positioned in upper third, closing statement \"I don't bother me if you eat meat\" in lower third. Minimal graphic overlay/badge in neon green and purple at bottom edge. High contrast typography, natural lighting on face, soft focus background.",
+      "visual_recipe": "Close-up portrait of a woman with minimal makeup against a neutral gray background, shot at shoulder/head level with direct eye contact. Two overlaid text blocks in bold white sans-serif: top line reads \"I've been plant based for over 10 years\" (larger, upper-third), bottom line \"I doesn't bother me if you eat meat\" (larger, lower-third). Woman wears casual gray/purple graphic tee with subtle colorful design at neckline. Relaxed, unimpressed facial expression conveys calm confidence and subtle humor.",
       "dominant_colors": [
         "gray",
-        "#b8b8b8",
-        "white"
+        "#C9A9A6",
+        "black"
       ],
-      "text_word_count_est": 16,
+      "text_word_count_est": 18,
       "image_classified": true,
       "exemplar": "#plantbased #vegan #nutritionist #clinicalnutritionist",
       "url": "https://www.instagram.com/p/DglMmrMErs2/",
@@ -2052,9 +2051,9 @@
       "register": "curiosity",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Text-only Facebook post. Caption reads: \"Comment HISTAMINE to join the waitlist for my upcoming FREE webinar on all things mast cells & histamine intolerance 🔥\" Approximately 22 words, likely plain text in Facebook's default font. Fire emoji adds urgency/excitement. No image assets; relies entirely on engagement-driving copy (comment-gate mechanism) and topical curiosity pull (mast cells/histamine).",
+      "visual_recipe": "Text-only Facebook post with no image available. Caption uses direct call-to-action hook asking users to comment a specific keyword (HISTAMINE) to join waitlist. Likely formatted as simple text post with fire emoji (🔥) for visual accent. High engagement mechanism: low-friction participation + scarcity/exclusivity framing (waitlist, FREE webinar, upcoming). Topic centres on mast cells and histamine intolerance—niche health concern with high curiosity/pain-point salience.",
       "dominant_colors": null,
-      "text_word_count_est": 22,
+      "text_word_count_est": null,
       "image_classified": false,
       "exemplar": "Comment HISTAMINE to join the waitlist for my upcoming FREE webinar on all things mast cells & histamine intolerance 🔥",
       "url": "https://www.facebook.com/stevenjudgenaturopath/posts/pfbid02nrc7Bxb68SwUi2NRk1cvdfW9ngpRBY6axFERMKndTxGYCH7G7mPMSyZtGjmvA2BCl",
@@ -2080,11 +2079,11 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Warm-toned overhead shot of a woman in a pale yellow/gold shirt lying in bed holding her lower abdomen in discomfort. The photo uses soft, monochromatic golden lighting that creates an intimate, vulnerable mood. No text overlays—the image speaks to the pain of endometriosis through body language and colour alone.",
+      "visual_recipe": "Warm, monochromatic golden-beige photograph of a woman in bed wearing a soft yellow/ochre linen shirt, sitting cross-legged with arms wrapped around her abdomen in a posture suggesting discomfort or introspection. Shot from above at an intimate angle with minimal negative space, emphasizing vulnerability and embodied pain. No text overlay on image—relying entirely on visual storytelling to anchor the clinical stat-drop caption.",
       "dominant_colors": [
-        "#D4AF77",
-        "#C9A961",
-        "#8B7355"
+        "#D4AF8F",
+        "#C99D7F",
+        "#F5EDE0"
       ],
       "text_word_count_est": 0,
       "image_classified": true,
@@ -2112,11 +2111,11 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Group photo of 7 women in elegant evening wear (navy, cream, burgundy, patterned dresses) standing shoulder-to-shoulder against a deep burgundy branded backdrop (Kelora brand) with natural overhead lighting. Warm geometric patterned floor, soft beige ceiling. Faces fully visible, smiling, genuine candid joy—no overlaid text on image itself. Clean, lifestyle event photography capturing celebration and community.",
+      "visual_recipe": "Group photo of 7 women at a branded event standing in front of a deep burgundy/plum backdrop with repeating \"kelora\" and \"k\" logos in white text. Women wear varied elegant occasion wear (cream wraps, burgundy, navy, black and white polka dots). Warm indoor lighting with geometric patterned flooring. No text overlay on the image itself—pure lifestyle/celebration moment.",
       "dominant_colors": [
-        "burgundy",
-        "cream",
-        "navy"
+        "#5C1A47",
+        "#F5E6D3",
+        "#8B7355"
       ],
       "text_word_count_est": 0,
       "image_classified": true,
@@ -2144,10 +2143,10 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video still of a man in a sage/khaki button-up shirt positioned center-frame against a soft taupe background, with professional supplement/tincture bottles (dark glass with colorful labels: pink, purple, green, blue) arranged on three shelves behind him. White subtitle text \"Hi everyone.\" at the bottom. Clean, clinical backdrop suggests functional medicine/practitioner setting.",
+      "visual_recipe": "Talking-head video with a man in a sage-green button-up shirt speaking directly to camera against a soft taupe/beige background. Behind him are shelves stocked with amber glass bottles (supplements/tinctures), suggesting an integrative medicine/practitioner setting. Minimal on-screen text overlay reading \"Hi everyone.\" in white font with the word \"everyone\" highlighted in yellow, creating a warm, welcoming opener. The professional yet accessible environment signals authority while the casual greeting builds connection.",
       "dominant_colors": [
-        "#A87F7F",
-        "#8B6F47",
+        "taupe",
+        "#8B7355",
         "white"
       ],
       "text_word_count_est": 3,
@@ -2173,16 +2172,16 @@
       "is_you": false,
       "hook": "myth-bust",
       "topic": "fasting/nutrition",
-      "register": "validation",
+      "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Portrait photo of a smiling, approachable female doctor (blonde wavy hair, olive/khaki sleeveless top) seated against a warm beige and tan geometric background with clean architectural angles. Large white sans-serif bold text overlay positioned across the lower half: \"A doctor's honest take on food noise\" (approximately 9 words, medium-large font weight filling roughly 60% of frame width). Warm, neutral palette with high-contrast white text ensures readability and professional trustworthiness.",
+      "visual_recipe": "Warm, minimalist portrait of a smiling woman sitting on a wooden bench against a cream and taupe geometric background. Overlay text in white, bold sans-serif (60-70pt equivalent) positioned on the left side: \"A doctor's honest take on food noise\". Natural lighting, approx 40% face/60% negative space, earthy colour palette with architectural lines.",
       "dominant_colors": [
-        "beige",
-        "#8B7355",
-        "white"
+        "cream",
+        "khaki",
+        "olive"
       ],
-      "text_word_count_est": 9,
+      "text_word_count_est": 8,
       "image_classified": true,
       "exemplar": "Food noise isn’t just “thinking about food a lot”. There’s real biology behind it.\n\nGhrelin, made mostly in your stomach, tells your brain you’re hungry. Leptin, made by your fat cells, tells it you’r",
       "url": "https://www.instagram.com/p/Df8IWd2hDg_/",
@@ -2208,12 +2207,8 @@
       "register": "authority",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Talking-head video selfie shot from inside a car (natural window/daylight background). Man wearing plaid shirt and baseball cap, direct to camera. Single white text overlay on lower third reads \"The best diet?\" in bold sans-serif. Clean, minimal text placement against the natural video frame. Casual, authentic production style with no studio elements.",
-      "dominant_colors": [
-        "gray",
-        "blue",
-        "green"
-      ],
+      "visual_recipe": "Close-up talking-head selfie of bearded male practitioner in car (natural daylight through window), wearing plaid shirt and cap. White text overlay with simple hook question \"The best diet?\" in sans-serif font, positioned lower-third of frame. Minimal text, face-forward composition builds authority and relatability. Black car interior, grey/natural tones with accent of green from outside. No manipulation or stock imagery—authentic setting reinforces credibility.",
+      "dominant_colors": null,
       "text_word_count_est": 3,
       "image_classified": true,
       "exemplar": "My gardener asked me the other day what the best diet is. I get asked that all the time.\n\nThere's no one perfect diet for everybody. I've tried a lot of them myself, some pretty extreme, and some felt",
