@@ -33,5 +33,7 @@ jobs:
           GMAIL_SMTP_USER: ${{ secrets.GMAIL_SMTP_USER }}
           GMAIL_SMTP_APP_PASSWORD: ${{ secrets.GMAIL_SMTP_APP_PASSWORD }}
           SUMMARY_TO: ${{ (github.event_name == 'workflow_dispatch' && inputs.test) && secrets.SUMMARY_TEST_TO || secrets.MARIA_SUMMARY_TO }}
+          # Real sends to Maria also go to Rohan (blind copy, so Maria doesn't see his address).
+          SUMMARY_BCC: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test) && secrets.SUMMARY_TEST_TO || '' }}
           SUMMARY_CORRECTION: ${{ github.event_name == 'workflow_dispatch' && inputs.correction }}
         run: node maria-summary.mjs

@@ -136,8 +136,10 @@ both fired by schedule "my-schedule" (`@weekly`). Inputs: `onlyPostsNewerThan: "
 ## Conventions & gotchas
 
 - **Maria's weekly email (`maria-summary.yml`) is started by a Cloudflare Worker, not GitHub cron** (08/12/2026).
-  GitHub's cron ran 1–16 h late. `scheduler/` = Worker `maria-email-timer`, crons 04:30 + 05:30 UTC Monday,
-  sends only on the one that is 3pm Adelaide; secret `GITHUB_TOKEN` (fine-grained, this repo, Actions R/W,
+  GitHub's cron ran 1–16 h late. `scheduler/` = Worker `maria-email-timer`, crons `30 4 * * MON` + `30 5 * * MON`
+  (write MON, never 1 — in Cloudflare cron 1 = Sunday; that sent it on Sunday 13/12/2026). The Worker itself checks
+  it is Monday 3pm Adelaide before sending; test with a temp cron + `--var TEST_MODE:on`. Real sends BCC Rohan
+  (`SUMMARY_TEST_TO`); secret `GITHUB_TOKEN` (fine-grained, this repo, Actions R/W,
   ~1-year expiry). The email covers the week before last so every post is 7+ days old.
   Cloudflare free plan = **5 cron triggers per account** (this Worker uses 2); to test, swap a cron, don't add one,
   and allow ~15 min for a cron change to go live.

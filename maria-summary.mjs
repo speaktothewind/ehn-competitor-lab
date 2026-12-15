@@ -130,7 +130,7 @@ async function main() {
   const to = process.env.SUMMARY_TO;
   if (!to) throw new Error('SUMMARY_TO must be set.');
   const t = nodemailer.createTransport({ host: 'smtp.gmail.com', port: 465, secure: true, auth: { user, pass } });
-  await t.sendMail({ from: `Rohan Smith <${user}>`, to, subject, html });
+  await t.sendMail({ from: `Rohan Smith <${user}>`, to, bcc: process.env.SUMMARY_BCC || undefined, subject, html });
   console.log(`Sent — ${posts.length} posts. Subject: ${subject}`);
 }
 

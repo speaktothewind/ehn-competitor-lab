@@ -4,7 +4,7 @@ compatibility_date = "2026-11-01"
 workers_dev = false
 
 [triggers]
-crons = ["30 4 * * 1", "30 5 * * 1"]
+crons = ["30 4 * * MON", "30 5 * * MON"]  # MON, not 1: in Cloudflare cron 1 = Sunday
 
 [observability]
 enabled = true
