@@ -1,65 +1,18 @@
 {
-  "week": "2026-11-30/2026-12-06",
-  "measurement_date": "2026-12-14",
+  "week": "2026-12-07/2026-12-13",
+  "measurement_date": "2026-12-21",
   "note": "Engagement from Zernio native /analytics (current cumulative) at the snapshot date. GBP excluded by Zernio /analytics. Compare on engagementRate, not raw counts \u2014 baseline weeks are older. Tiny sample: directional only.",
   "results": [
     {
-      "day": "Mon 2026-11-30",
-      "ehn_topic": "Six months after the baby and still running on empty: the depletion nobody re-checks",
-      "winning_format": "charcoal-card",
-      "face_branded": false,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "brief_1",
-        "modelled_on": "natkringoudis",
-        "score": 31.85
-      },
-      "slot_times": {
-        "facebook": "07:30",
-        "instagram": "17:30",
-        "googlebusiness": "17:30"
-      },
-      "engagement": {
-        "facebook": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.facebook.com/1587872033348543/posts/1836921828443561",
-          "days_post_publish": 14,
-          "saves": 0,
-          "reach": 53,
-          "impressions": 94,
-          "engagementRate": 0
-        },
-        "instagram": {
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/p/DgW0rydDVha/",
-          "days_post_publish": 14,
-          "saves": 0,
-          "reach": 57,
-          "impressions": 143,
-          "engagementRate": 0
-        },
-        "googlebusiness": {
-          "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2Nk9VWjZUS3dmZmtxampOSUMzNWt3"
-        }
-      }
-    },
-    {
-      "day": "Thu 2026-12-03",
-      "ehn_topic": "What health habit did you pick up from your parents, good or bad?",
+      "day": "Tue 2026-12-08",
+      "ehn_topic": "Almost 14 years in practice: what I'd tell myself in my first year",
       "winning_format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
         "type": "archetype",
-        "source": "brief_8",
-        "modelled_on": "figuringout.co",
-        "score": 10.04
+        "source": "pivot_library",
+        "modelled_on": "drmarkhyman",
+        "score": 6.36
       },
       "slot_times": {
         "facebook": "07:30",
@@ -68,45 +21,45 @@
       },
       "engagement": {
         "facebook": {
-          "likes": 7,
+          "likes": 18,
           "comments": 1,
           "shares": 0,
-          "total": 8,
-          "url": "https://www.facebook.com/1587872033348543/posts/1840664084736002",
-          "days_post_publish": 11,
+          "total": 19,
+          "url": "https://www.facebook.com/1587872033348543/posts/1847351010733976",
+          "days_post_publish": 13,
           "saves": 0,
-          "reach": 229,
-          "impressions": 392,
-          "engagementRate": 2.04
+          "reach": 504,
+          "impressions": 761,
+          "engagementRate": 2.5
         },
         "instagram": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
-          "total": 2,
-          "url": "https://www.instagram.com/p/Dgei2NZEX8u/",
-          "days_post_publish": 11,
+          "total": 3,
+          "url": "https://www.instagram.com/p/DgrazL_DJ2K/",
+          "days_post_publish": 13,
           "saves": 0,
-          "reach": 116,
-          "impressions": 198,
-          "engagementRate": 1.01
+          "reach": 96,
+          "impressions": 158,
+          "engagementRate": 1.9
         },
         "googlebusiness": {
           "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpyY2hDUThQZjA0MmxSLU9YOElYMFFn"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpHakx1NjJKYWVjbmhyOGlCTC1zcGh3"
         }
       }
     },
     {
-      "day": "Fri 2026-12-04",
-      "ehn_topic": "Light dinner, broken sleep: why a proper dinner with carbs can help you sleep through",
+      "day": "Thu 2026-12-10",
+      "ehn_topic": "Three good things before bed: gratitude, sleep, and when it won't be enough",
       "winning_format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
-        "type": "format_pattern",
+        "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": null,
-        "score": null
+        "modelled_on": "doctorwillcole",
+        "score": 29.85
       },
       "slot_times": {
         "facebook": "07:30",
@@ -115,45 +68,45 @@
       },
       "engagement": {
         "facebook": {
-          "likes": 7,
-          "comments": 2,
-          "shares": 0,
-          "total": 9,
-          "url": "https://www.facebook.com/1587872033348543/posts/1841924441276633",
-          "days_post_publish": 10,
-          "saves": 0,
-          "reach": 138,
-          "impressions": 273,
-          "engagementRate": 3.3
-        },
-        "instagram": {
-          "likes": 0,
+          "likes": 3,
           "comments": 0,
           "shares": 0,
-          "total": 0,
-          "url": "https://www.instagram.com/p/DghHx5IiNdz/",
-          "days_post_publish": 10,
+          "total": 3,
+          "url": "https://www.facebook.com/1587872033348543/posts/1850207790448298",
+          "days_post_publish": 11,
           "saves": 0,
-          "reach": 49,
-          "impressions": 102,
-          "engagementRate": 0
+          "reach": 52,
+          "impressions": 99,
+          "engagementRate": 3.03
+        },
+        "instagram": {
+          "likes": 1,
+          "comments": 1,
+          "shares": 0,
+          "total": 2,
+          "url": "https://www.instagram.com/p/DgwkpGRiLoE/",
+          "days_post_publish": 11,
+          "saves": 0,
+          "reach": 51,
+          "impressions": 126,
+          "engagementRate": 1.59
         },
         "googlebusiness": {
           "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp2YklWWnpqc01YU1VvOTJKYXhXSlNn"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDplVFE5SDRqMi1wbnZoalN0LV95bnpB"
         }
       }
     },
     {
-      "day": "Sun 2026-12-06",
-      "ehn_topic": "Pace of ageing myth-bust: simple strategies beat NMN-style longevity supplements",
+      "day": "Sat 2026-12-12",
+      "ehn_topic": "Glyphosate on our food, without the panic",
       "winning_format": "creative-headshot",
       "face_branded": true,
       "lab_attribution": {
-        "type": "format_pattern",
+        "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": null,
-        "score": null
+        "modelled_on": "doctorwillcole",
+        "score": 66.53
       },
       "slot_times": {
         "facebook": "07:30",
@@ -162,43 +115,92 @@
       },
       "engagement": {
         "facebook": {
-          "likes": 8,
+          "likes": 6,
           "comments": 0,
           "shares": 0,
-          "total": 8,
-          "url": "https://www.facebook.com/1587872033348543/posts/1844600501009027",
-          "days_post_publish": 8,
+          "total": 6,
+          "url": "https://www.facebook.com/1587872033348543/posts/1852927646842979",
+          "days_post_publish": 9,
           "saves": 0,
-          "reach": 313,
-          "impressions": 494,
-          "engagementRate": 1.62
+          "reach": 202,
+          "impressions": 315,
+          "engagementRate": 1.9
         },
         "instagram": {
           "likes": 1,
           "comments": 0,
           "shares": 0,
           "total": 1,
-          "url": "https://www.instagram.com/p/DgmReXGDG7Z/",
-          "days_post_publish": 8,
-          "saves": 0,
-          "reach": 65,
-          "impressions": 102,
-          "engagementRate": 0.98
+          "url": "https://www.instagram.com/p/Dg1uM-PDaAu/",
+          "days_post_publish": 9,
+          "saves": 1,
+          "reach": 85,
+          "impressions": 131,
+          "engagementRate": 1.53
         },
         "googlebusiness": {
           "views": null,
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDoxUWFTeE9YVVdSZUE2VGtmUDd5c2ZB"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpObTYtSTFzRVpRWHZHVlZ2eGlrMXZn"
         }
       }
     },
     {
-      "day": "Wed 2026-12-02",
-      "ehn_topic": "Your gums and your brain: what 59 studies say about gum disease, tooth loss and dementia",
+      "day": "Sun 2026-12-13",
+      "ehn_topic": "Felt flat all year? The five blood tests I'd want before 2027",
+      "winning_format": "creative-design",
+      "face_branded": false,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drmarkhyman",
+        "score": 19.04
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "engagement": {
+        "facebook": {
+          "likes": 4,
+          "comments": 0,
+          "shares": 1,
+          "total": 5,
+          "url": "https://www.facebook.com/1587872033348543/posts/1854308543371556",
+          "days_post_publish": 8,
+          "saves": 0,
+          "reach": 133,
+          "impressions": 208,
+          "engagementRate": 2.4
+        },
+        "instagram": {
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "total": 1,
+          "url": "https://www.instagram.com/p/Dg4SytGiBhP/",
+          "days_post_publish": 8,
+          "saves": 0,
+          "reach": 49,
+          "impressions": 78,
+          "engagementRate": 1.28
+        },
+        "googlebusiness": {
+          "views": null,
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp5RkQ2ZkM3VGZfWUxuS0hhR3pBdXp3"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-12-07",
+      "ehn_topic": "Your teenage daughter is flat, tired and teary: check her iron first",
       "winning_format": "video",
       "face_branded": null,
       "lab_attribution": {
-        "type": "video",
-        "source": "video_post"
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drdanielamen",
+        "score": 24.34
       },
       "slot_times": {
         "facebook": "07:30",
@@ -207,28 +209,28 @@
       },
       "engagement": {
         "facebook": {
-          "likes": 2,
-          "comments": 0,
-          "shares": 0,
-          "total": 2,
-          "url": "https://www.facebook.com/reel/1092797360436191/",
-          "days_post_publish": 12,
-          "saves": 0,
-          "reach": 39,
-          "impressions": 53,
-          "engagementRate": 3.77
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
         },
         "instagram": {
-          "likes": 1,
-          "comments": 0,
-          "shares": 0,
-          "total": 1,
-          "url": "https://www.instagram.com/reel/Dgb-LLHBNk9/",
-          "days_post_publish": 12,
-          "saves": 0,
-          "reach": 137,
-          "impressions": 161,
-          "engagementRate": 0.62
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
         },
         "googlebusiness": {
           "views": null,
@@ -237,8 +239,8 @@
       }
     },
     {
-      "day": "Sat 2026-12-05",
-      "ehn_topic": "My TruAge result (biological age 54 at nearly 51, pace of ageing 0.8) and why the best-researched longevity supplements are the boring ones: fish oil and a multivitamin (DO-HEALTH, COSMOS)",
+      "day": "Fri 2026-12-11",
+      "ehn_topic": "What's the best diet? There's no one diet for everyone; eat whole foods and small amounts of lots of different things (plant variety and the gut)",
       "winning_format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -252,28 +254,75 @@
       },
       "engagement": {
         "facebook": {
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
+        },
+        "instagram": {
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
+        },
+        "googlebusiness": {
+          "views": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "day": "Wed 2026-12-09",
+      "ehn_topic": "ADHD that shows up in your 40s: why perimenopause can unmask it",
+      "winning_format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "drdanielamen",
+        "score": 15.32
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "engagement": {
+        "facebook": {
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "total": 7,
+          "url": "https://www.facebook.com/reel/1871431343857570/",
+          "days_post_publish": 12,
+          "saves": 0,
+          "reach": 129,
+          "impressions": 159,
+          "engagementRate": 4.4
+        },
+        "instagram": {
           "likes": 12,
-          "comments": 1,
-          "shares": 0,
+          "comments": 0,
+          "shares": 1,
           "total": 13,
-          "url": "https://www.facebook.com/reel/1840508393848324/",
-          "days_post_publish": 9,
-          "saves": 0,
-          "reach": 283,
-          "impressions": 362,
-          "engagementRate": 3.59
-        },
-        "instagram": {
-          "likes": 4,
-          "comments": 1,
-          "shares": 0,
-          "total": 5,
-          "url": "https://www.instagram.com/reel/Dgjss2IBYt_/",
-          "days_post_publish": 9,
-          "saves": 0,
-          "reach": 216,
-          "impressions": 277,
-          "engagementRate": 1.81
+          "url": "https://www.instagram.com/reel/Dgt_xzoMMIv/",
+          "days_post_publish": 12,
+          "saves": 2,
+          "reach": 254,
+          "impressions": 325,
+          "engagementRate": 4.62
         },
         "googlebusiness": {
           "views": null,
@@ -282,43 +331,45 @@
       }
     },
     {
-      "day": "Tue 2026-12-01",
-      "ehn_topic": "New Australian study (Shine et al., JMIR Form Res 2026): 78.5% of 1,000 posts from 100 big nutrition influencers on Instagram and TikTok were misinformation; 76 of 100 promoted supplements; only 24 of 100 had a verifiable nutrition qualification.",
+      "day": "Fri 2026-12-11",
+      "ehn_topic": "Most of what I look for comes down to two questions: what's too much, and what's missing",
       "winning_format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
         "type": "video",
-        "source": "talking_post"
+        "source": "extra_reel",
+        "modelled_on": "drmarkhyman",
+        "score": 8.99
       },
       "slot_times": {
-        "facebook": "10:48",
-        "instagram": "17:30",
+        "facebook": "12:45",
+        "instagram": "12:45",
         "googlebusiness": "17:30"
       },
       "engagement": {
         "facebook": {
-          "likes": 25,
-          "comments": 2,
-          "shares": 0,
-          "total": 27,
-          "url": "https://www.facebook.com/reel/2605570359929602/",
-          "days_post_publish": 13,
-          "saves": 0,
-          "reach": 607,
-          "impressions": 732,
-          "engagementRate": 3.69
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
         },
         "instagram": {
-          "likes": 22,
-          "comments": 1,
-          "shares": 5,
-          "total": 28,
-          "url": "https://www.instagram.com/reel/DgZZTxgBQ3G/",
-          "days_post_publish": 13,
-          "saves": 4,
-          "reach": 565,
-          "impressions": 719,
-          "engagementRate": 4.45
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "total": null,
+          "url": null,
+          "days_post_publish": null,
+          "saves": null,
+          "reach": null,
+          "impressions": null,
+          "engagementRate": null
         },
         "googlebusiness": {
           "views": null,
@@ -328,33 +379,23 @@
     }
   ],
   "analysis": {
-    "computed_at": "2026-12-14T09:33:00",
+    "computed_at": "2026-12-21T09:14:38",
     "method": "avg over posts of (FB total + IG total), grouped by attribution type:source. GBP excluded (no Zernio analytics). Tiny sample \u2014 judge on the Lab's \u00d7median outlier primary, ENG secondary.",
     "by_attribution": {
-      "archetype:brief_1": {
-        "posts": 1,
-        "avg_engagement": 0.0,
-        "avg_ig_engagement_rate": 0.0
+      "archetype:pivot_library": {
+        "posts": 6,
+        "avg_engagement": 12.0,
+        "avg_ig_engagement_rate": 2.18
       },
-      "archetype:brief_8": {
+      "video:extra_reel": {
         "posts": 1,
-        "avg_engagement": 10.0,
-        "avg_ig_engagement_rate": 1.01
-      },
-      "format_pattern:pivot_library": {
-        "posts": 2,
-        "avg_engagement": 9.0,
-        "avg_ig_engagement_rate": 0.49
+        "avg_engagement": null,
+        "avg_ig_engagement_rate": null
       },
       "video:talking_post": {
-        "posts": 2,
-        "avg_engagement": 36.5,
-        "avg_ig_engagement_rate": 3.13
-      },
-      "video:video_post": {
         "posts": 1,
-        "avg_engagement": 3.0,
-        "avg_ig_engagement_rate": 0.62
+        "avg_engagement": null,
+        "avg_ig_engagement_rate": null
       }
     }
   }

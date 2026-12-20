@@ -1,52 +1,19 @@
 {
-  "week": "2026-12-07/2026-12-13",
-  "generated_at": "2026-12-14T09:32:51",
+  "week": "2026-12-14/2026-12-20",
+  "generated_at": "2026-12-21T09:14:28",
   "note": "Seeded by lab_results_push.py from the pipeline's batch-week.json (attribution stamped at generation); permalinks filled from Zernio /posts.",
   "posts": [
     {
-      "day": "Tue 2026-12-08",
-      "ehn_topic": "Almost 14 years in practice: what I'd tell myself in my first year",
-      "format": "creative-headshot",
-      "face_branded": true,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "pivot_library",
-        "modelled_on": "drmarkhyman",
-        "score": 6.36
-      },
-      "slot_times": {
-        "facebook": "07:30",
-        "instagram": "17:30",
-        "googlebusiness": "17:30"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1847351010733976",
-          "posted_at": "2026-12-07T21:01:54.213Z"
-        },
-        "instagram": {
-          "kind": "single_image",
-          "url": "https://www.instagram.com/p/DgrazL_DJ2K/",
-          "posted_at": "2026-12-08T07:01:05.053Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpHakx1NjJKYWVjbmhyOGlCTC1zcGh3",
-          "posted_at": "2026-12-08T07:00:51.682Z"
-        }
-      }
-    },
-    {
-      "day": "Thu 2026-12-10",
-      "ehn_topic": "Three good things before bed: gratitude, sleep, and when it won't be enough",
+      "day": "Thu 2026-12-17",
+      "ehn_topic": "Catching every bug going this year? What 'run down' can look like on a blood test",
       "format": "charcoal-card",
       "face_branded": false,
       "lab_attribution": {
         "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": "doctorwillcole",
-        "score": 29.85
+        "modelled_on": "drmarkhyman",
+        "score": 46.18,
+        "face_branded": false
       },
       "slot_times": {
         "facebook": "07:30",
@@ -56,65 +23,32 @@
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1850207790448298",
-          "posted_at": "2026-12-09T21:01:49.197Z"
+          "url": "https://www.facebook.com/635237239872498_1859265349542542",
+          "posted_at": "2026-12-16T21:01:09.638Z"
         },
         "instagram": {
-          "kind": "carousel_5_slides",
-          "url": "https://www.instagram.com/p/DgwkpGRiLoE/",
-          "posted_at": "2026-12-10T07:03:23.314Z"
+          "kind": "carousel_4_slides",
+          "url": "https://www.instagram.com/p/DhCmBwqDlKM/",
+          "posted_at": "2026-12-17T07:01:41.357Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDplVFE5SDRqMi1wbnZoalN0LV95bnpB",
-          "posted_at": "2026-12-10T07:03:02.674Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpqVFZfUllxLVBJajNVQTg2RFp3emxR",
+          "posted_at": "2026-12-17T07:01:09.819Z"
         }
       }
     },
     {
-      "day": "Sat 2026-12-12",
-      "ehn_topic": "Glyphosate on our food, without the panic",
-      "format": "creative-headshot",
-      "face_branded": true,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "pivot_library",
-        "modelled_on": "doctorwillcole",
-        "score": 66.53
-      },
-      "slot_times": {
-        "facebook": "07:30",
-        "instagram": "17:30",
-        "googlebusiness": "17:30"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1852927646842979",
-          "posted_at": "2026-12-11T21:01:18.415Z"
-        },
-        "instagram": {
-          "kind": "single_image",
-          "url": "https://www.instagram.com/p/Dg1uM-PDaAu/",
-          "posted_at": "2026-12-12T07:03:07.205Z"
-        },
-        "googlebusiness": {
-          "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpObTYtSTFzRVpRWHZHVlZ2eGlrMXZn",
-          "posted_at": "2026-12-12T07:02:47.619Z"
-        }
-      }
-    },
-    {
-      "day": "Sun 2026-12-13",
-      "ehn_topic": "Felt flat all year? The five blood tests I'd want before 2027",
+      "day": "Fri 2026-12-18",
+      "ehn_topic": "Dizzy when you stand up, heart racing, brain fog? POTS often starts after a virus",
       "format": "creative-design",
       "face_branded": false,
       "lab_attribution": {
         "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": "drmarkhyman",
-        "score": 19.04
+        "modelled_on": "doctorwillcole",
+        "score": 128.76,
+        "face_branded": false
       },
       "slot_times": {
         "facebook": "07:30",
@@ -124,31 +58,101 @@
       "platforms": {
         "facebook": {
           "kind": "image",
-          "url": "https://www.facebook.com/635237239872498_1854308543371556",
-          "posted_at": "2026-12-12T21:01:09.116Z"
+          "url": "https://www.facebook.com/635237239872498_1860462202756190",
+          "posted_at": "2026-12-17T21:00:56.450Z"
         },
         "instagram": {
           "kind": "single_image",
-          "url": "https://www.instagram.com/p/Dg4SytGiBhP/",
-          "posted_at": "2026-12-13T07:01:16.668Z"
+          "url": "https://www.instagram.com/p/DhFKwKNivRj/",
+          "posted_at": "2026-12-18T07:01:11.065Z"
         },
         "googlebusiness": {
           "kind": "hook_card",
-          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDp5RkQ2ZkM3VGZfWUxuS0hhR3pBdXp3",
-          "posted_at": "2026-12-13T07:00:58.816Z"
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpNanRVSE5ibUdPTDR6NHNuQzFVb2dR",
+          "posted_at": "2026-12-18T07:00:51.647Z"
         }
       }
     },
     {
-      "day": "Mon 2026-12-07",
-      "ehn_topic": "Your teenage daughter is flat, tired and teary: check her iron first",
-      "format": "video",
-      "face_branded": null,
+      "day": "Sat 2026-12-19",
+      "ehn_topic": "Turn the bathroom lights off for your evening shower: dim light in the last hour helps you sleep",
+      "format": "creative-design",
+      "face_branded": false,
       "lab_attribution": {
         "type": "archetype",
         "source": "pivot_library",
-        "modelled_on": "drdanielamen",
-        "score": 24.34
+        "modelled_on": "doctorwillcole",
+        "score": 20.31,
+        "face_branded": false
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1861669169302160",
+          "posted_at": "2026-12-18T21:00:57.209Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DhHvsOyihGJ/",
+          "posted_at": "2026-12-19T07:02:25.387Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpiajhmZlN0cEUwVHFCVmdSZlpQRjhn",
+          "posted_at": "2026-12-19T07:02:07.191Z"
+        }
+      }
+    },
+    {
+      "day": "Sun 2026-12-20",
+      "ehn_topic": "Inflammation isn't only about what's on your plate: five everyday habits that matter too, and the blood tests that show it",
+      "format": "creative-headshot",
+      "face_branded": true,
+      "lab_attribution": {
+        "type": "archetype",
+        "source": "pivot_library",
+        "modelled_on": "theguthealthmd",
+        "score": 11.13,
+        "face_branded": true
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "image",
+          "url": "https://www.facebook.com/635237239872498_1862892989179778",
+          "posted_at": "2026-12-19T21:00:48.146Z"
+        },
+        "instagram": {
+          "kind": "single_image",
+          "url": "https://www.instagram.com/p/DhKUW6hit9F/",
+          "posted_at": "2026-12-20T07:01:20.341Z"
+        },
+        "googlebusiness": {
+          "kind": "hook_card",
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpVNVc4aGtHZHI4TGZ3RzByMEM1bWFn",
+          "posted_at": "2026-12-20T07:01:00.018Z"
+        }
+      }
+    },
+    {
+      "day": "Mon 2026-12-14",
+      "ehn_topic": "Hair thinning isn't always genetic: low ferritin in 46% of women with sudden shedding (Karakoyun 2025)",
+      "format": "video",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "video_post",
+        "modelled_on": "drjoshaxe",
+        "score": 5.77
       },
       "slot_times": {
         "facebook": "07:30",
@@ -158,13 +162,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": null,
-          "posted_at": null
+          "url": "https://www.facebook.com/watch/?v=1197200242809271",
+          "posted_at": "2026-12-13T21:01:35.388Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/Dgo2QxUIkXr/",
-          "posted_at": "2026-12-07T07:03:43.268Z"
+          "url": "https://www.instagram.com/reel/Dg63oAEMdpo/",
+          "posted_at": "2026-12-14T07:01:51.470Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -174,8 +178,42 @@
       }
     },
     {
-      "day": "Fri 2026-12-11",
-      "ehn_topic": "What's the best diet? There's no one diet for everyone; eat whole foods and small amounts of lots of different things (plant variety and the gut)",
+      "day": "Wed 2026-12-16",
+      "ehn_topic": "Taking iron for months and your levels still won't budge? Three questions worth asking",
+      "format": "talking-head",
+      "face_branded": null,
+      "lab_attribution": {
+        "type": "video",
+        "source": "talking_post",
+        "modelled_on": "natkringoudis",
+        "score": 390.62
+      },
+      "slot_times": {
+        "facebook": "07:30",
+        "instagram": "17:30",
+        "googlebusiness": "17:30"
+      },
+      "platforms": {
+        "facebook": {
+          "kind": "video",
+          "url": "https://www.facebook.com/watch/?v=2352036385640004",
+          "posted_at": "2026-12-15T21:01:06.150Z"
+        },
+        "instagram": {
+          "kind": "video",
+          "url": "https://www.instagram.com/reel/DhABSp2hIAE/",
+          "posted_at": "2026-12-16T07:02:39.311Z"
+        },
+        "googlebusiness": {
+          "kind": "video",
+          "url": null,
+          "posted_at": null
+        }
+      }
+    },
+    {
+      "day": "Tue 2026-12-15",
+      "ehn_topic": "How low iodine can chain through a slow thyroid, vitamin B2, MTHFR and methylfolate to dopamine and reward-seeking (theory, checked with testing)",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
@@ -190,13 +228,13 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=2215590532728067",
-          "posted_at": "2026-12-10T21:01:15.439Z"
+          "url": "https://www.facebook.com/watch/?v=1604008998411091",
+          "posted_at": "2026-12-14T21:01:49.438Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DgzJiHcz1eg/",
-          "posted_at": "2026-12-11T07:04:32.912Z"
+          "url": "https://www.instagram.com/reel/Dg9ch_xIoH-/",
+          "posted_at": "2026-12-15T07:03:25.017Z"
         },
         "googlebusiness": {
           "kind": "video",
@@ -206,49 +244,13 @@
       }
     },
     {
-      "day": "Wed 2026-12-09",
-      "ehn_topic": "ADHD that shows up in your 40s: why perimenopause can unmask it",
-      "format": "talking-head",
-      "face_branded": null,
-      "lab_attribution": {
-        "type": "archetype",
-        "source": "pivot_library",
-        "modelled_on": "drdanielamen",
-        "score": 15.32
-      },
-      "slot_times": {
-        "facebook": "07:30",
-        "instagram": "17:30",
-        "googlebusiness": "17:30"
-      },
-      "platforms": {
-        "facebook": {
-          "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=1871431343857570",
-          "posted_at": "2026-12-08T21:02:20.093Z"
-        },
-        "instagram": {
-          "kind": "video",
-          "url": "https://www.instagram.com/reel/Dgt_xzoMMIv/",
-          "posted_at": "2026-12-09T07:03:15.204Z"
-        },
-        "googlebusiness": {
-          "kind": "video",
-          "url": null,
-          "posted_at": null
-        }
-      }
-    },
-    {
-      "day": "Fri 2026-12-11",
-      "ehn_topic": "Most of what I look for comes down to two questions: what's too much, and what's missing",
+      "day": "Thu 2026-12-17",
+      "ehn_topic": "The questions Rohan asks in clinic to screen for high oxalates (home-grown greens, dream recall and B6, early grey hair and oxidative stress, diet), then confirming with an organic acids test or a 24-hour urine",
       "format": "talking-head",
       "face_branded": null,
       "lab_attribution": {
         "type": "video",
-        "source": "extra_reel",
-        "modelled_on": "drmarkhyman",
-        "score": 8.99
+        "source": "extra_reel"
       },
       "slot_times": {
         "facebook": "12:45",
@@ -258,18 +260,18 @@
       "platforms": {
         "facebook": {
           "kind": "video",
-          "url": "https://www.facebook.com/watch/?v=3399156876937630",
-          "posted_at": "2026-12-11T02:15:48.034Z"
+          "url": "https://www.facebook.com/watch/?v=1523810059846547",
+          "posted_at": "2026-12-17T02:15:50.500Z"
         },
         "instagram": {
           "kind": "video",
-          "url": "https://www.instagram.com/reel/DgyojxSB1LE/",
-          "posted_at": "2026-12-11T02:16:27.484Z"
+          "url": "https://www.instagram.com/reel/DhCFaJpAlJ0/",
+          "posted_at": "2026-12-17T02:17:28.026Z"
         },
         "googlebusiness": {
           "kind": "video",
-          "url": null,
-          "posted_at": null
+          "url": "https://local.google.com/place?id=15472767122405664068&use=posts&lpsid=CAIQACoeChxtc3BfaDpqVFZfUllxLVBJajNVQTg2RFp3emxR",
+          "posted_at": "2026-12-17T07:01:09.819Z"
         }
       }
     }
