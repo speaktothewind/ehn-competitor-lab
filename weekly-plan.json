@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-14",
-  "generated_at": "2026-12-14T09:02:17.197Z",
+  "week": "2026-12-20",
+  "generated_at": "2026-12-20T21:29:07.141Z",
   "schema_version": 2,
   "feed_role": "Lab = generator/feed. The clinic SM pipeline (cockpit) owns GATE-1 dedupe, floor-locked rendering, the single preview, and publishing.",
   "dry_run": false,
@@ -42,25 +42,22 @@
       "text-only"
     ],
     "hooks": [
-      "question-bait",
-      "personal-story",
-      "listicle",
-      "comment-to-DM",
+      "humour",
       "announcement",
       "myth-bust",
-      "humour",
-      "stat-drop"
+      "other",
+      "question-bait",
+      "personal-story",
+      "listicle"
     ],
     "topics": [
       "lab-interpretation",
       "hormones/perimenopause",
       "fasting/nutrition",
-      "other",
-      "gut/SIBO",
-      "autoimmune",
       "longevity",
       "mental-health",
-      "sleep"
+      "movement/walking",
+      "gut/SIBO"
     ]
   },
   "posts": [
@@ -68,31 +65,31 @@
       "slot": 1,
       "modelled_on": {
         "account": "natkringoudis",
-        "score": 1417.54,
+        "score": 1271.32,
         "platform": "instagram",
         "region": "au",
         "url": "https://www.instagram.com/p/DgOELT5zySd/",
         "post_date": "2026-11-26"
       },
       "format": "image",
-      "hook": "question-bait",
+      "hook": "humour",
       "topic": "lab-interpretation",
       "register": "humour",
       "has_face": false,
       "is_text_card": true,
-      "visual_recipe": "Solid rose/coral pink background (#E85A7F) with diagonal light-to-dark gradient overlay. Large bold white sans-serif text centered on frame, medium-high font weight, approximately 45 words arranged in 5-6 lines. Small white website URL footer (natkringoudis.com) at bottom. No imagery, faces, or illustrations—pure text-on-colour design.",
-      "image_url": "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/928441150_18647594191060131_1791517634926424178_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTE4NDI4NTI2OTE3MzQwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=s7ngU21a5rIQ7kNvwGhySip&_nc_oc=Adqe-7GQsa_L1tuaPi-Xt5-LGW0spI8zIHHLEsa2ga-4jOHf3sUO88B8dNKkta29eVU&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=dk23FO50t7edszjWxF6yaQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUx3cFx2hEDRI0zCvlB6qCQ2BpMT9P8FgAmFnGS1xrxpw&oe=6B23986D",
-      "angle": "What your pathology report actually means — and why the \"normal range\" might not be normal for YOU",
-      "build_brief": "Canvas: single square card (1080×1080px), no border radius — clean, clinical.\n\nBackground: soft warm cream (#F5F2ED) with a subtle diagonal gradient overlay shifting from cream to a very muted sage-grey (#D4E4D0) — this echoes the winner's gradient structure but anchors to EHN's green world.\n\nText hierarchy (Satoshi):\n- HEADLINE (Satoshi Bold 700): centre-aligned, approximately 95–110px relative scale, occupying lines 1–3 of the frame. Copy: \"Your labs aren't a diagnosis.\" One meaningful word—\"aren't\"—rendered in EHN green #39B54A italic. Whitespace is generous above and below the headline (mirroring the winner's centricity).\n- BODY/SUPPORTING COPY (Satoshi Medium 500): centre-aligned, approximately 48–52px relative scale, sitting lines 4–5. Copy: \"They're a conversation starter.\" Rendered in charcoal (#2C2C2C).\n- SECONDARY SUPPORTING LINE (Satoshi Medium 500): approximately 42–44px relative scale, centre-aligned, lines 6–7. Copy: \"Let's read them together.\" In a complementary muted teal (#6B9B8F) to reinforce the green family without competition.\n\nComposition: mirror the winner's whitespace-heavy, text-centric layout. No imagery, faces, or illustrations. Optionally add a small, unobtrusive green line element (3–4px height) beneath the headline as a visual anchor and breath-break — this honours the winner's minimalist structure while introducing EHN green.\n\nFooter: \"Elemental Health & Nutrition\" in Satoshi Bold 500, 32–36px relative scale, centre-aligned at the very bottom in charcoal (#2C2C2C). No URL or suburb.\n\nOverall feel: clinical warmth, editorial restraint, grounded typography. The gradient and colour scheme feel intentional and complementary to EHN green — never cold, never the competitor's pink-coral language.",
-      "design_recipe": "Reusable template: Text-on-colour card, single square (1080×1080px).\n\n**Background & composition:**\nSoft, warm neutral background (cream, off-white, or warm grey) with a subtle diagonal gradient shifting to a muted, desaturated colour from the green family (sage, soft teal, muted grey-blue) — mimics the winner's gradient structure while anchoring to EHN green #39B54A. No imagery, faces, or illustrations.\n\n**Text hierarchy (all Satoshi):**\n1. **HEADLINE** (Satoshi Bold 700, ~95–110px relative): centre-aligned, occupies upper-middle portion of frame. Copy: [headline]. One meaningful word in EHN green #39B54A italic or complementary accent (teal, sage). Generous whitespace above and below.\n2. **SUPPORTING LINE 1** (Satoshi Medium 500, ~48–52px): centre-aligned, sits middle-lower. Copy: [supporting line]. Rendered in charcoal or neutral.\n3. **SUPPORTING LINE 2** (Satoshi Medium 500, ~42–44px): centre-aligned, final line before footer. Copy: [secondary message]. Colour: complementary muted teal or sage from the green family.\n\n**Visual anchor:**\nOptional thin line element (3–4px, EHN green #39B54A) beneath the headline as a breath-break and colour anchor — reinforces green without crowding.\n\n**Footer:**\n\"Elemental Health & Nutrition\" (Satoshi Medium 500, ~32–36px), centre-aligned, bottom of frame, charcoal. No URL, no suburb, no logo lockup on card itself.\n\n**Legibility floor:** All text >=36px; body >=40px; headline ~95px+ on 1080 canvas. SHORTEN COPY before shrinking font.\n\n**Overall feel:** Minimalist, text-centric, editorial warmth. Colour palette harmonizes with EHN green; never clashes. Clinician-credible, grounded.",
-      "on_image": "Headline: \"Your labs aren't a diagnosis.\" (with \"aren't\" in green italic)\nSupporting line 1: \"They're a conversation starter.\"\nSupporting line 2: \"Let's read them together.\"\nFooter: \"Elemental Health & Nutrition\"",
-      "caption": "Here's the thing about pathology reports: that \"normal\" range? It's based on population averages—not *your* baseline. We see it all the time: someone lands within the lab's reference window, their GP says \"you're fine,\" but they're exhausted, inflamed, or metabolically struggling.\n\nIn functional medicine, we read your labs differently. We're not just ticking boxes; we're looking at patterns, trends, and what \"optimal\" actually looks like *for you*. Iron levels that sit \"normal\" but leave you fatigued. Thyroid numbers that pass the standard screen but don't explain your brain fog. Fasting glucose that's technically okay but trending the wrong way.\n\nYour pathology is a starting point for a proper conversation—not a full stop.\n\nIf you've ever felt dismissed by a \"normal\" result, let's talk. We'll dig deeper and read between the lines.\n\n#FunctionalMedicine #PathologyInterpretation #LabsExplained #OptimalHealth #AdelaideClinic",
-      "gmb_caption": "Your pathology report tells a story—but \"normal\" doesn't always mean *you're* thriving. At Elemental Health & Nutrition in Eastwood, Adelaide, we read between the lines of your labs and work out what's really going on. Book an appointment to understand your results properly.",
+      "visual_recipe": "Solid coral/rose pink background with diagonal light gradient overlay. Centered white bold sans-serif text (heavy weight, large size) delivering a cheeky, provocative question about mammogram technology, occupying ~60% of vertical frame. Small white text footer with website domain at bottom. Minimal, clean, text-forward design with no images or faces.",
+      "image_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/932263914_1888121352381355_5452531903767990972_n.png?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTE4NDI4NTI2OTE3MzQwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=McY0yhuamocQ7kNvwEd12SM&_nc_oc=AdqK7t28EIL_rRvjv-P-JOYZ_9TYpTW6uMrjbbktvCZMC9vYMamYRxqxLoX822exgYARaS1p9Jgvs6BdD2IlpvBW&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=GsCk51txpmmy-NK8oTRB1w&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWiNTEAunkboPAfM9gIG1XYL0R2-WubYb-AXZPbjAmYJA&oe=6B2CE148",
+      "angle": "Why your pathology results might feel like a foreign language — and how to decode them",
+      "build_brief": "Canvas: single square card (1080×1080px). Background: soft cream (#F5F3F0) with a subtle diagonal light-to-mid tone gradient overlay (introducing a touch of warm sage undertone, never competing with green). Centered text hierarchy, occupying ~60% of vertical frame, text-forward minimal design — no images, no faces. Headline: large, bold Satoshi Bold (~95px equivalent, visually heavy), positioned upper-centre, with ONE meaningful word (\"Pathology\") in green #39B54A italic to serve as the visual anchor. Main copy below: a cheeky, relatable question in Satoshi Medium (~50px equivalent, body-scale, never below 40px rendered), charcoal grey text, conversational tone, left-aligned or center-aligned with breathing room. Footer: small Satoshi Medium (~40px equivalent minimum), \"Elemental Health & Nutrition\" in green #39B54A as the brand close line, positioned centre-bottom. Overall feel: clinical warmth, editorial-grounded, dry humour, the green anchor the only \"pop\" — complement the winner's whitespace density and provocation register, but render entirely in EHN's green-anchored neutral palette (cream, charcoal, green, sage undertones). No competitor's coral/pink — no pure black background.",
+      "design_recipe": "Canvas: single square card (1080×1080px). Background: soft neutral (cream, warm white, or muted sage) with optional subtle gradient to add depth; never pure black, never bright or saturated. Text-forward layout occupying ~60% of vertical frame, minimal visual density. Headline: Satoshi Bold (~95px+ hierarchy), ONE meaningful word highlighted in green #39B54A italic or complementary accent (teal, sage); remainder in charcoal. Main copy: Satoshi Medium (~50px+ hierarchy, never below 40px rendered), charcoal or warm-dark text, conversational register, clean breathing room. Footer: Satoshi Medium (~40px+ minimum), \"Elemental Health & Nutrition\" in green #39B54A, centre-bottom. Overall: green as the sole visual anchor and pop, secondary palette (cream, charcoal, sage) chosen to harmonize with green, editorial-warm tone, no images, no faces, text-led hierarchy. Replicable across any lab/functional-medicine/diagnostic topic.",
+      "on_image": "Slide (single card): \"Your Pathology results look like ancient Greek and your GP's handwriting isn't helping. | [subline in smaller caps: Ever wondered why no one just explained it in plain English?] | Elemental Health & Nutrition\"",
+      "caption": "Your pathology results land, you squint at the numbers, and suddenly you need a medical dictionary just to exist. Here's the thing: those results are *yours* — and you deserve to understand them. Lab interpretation isn't something you have to decode alone. A solid functional-medicine clinic will walk you through what the numbers actually mean, what they're pointing to, and what your next move might be. Plain English, no jargon. If your GP or practitioner isn't taking time to translate, that's a red flag. Want to book a consultation where we actually *explain* your pathology? Get in touch. | #FunctionalMedicine #PathologyResults #LabInterpretation #MensHealth #WomensHealth #Adelaide",
+      "gmb_caption": "Your pathology results shouldn't feel like a mystery. We work with clients across Adelaide to decode lab reports and make sense of what's actually happening in your body. Book an appointment with us and let's translate those numbers into actionable health insights.",
       "slide_count": 1,
       "recency_window": "30d",
       "routing": {
-        "pillar": "engagement",
-        "day_fit": "Thu",
+        "pillar": "education",
+        "day_fit": "Mon/Wed/Fri",
         "image_need": "still",
         "face_branded": false,
         "fb_text_only": false,
@@ -115,33 +112,33 @@
       "slot": 2,
       "modelled_on": {
         "account": "hers.au",
-        "score": 265.81,
+        "score": 15.29,
         "platform": "instagram",
         "region": "au",
-        "url": "https://www.instagram.com/p/DfX8qERBcJp/",
-        "post_date": "2026-11-05"
+        "url": "https://www.instagram.com/p/DhEJTu4hmPs/",
+        "post_date": "2026-12-17"
       },
       "format": "reel/video",
-      "hook": "personal-story",
+      "hook": "announcement",
       "topic": "hormones/perimenopause",
       "register": "validation",
-      "has_face": false,
-      "is_text_card": true,
-      "visual_recipe": "No image available. Based on caption alone: a personal-story driven post centered on women's healthcare experiences and the emotional impact of being heard. Likely a reel/video format with text overlay or captions highlighting individual stories, with a CTA linking to Hers. The validation register suggests warm, empathetic tone emphasizing listener connection rather than clinical details.",
-      "image_url": "https://instagram.fcps4-2.fna.fbcdn.net/v/t51.82787-15/890549808_18098793299658995_3473300155251807304_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAyMzk1MTU2NTY2ODA3NDA4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuQSJ9&_nc_ohc=FMcdrtjAsXEQ7kNvwEUPYD9&_nc_oc=AdpMW8bknPBvuGPaQguY3Zn4udJLM0BCecy4sVN39b4nMRYFMTCySJTkJF8FnK3EkV2sZo4Y7kjxyFYnZ-UCKWvl&_nc_zt=23&_nc_ht=instagram.fcps4-2.fna&_nc_gid=JT7u9FhPVWO7Wjkrd6ygNw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQV2JrcrJDnQbWZa0eYkIYIrbAuBZhUsRf7qNRDt2U4slg&oe=6B23B8DA",
-      "angle": "Women's perimenopause stories: what happens when a healthcare provider actually listens",
-      "build_brief": "FORMAT: Vertical reel/video (9:16) with on-screen text overlay and captions.\n\nCANVAS & BACKGROUND: Soft cream or warm off-white background, with sage-green and charcoal accents layered throughout. Never pure black; the palette harmonizes around EHN green #39B54A as the primary anchor.\n\nCOMPOSITION & HIERARCHY:\n1. HOOK FRAME (0–1 second): Full-screen text overlay in white/cream on a charcoal-tinted background (not pure black). Single line, ~95px+ Satoshi Bold: \"[HOOK WORD]\" in EHN green #39B54A italic, followed by plain text. E.g., \"*Heard*\" in green italic + \"What happens when someone listens?\" in white. Whitespace-rich; centred; no imagery, just typography and air.\n\n2. STORY SEQUENCE (1–8 seconds): 2–3 short clips (real or illustrated) showing women in clinical/conversational settings. Overlay each with a short first-person quote (40px+ Satoshi Medium body, charcoal on cream/white, left-aligned, ~1–2 lines max). Use sage green or muted teal accent lines or small icons (e.g. a subtle checkmark or speech bubble in green) to separate quotes and add visual rhythm. Keep whitespace generous.\n\n3. VALIDATION BEAT (8–10 seconds): Full-screen text, same treatment as Hook: \"*Listened*\" in green italic + \"And changes happened\" in charcoal (Satoshi Bold, ~90px). Background shifts to soft sage or cream with green accent bar on left edge (thick vertical stripe, #39B54A, ~40px wide).\n\n4. CTA FRAME (10–12 seconds): Charcoal background, white/cream text. Satoshi Bold headline (~80px): \"*Let's talk* about what you're experiencing.\" Body text in Satoshi Medium (40px+): \"Book your perimenopause consultation with EHN.\" Small green accent line or dot above or below the CTA. Logo (small, unobtrusive, bottom right corner). Brand close: \"Elemental Health & Nutrition\" in Satoshi Medium, with \"Elemental Health & Nutrition\" in green.\n\nVISUAL ANCHORS:\n- EHN green #39B54A appears as: italic text highlight, vertical accent bars, small icons/bullets, logo lockup.\n- Sage, cream, charcoal, and soft teal are secondary; they harmonize, never compete.\n- No imagery required (reel text-driven is acceptable); if images are used, they are grounded, clinical, Australian-natural tone (women in real healthcare settings, warm light, soft focus).\n\nTYPOGRAPHIC LOCK:\n- Headlines: Satoshi Bold (700), one meaningful word in green #39B54A italic.\n- Body: Satoshi Medium (500), charcoal or warm-grey text, minimum 40px on a 1080 canvas.\n- Never specify sub-36px sizes; shorten copy instead.\n\nOVERALL FEEL: Warm, validating, clinical-credible. Whitespace-rich. The reel should feel like a listening experience — text surfaces gradually, quotes breathe, no clutter. The green anchor is consistent but never overwhelming; secondary colours recede and support. This is a conversation, not a sales pitch.",
-      "design_recipe": "REUSABLE REEL TEMPLATE — TEXT-DRIVEN PERSONAL-STORY FORMAT\n\nFORMAT: Vertical reel/video (9:16). Text overlay, no image dependency.\n\nPALETTE: EHN green #39B54A (primary anchor) + sage, cream, charcoal, soft teal (secondary harmonies). Never pure black backgrounds; all secondary colours complement green, never clash.\n\nCOMPOSITION (4-beat structure):\n\n**BEAT 1 — HOOK (1–2 sec):** Full-screen text, charcoal-tinted background. Satoshi Bold, ~95px+. One meaningful word in green #39B54A italic; follow with plain text question or statement. Centred, whitespace-rich. No images.\n\n**BEAT 2 — STORY SEQUENCE (3–4 sec each, 2–3 clips total):** Cream/white background with optional soft sage or teal tint. Each clip: short first-person quote (Satoshi Medium, 40px+ body, charcoal text, left-aligned, 1–2 lines). Accent: small green vertical bar (10–15px wide, left edge) or inline icon (checkmark, speech bubble, etc. in green #39B54A). Whitespace between quotes; generous line-height.\n\n**BEAT 3 — VALIDATION TURN (1–2 sec):** Full-screen text, same treatment as Hook. One word in green italic. Background: soft sage or cream with thick left-margin accent bar in green #39B54A (40px+ wide). Satoshi Bold, ~90px.\n\n**BEAT 4 — CTA (2–3 sec):** Charcoal or dark-sage background. White/cream body text (Satoshi Medium, 40px+). Headline (Satoshi Bold, ~80px) with one accent word in green italic or complementary colour. Small green accent bar or dot above/below text. Logo (bottom right, small, unobtrusive). Close line in green: \"Elemental Health & Nutrition\" (Satoshi Medium).\n\nTYPOGRAPHIC LOCK: Satoshi Bold (headlines), Satoshi Medium (body). No sub-36px text; shorten copy before shrinking font.\n\nVISUAL RHYTHM: Text surfaces sequentially; white space breathes between beats. Green anchor appears at start (hook word), middle (accent bars), and close (logo + brand line). Secondary colours recede; they frame and harmonize, not compete.",
-      "on_image": "**Slide 1 (Hook):** \"*Heard*\" [green italic] \"What happens when someone listens?\"\n\n**Slide 2a (Story 1):** \"I finally felt like my symptoms made sense.\" [with green accent bar]\n\n**Slide 2b (Story 2):** \"Someone actually took the time to understand my story.\"\n\n**Slide 2c (Story 3):** \"And then things started to shift.\"\n\n**Slide 3 (Validation):** \"*Listened*\" [green italic] \"And changes happened\"\n\n**Slide 4 (CTA):** \"*Let's talk* about what you're experiencing.\" [green italic on \"Let's talk\"] / \"Book your perimenopause consultation with EHN.\" / [small green dot or bar] / \"Elemental Health & Nutrition\" [green]",
-      "caption": "We've listened to so many women navigate the perimenopause transition — and what strikes us most is how often they say: \"I finally felt *heard*.\"\n\nYour symptoms are real. Your experience matters. When you bring the full picture — the hot flushes, the sleep disruption, the mood shifts, the brain fog — to a clinician who takes time to understand what's actually happening in your body, that's when meaningful change becomes possible.\n\nIf you're in perimenopause and you're tired of being told \"it's just hormones\" (as if that explains everything), we'd like to listen properly. Book a consultation and let's explore what's going on together.\n\n**Book with EHN** — Eastwood, Adelaide.\n\n#perimenopause #womenswellness #functionalmedicine #hormohealth #heardinadelaide",
-      "gmb_caption": "Women's healthcare should include genuine listening. If you're navigating perimenopause in Eastwood, Adelaide and want a clinician who understands your full story, let's talk. Book your consultation with Elemental Health & Nutrition today.",
+      "has_face": true,
+      "is_text_card": false,
+      "visual_recipe": "Warm beige background with a central close-up of a woman's face (foreground, direct to camera, engaged expression) overlaid with text reading \"Men React / To Real Women's Healthcare Stories / Part 1\" in white serif font. Behind her, a smaller inset shows two men (Neil and Stu, labeled) reacting from behind a white table, creating a layered, comparative composition that positions the viewer as observer of the reaction dynamic.",
+      "image_url": "https://instagram.fmem1-2.fna.fbcdn.net/v/t51.82787-15/954438488_18104329997658995_2602852414813248205_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDQwNjUwMjk2OTQwMjM0ODE4MTA0MzI5OTkxNjU4OTk1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFiQ1FwQU5XZm9XIn0%3D&_nc_ohc=lvOhbSfdHTQQ7kNvwEHjYVK&_nc_oc=AdrhbeA8TRs7kdM-cBpWxoPOwBkZeKfdPX8EgJ1YbPrNaWHG110_XPTu8am7OGH5P82M0xTRuWWqisAOskuYoG3x&_nc_zt=23&_nc_ht=instagram.fmem1-2.fna&_nc_gid=dMkux-05uejpS3gdynTr7A&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQUILapjxsEZ9VdgEp6EPIjNSJRmaLFX2AfP2DAftDzrpQ&oe=6B2CDA01",
+      "angle": "Validating women's hormonal stories — perimenopause doesn't feel the same for everyone, and that's normal.",
+      "build_brief": "Format: vertical reel cover (1080×1920px). Background: warm cream (#F5F1ED) anchoring the composition. Foreground: central close-up of a woman's face (40–50% of frame, eye-level, warm, authentic expression, direct to camera). Overlay text in white (Satoshi Bold, ~95px headline weight) reading \"Women Share / Hormone Stories / Part 1\" positioned in upper-left and centre-left zones, with generous left-margin whitespace (classic editorial layout). Behind/inset lower-right: a smaller frame (25–30% scale) showing 2–3 women (labeled by first name + age, e.g. \"Sarah, 47 | Emma, 51\") seated at a table, reacting/listening, creating a layered \"observer of the story dynamic\" composition. Visual anchor: introduce a soft teal vertical accent bar (#4A9B7F, complementing EHN green #39B54A) on the left margin or as a thin frame border, adding clinical-editorial polish without competing with green. Foreground woman's clothing or background: introduce a muted sage or soft grey-green tone that harmonizes with #39B54A, reinforcing the green anchor subtly. Body copy (Satoshi Medium, ~40px minimum): \"Every body changes differently\" or similar, in charcoal (#2C2C2C), positioned lower-third, left-aligned. Close line bottom-right: \"Elemental Health & Nutrition\" in green #39B54A (Satoshi Bold, ~36px). Overall feel: warm, clinical, editorial—like a health magazine feature, never stock-wellness. Whitespace should echo the winner's generous left margin and layered depth.",
+      "design_recipe": "Format: vertical reel cover (1080×1920px), adaptable to any hormone/functional-medicine topic. Background: warm cream or soft neutral (#F5F1ED or complementary pale tone), never pure white or black. Foreground composition: central close-up portrait (40–50% frame, authentic expression, eye-line aligned high) with Satoshi Bold headline (~95px) in white, positioned upper-left to centre-left with generous left-margin whitespace (editorial layout principle). Layered inset (lower-right, ~25–30% scale): secondary group scene (2–3 people, labeled by name + relevant detail, e.g. age/role), creating observer-of-story depth and social-proof composition. Visual anchors: (1) soft teal or sage accent bar (#4A9B7F or #7BA89F, harmonizing with EHN green) on left margin or thin border, reinforcing clinical-editorial feel; (2) foreground subject's clothing, background, or lighting subtly tinted toward muted sage/grey-green, anchoring composition to green #39B54A without overwhelming. Body copy (Satoshi Medium, ~40px minimum) in charcoal (#2C2C2C), lower-third, left-aligned, short and punchy ([supporting line]). Close line (bottom-right): \"Elemental Health & Nutrition\" in green #39B54A (Satoshi Bold, ~36px). Palette: cream/warm neutral + sage/soft teal accent + charcoal body text + green #39B54A close, never bright or clashing hues. Feel: warm, clinical, editorial—like a health magazine feature or validated-stories campaign. Whitespace should feel generous on left, layered composition creates depth.",
+      "on_image": "Slide 1 (hook frame): \"Women Share / Hormone Stories / Part 1\" (headline, upper-left, white Satoshi Bold) | \"Every body changes differently\" (body, lower-third, charcoal, Satoshi Medium) | Inset: \"Sarah, 47 | Emma, 51 | Jo, 50\" (labels, white, small Satoshi Medium) | Close: \"Elemental Health & Nutrition\" (green #39B54A, bottom-right, Satoshi Bold)",
+      "caption": "Perimenopause doesn't follow a rulebook. Some women wake up drenched in sweat; others notice their mood shifts first. Some breeze through; others find their entire daily rhythm has changed. Whatever you're experiencing, it's valid — and it matters.\n\nIn this series, we're listening to real women talk about their hormonal changes. No scripts, no shame, just honest conversations. Because your body's story deserves to be heard.\n\nWhat's your experience been? Share your story with us — we're here to listen and support you on this journey.\n\nReady to explore what might help? Book a consultation with our team.\n\n#PerimenopauseAwareness #HormoneHealth #Women'sWellness #FunctionalMedicine #HormoneBalance",
+      "gmb_caption": "Perimenopause affects every woman differently. At Elemental Health & Nutrition in Adelaide, we listen to your unique hormonal story and create a plan that fits your life. No judgment, just evidence-based care. Book an appointment today to explore your options.",
       "slide_count": null,
-      "recency_window": null,
+      "recency_window": "7d",
       "routing": {
-        "pillar": "trust",
-        "day_fit": "Sat",
+        "pillar": "education",
+        "day_fit": "Mon/Wed/Fri",
         "image_need": "footage",
-        "face_branded": false,
+        "face_branded": true,
         "fb_text_only": false,
         "gbp_card_required": true,
         "instagram": {
@@ -162,8 +159,246 @@
     {
       "slot": 3,
       "modelled_on": {
+        "account": "hers.au",
+        "score": 7.38,
+        "platform": "instagram",
+        "region": "au",
+        "url": "https://www.instagram.com/p/DhCsveKEeLf/",
+        "post_date": "2026-12-17"
+      },
+      "format": "carousel",
+      "hook": "myth-bust",
+      "topic": "fasting/nutrition",
+      "register": "validation",
+      "has_face": true,
+      "is_text_card": false,
+      "visual_recipe": "Warm-toned photo of a woman with reddish-brown hair backlit with golden hour lighting, shot in soft focus profile. White serif text centered over the image reads \"Protein's had its moment. Now let's talk about the nutrients that missed out on the marketing hype.\" A light blue rounded pill/tag in top-left reads \"body / mind / culture\". Minimal overlays with high contrast white text against darker silhouetted areas. Soft-focus, intimate aesthetic with golden/bronze light flare on left side.",
+      "image_url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958232365_1487037539469117_7478161345128223929_n.png?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mzk1NDUzNzIyODE0MTI4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=8-B67HwH144Q7kNvwHthy9z&_nc_oc=AdpB4HItV2gjznm2F8n9aWRdDHgSfID8BLaFyo-wMC7iw7F4Ia1CF9Zt0xOjyyiRhnZzZLMgkiMrqR1M3p6eOel-&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=ltjn6k3OOz0AFYRIuvhiQQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXA7q5NFEkR8M0NiVE3xCWTHWWMdl6k2QMRRBtc5NANlg&oe=6B2CE91D",
+      "angle": "Intermittent fasting myths: why the \"clean fast\" obsession misses what women's bodies actually need",
+      "build_brief": "Canvas: square carousel (3–4 slides). Background: warm cream (#F5F1ED) with soft sage accents (#E8EBE5). Slide 1 (hook): full-bleed soft-focus lifestyle image of a woman with warm brown hair, shot in golden-hour backlit profile, slightly out-of-focus — feeling intimate and grounded. Overlay a rounded sage pill/tag in top-left corner reading \"nutrition / hormones / women's health\" in charcoal text (Satoshi Medium, ~32px equivalent scale on hierarchy). Centered over the image, white Satoshi Bold text reads \"Fasting's not one-size-fits-all\" with the word \"fits-all\" in EHN green #39B54A italic. White serif body line below: \"Your cycle, your cortisol, your nutrient needs matter.\" Keep whitespace generous; high contrast white text anchors against darker shoulder/silhouette areas. Soft sage light-flare on left side (not gold). Slides 2–3 (supporting points): white/cream card with EHN green #39B54A left-border accent (vertical bar, ~20px). Headline in Satoshi Bold: one word per slide in green italic, rest in charcoal. Slide 2: \"Nutrient timing during luteal phase isn't optional—it supports neurotransmitter balance.\" Slide 3: \"Black coffee isn't breaking a fast when your hormones need micronutrient support.\" Each point sits in a minimal card with soft corner radius (12–16px), breathing room around text, body Satoshi Medium. Close slide: \"Elemental Health & Nutrition\" in green, small logo lockup (top-right), soft CTA: \"Let's talk fasting that fits your body.\" All text >=36px minimum (headline ~90–100px equivalence, body ~44–48px). Palette: cream background, sage accents, charcoal body copy, EHN green #39B54A as the primary visual anchor and accent stripe. Never pure black; never the competitor's warm blue or bronze palette. Legibility and clinical warmth throughout.",
+      "design_recipe": "Canvas: square carousel (3–4 slides). Background: warm cream with soft sage complementary accents (chosen to harmonize with EHN green #39B54A, never clash). Slide 1 (hero/hook): full-bleed soft-focus lifestyle photograph, intimate profile shot with golden-hour backlit warmth, slightly out-of-focus. Rounded sage pill-tag in top-left corner with [category tag line] in charcoal text (Satoshi Medium, hierarchy scale ~32px equivalent). Centered over image, Satoshi Bold white headline: [opening statement] with ONE meaningful word in EHN green #39B54A italic. White body line below: [supporting validation]. Keep whitespace generous; high contrast anchors against darker silhouette areas. Soft sage light-flare on left (complementary warmth, not competitor's gold tone). Slides 2–3+ (supporting points): white/cream minimal cards with EHN green #39B54A left-border accent (vertical bar). Satoshi Bold headline: one word in green italic, rest in charcoal. Body: Satoshi Medium, [supporting point]. Soft corner radius (12–16px), breathing room, clinical warmth. Close slide: \"Elemental Health & Nutrition\" in green (small logo top-right), soft CTA [call-to-action]. All text >=36px minimum (headline ~90–100px equivalence, body ~44–48px). Palette: warm cream background, sage/soft grey-blue accents, charcoal body, EHN green #39B54A as primary visual and functional anchor. Never pure black; never clash. The layout feels editorial, grounded, and clinician-credible.",
+      "on_image": "Slide 1: Rounded tag: \"nutrition / hormones / women's health\" | Headline: \"Fasting's not one-size-fits-all\" (word \"fits-all\" in green italic) | Body line: \"Your cycle, your cortisol, your nutrient needs matter.\" | Slide 2: Headline: \"Nutrient timing\" (in green italic) \"during luteal phase isn't optional—it supports neurotransmitter balance.\" | Slide 3: Headline: \"Black coffee\" (in green italic) \"isn't breaking a fast when your hormones need micronutrient support.\" | Close: \"Elemental Health & Nutrition\" + soft CTA: \"Let's talk fasting that fits your body.\"",
+      "caption": "I see a lot of women arrive in clinic after months of \"clean fasting\" — black coffee, nothing else. And they're exhausted, moody, struggling with their cycle. The truth is simpler than the fasting blogs suggest. Your nutrient needs shift with your menstrual cycle, your stress levels, your life stage. Intermittent fasting can be a useful tool, but not if it's ignoring what your body is telling you each week. That's not discipline—that's just noise. Let's work with your biology, not against it. If fasting has left you feeling flat, let's talk about what actually works for *your* cycle. Book a consultation to explore an approach that fits. #IntermittentFasting #WomensHealth #FunctionalNutrition #CycleAware #NutritionTiming",
+      "gmb_caption": "Intermittent fasting isn't one-size-fits-all—especially for women. At Elemental Health & Nutrition in Eastwood, Adelaide, we help you find a fasting rhythm that works with your cycle and hormones, not against them. If restrictive fasting has left you exhausted, let's explore what your body actually needs. Book an appointment to discover your optimal nutrition strategy.",
+      "slide_count": 3,
+      "recency_window": "7d",
+      "routing": {
+        "pillar": "education",
+        "day_fit": "Mon/Wed/Fri",
+        "image_need": "still",
+        "face_branded": true,
+        "fb_text_only": false,
+        "gbp_card_required": true,
+        "instagram": {
+          "kind": "slides",
+          "slides": 3
+        },
+        "facebook": {
+          "kind": "image",
+          "source": "hook_card"
+        },
+        "googlebusiness": {
+          "image": "hook_card_required"
+        },
+        "gate1_risk": false,
+        "gate1_note": null
+      }
+    },
+    {
+      "slot": 4,
+      "modelled_on": {
+        "account": "stevenjudgenaturopath",
+        "score": 7.22,
+        "platform": "instagram",
+        "region": "au",
+        "url": "https://www.instagram.com/p/Dg30CiZlGam/",
+        "post_date": "2026-12-13"
+      },
+      "format": "carousel",
+      "hook": "other",
+      "topic": "longevity",
+      "register": "hope",
+      "has_face": false,
+      "is_text_card": false,
+      "visual_recipe": "Landscape photo of a serene mountain gorge with a reflective blue stream, golden-brown rocky cliffs on either side, lush green vegetation, and clear blue sky. Minimal white text overlay (\"Summer mornings in the mountains 🏔️\") in upper-left area, suggesting wellness/nature connection and lifestyle aspirational content for integrative health audiences.",
+      "image_url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/958777717_18433288030152339_2957521658319222556_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDkzNDY5Mjg1NzIxOTkyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=DPZKWdTpVloQ7kNvwE-SmoW&_nc_oc=AdrQMiFiG6GvEGUN26f8zgKf35wAZTA-beGZuI4llopuXrg9M2E9xq312WhZk0IoU98lbSfGMXp8Skszo1vtvKK3&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=aiymuYTRT0esBGtpsiFzZQ&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQVMRJEh949sNA25oVAYPvzTyJPAn3gVlh56AMfmFJYowA&oe=6B2CE5E1",
+      "angle": "Longevity isn't a sprint — it's about building resilience through nature connection and functional wellness habits that compound over decades.",
+      "build_brief": "Canvas: Landscape carousel (Instagram feed, 1080 × 1350px per slide, minimum 3–4 slides). Background: Soft warm cream or muted sage, never the competitor's blue palette. Layout mirrors the winner's composition — a serene nature photograph (Australian landscape: perhaps a morning scene in Adelaide Hills or a local grove with dappled light, green vegetation, natural water feature) occupies the dominant visual space; minimal white text overlay sits in the upper-left quadrant, suggesting aspiration and wellness connection. Visual anchor: EHN green #39B54A appears as a secondary design element — a subtle vertical stripe or geometric frame on the left edge of the image, or a soft green tint to the sky/background to harmonize with the landscape. Headline treatment: one meaningful word (\"longevity,\" \"resilience,\" or \"seasons\") in Satoshi Bold, highlighted in green #39B54A italic, placed above or woven into the upper-left text block. Body text: Satoshi Medium, charcoal, 40px+ on main copy, legible and warm. Whitespace: preserve the winner's generous breathing room — text floats in white space rather than crowding the image. Slide 1 sets the visual anchor (serene landscape + green accent + hook headline); Slides 2–3 introduce supporting copy on functional-medicine principles (stress resilience, seasonal eating, movement longevity) with the same colour-locked design; final slide is a soft CTA card in charcoal with green accent bar and \"Elemental Health & Nutrition\" close line. No stock-wellness clichés; use grounded, editorial Australian imagery (muted tones, natural light, local flora). Logo small and unobtrusive (bottom-right corner). Every slide respects 36px+ text floor; if copy is long, shorten it rather than shrinking font.",
+      "design_recipe": "Canvas: Landscape carousel (1080 × 1350px, 3–4 slides). Background palette: Soft cream, warm sage, or muted neutral that harmonizes with EHN green #39B54A — never pure black, never competitor's exact palette. Visual anchor: EHN green #39B54A appears as a consistent design element (vertical stripe, frame accent, or colour tint on dominant image) on every slide, anchoring the entire sequence. Slide structure (reusable): Slide 1 — Hero image (Australian natural landscape, editorial style, grounded tones) with minimal white text overlay in upper-left quadrant; green #39B54A accent element (stripe, frame, or tint) visible on left or sky; headline: Satoshi Bold, one meaningful word in green #39B54A italic, 95px+ relative hierarchy; supporting line in white, Satoshi Medium, 40px+ minimum legibility. Slides 2–3 — Content slides: upper third features a secondary image or colour block in complementary tone (e.g., soft teal, warm taupe, light grey-blue); lower two-thirds: Satoshi Bold headline with one word in green #39B54A italic, followed by Satoshi Medium body copy (40px+ legible minimum), charcoal text on soft background. Whitespace ratio: 40% breathing room, never dense. Slide 4 (optional close) — Charcoal card, Satoshi Bold headline with one word in green #39B54A italic; Satoshi Medium body text (40px+); green #39B54A accent bar on left edge; \"Elemental Health & Nutrition\" close line in green #39B54A italic, bottom-right, Satoshi Medium. Logo: small, unobtrusive, bottom-right corner (all slides). Typography lock: Satoshi Bold (700) for headlines, Satoshi Medium (500) for body; no smaller than 36px any text; if copy is long, shorten rather than shrink. Colour rule: Green #39B54A must dominate visual hierarchy; secondary palette (sage, teal, taupe, warm cream) chosen to harmonize and never clash. This reusable shell grafts onto any topic — replace [hero image], [headline], [supporting line], [slide N body], [CTA] with topic-specific content while preserving layout, colour lock, and green anchor.",
+      "on_image": "Slide 1: \nHeadline (upper-left, white Satoshi Medium, 40px legible): \"Mornings in the *seasons* 🏔️\" (with \"seasons\" in green italic bold)\nSupporting line: (optional, white, minimal) \"How nature rhythms shape longevity\"\n\nSlide 2:\nHeadline (Satoshi Bold, one word green italic): \"Build *resilience* across decades\"\nBody (Satoshi Medium, charcoal, 40px+): \"Longevity isn't a quick fix. It's stress recovery, movement variety, and seasonal eating — habits that compound.\"\n\nSlide 3:\nHeadline (Satoshi Bold, one word green italic): \"Listen to *seasons*\"\nBody (Satoshi Medium, charcoal, 40px+): \"Winter rest, spring movement, summer hydration, autumn harvest. Functional wellness follows nature's rhythm — not the calendar.\"\n\nSlide 4 (close card):\nHeadline: \"Ready to build *longevity*?\" (green italic)\nBody: \"Let's assess your resilience baseline and design a functional plan that lasts.\"\nCTA: \"Book a consultation\"\nBrand line: \"Elemental Health & Nutrition\" (green)",
+      "caption": "Longevity isn't bought in a bottle — it's earned through small, compounding habits. When we align our stress recovery, movement, and eating patterns with nature's rhythms (not just the calendar), our bodies build real resilience. That's what functional medicine looks like. Whether you're in your thirties, fifties, or seventies, the best time to start is now. Let's work out what YOUR longevity plan looks like. Ready to chat? Drop us a message or book a time. 🌿 #FunctionalMedicine #Longevity #NatureConnection #AdelhealtheWellness #IntegrativeHealth",
+      "gmb_caption": "Longevity starts with understanding how your body responds to seasonal rhythms and everyday stress. At Elemental Health & Nutrition in Eastwood, Adelaide, we help you build a functional wellness plan that compounds over decades. Book an appointment to get started.",
+      "slide_count": 4,
+      "recency_window": "7d",
+      "routing": {
+        "pillar": "education",
+        "day_fit": "Mon/Wed/Fri",
+        "image_need": "still",
+        "face_branded": false,
+        "fb_text_only": false,
+        "gbp_card_required": true,
+        "instagram": {
+          "kind": "slides",
+          "slides": 4
+        },
+        "facebook": {
+          "kind": "image",
+          "source": "hook_card"
+        },
+        "googlebusiness": {
+          "image": "hook_card_required"
+        },
+        "gate1_risk": false,
+        "gate1_note": null
+      }
+    },
+    {
+      "slot": 5,
+      "modelled_on": {
+        "account": "DrChatterjee",
+        "score": 57.51,
+        "platform": "facebook",
+        "region": "us",
+        "url": "https://www.facebook.com/reel/2935994490106878/",
+        "post_date": "2026-12-12"
+      },
+      "format": "reel/video",
+      "hook": "question-bait",
+      "topic": "mental-health",
+      "register": "hope",
+      "has_face": true,
+      "is_text_card": false,
+      "visual_recipe": "Close-up talking-head portrait of a woman in a bright red embroidered traditional garment against a soft beige/cream interior background with framed art visible. Black microphone held at frame bottom. White all-caps caption text overlay (\"WHATEVER IT MAY BE\") positioned at lower third, clean sans-serif font. Warm, intimate, studio-lit aesthetic suggesting podcast/interview context.",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t15.5256-10/952266246_1508371401263652_6784971916991617058_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1920&ctp=p296x100&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=RB3U6tgz9iYQ7kNvwEXHSST&_nc_oc=AdoEF9BPMX4RdqkQQVxwXYoJieGjbeDHamE2TkwfnwI81HDQBvS5x0K3K1l1h8uDSILz88AS_bfWg9tw2L02FSji&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=VNWmG1mCnA1VS91JwC_WUA&_nc_ss=70389&oh=00_AQVQjGBP8f0a3OMXQa1CRuN53ydpuOE3cACy7EXiRksTUw&oe=6B2CE336",
+      "angle": "Does your nervous system feel hijacked by everyday stress? Learn how to reclaim calm in a chaotic world.",
+      "build_brief": "Format: vertical reel/video (1080×1920 portrait).\n\nVisual composition: Close-up talking-head shot of a clinician or relatable Australian patient (warm studio lighting, neutral or soft sage-toned interior wall behind, suggesting a calm clinic consultation room). Black microphone visible at bottom frame edge, mirroring the podcast aesthetic.\n\nColour palette: EHN green #39B54A as the primary visual anchor—introduce it via a soft accent bar or border frame, or as a subtle circular or organic shape element positioned to frame the portrait (never a hard frame, keep it soft and editorial). Secondary palette: warm cream, soft charcoal, and sage tones to complement green and create warmth. Background: soft cream or pale warm grey (never pure black, never the competitor's red/beige).\n\nTypography & text overlay:\n- Headline (white or cream all-caps, Satoshi Bold 700, ~95px+ on 1080 canvas): \"MOOD\" or \"CALM\" in green #39B54A italic, flanked by supporting words in white/cream all-caps (e.g., \"RECLAIM YOUR CALM\" with \"CALM\" in green italic).\n- Position: lower third, clean and sparse, allowing the portrait to breathe above.\n- Body copy: short, conversational, Satoshi Medium 500, >=40px relative size, in warm charcoal.\n\nFeel: intimate, studio-lit, grounded, Australian-natural editorial (not stock wellness). Warm, hopeful register suggesting a clinician or trusted guide speaking directly to the viewer. Microphone signals an interview/educational context.\n\nBranding: Small, unobtrusive EHN logo in bottom corner. Close line: \"Elemental Health & Nutrition\" in green.\n\nCall-to-action: \"Learn more\" or \"Book a consultation\" positioned subtly.",
+      "design_recipe": "Reusable template: Vertical portrait reel (1080×1920).\n\nCanvas: Soft cream or pale warm-grey background (never pure black, never competitor's exact palette).\n\nComposition:\n- Portrait: close-up talking head, studio-lit, occupying centre and upper 60% of frame.\n- Accent element: soft organic shape (circle, curved bar, or soft frame border) in EHN green #39B54A, positioned to embrace or subtly frame the portrait—adds visual anchor without harshness.\n- Lower third: headline and supporting text overlay.\n\nTypography hierarchy:\n- Headline (white or cream, Satoshi Bold 700, ~95px+ on 1080 canvas): [one meaningful word in green #39B54A italic], flanked by supporting all-caps white/cream words.\n- Body line (Satoshi Medium 500, >=40px, warm charcoal): [short supporting line or question].\n- Position: lower third, sparse, clean, allowing portrait breathing room.\n\nColour palette:\n- Primary anchor: EHN green #39B54A (soft frame, accent bar, or shape).\n- Secondary: warm cream, soft charcoal, sage tones.\n- NO clash colours: purple, bright pink, orange, strong red, neon.\n- Background: cream, pale grey, or soft neutral—never pure black, never competitor's exact tones.\n\nProps & context: Black microphone visible at frame bottom edge (signals podcast/interview/educational context). Small, unobtrusive logo bottom corner. Close line: \"Elemental Health & Nutrition\" in green.\n\nFeel: intimate, warm, grounded, editorial—studio-professional but human-centred. Hopeful, clinical-but-conversational register.",
+      "on_image": "Slide (reel hook frame):\n\"RECLAIM YOUR CALM\"\n(with \"CALM\" in green #39B54A italic)\nBelow portrait: \"Does stress feel like it runs your mood?\"",
+      "caption": "Do you feel like your mood is hijacked by what's happening around you? \n\nIn this week's clinic insight, we're exploring how chronic stress rewires your nervous system—and the surprisingly simple practices that help you reclaim calm. Your emotional resilience isn't fixed; it's something you can train.\n\nLearn how to work *with* your nervous system, not against it.\n\n#MentalWellness #NervousSystemHealth #FunctionalMedicine #StressResilience #MindBodyMedicine",
+      "gmb_caption": "Does stress feel like it controls your mood? In our latest clinic insight, we're sharing practical nervous-system strategies to help you reclaim calm and build resilience. Book an appointment in Adelaide to learn how to work *with* your nervous system, not against it.",
+      "slide_count": null,
+      "recency_window": "30d",
+      "routing": {
+        "pillar": "engagement",
+        "day_fit": "Thu",
+        "image_need": "footage",
+        "face_branded": true,
+        "fb_text_only": false,
+        "gbp_card_required": true,
+        "instagram": {
+          "kind": "reel",
+          "asset": "footage"
+        },
+        "facebook": {
+          "kind": "image",
+          "source": "hook_card"
+        },
+        "googlebusiness": {
+          "image": "hook_card_required"
+        },
+        "gate1_risk": false,
+        "gate1_note": null
+      }
+    },
+    {
+      "slot": 6,
+      "modelled_on": {
+        "account": "drmarkhyman",
+        "score": 11.61,
+        "platform": "instagram",
+        "region": "us",
+        "url": "https://www.instagram.com/p/Dg4-qJlhIbx/",
+        "post_date": "2026-12-13"
+      },
+      "format": "image",
+      "hook": "personal-story",
+      "topic": "movement/walking",
+      "register": "hope",
+      "has_face": true,
+      "is_text_card": false,
+      "visual_recipe": "Minimal white background with a small circular profile photo (headshot) in top left featuring a man in light shirt, followed by name/handle. Two text blocks in thin, modern sans-serif (black): short motivational quote at top (~6 words, medium-large font), then longer supportive passage below (~16 words, slightly smaller font). Clean, spacious layout emphasizing readability and authority through simplicity.",
+      "image_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/956297696_2050007102347227_7997523509442348041_n.png?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTI2MzQ0MDIxNDU5MTIxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=ySs3aMJtvCwQ7kNvwE7vkLJ&_nc_oc=AdqkrTAswTtfJKXmNw6P0q36JLYn0pqOjXYUPCXS5I2mbsI2ZcZo-mTC3d8XoGBrDwE&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=ctDj_ok8NwiSFz-6qZQmbQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQX8VB3kjBQHSDJ5D2ebnyztbPrImYxMYm6yV2AfMzSxyw&oe=6B2CCE44",
+      "angle": "The quiet power of choosing movement — small steps, real health.",
+      "build_brief": "Canvas: single square card (1080 × 1080px). Background: warm cream (#F5F3F0) with a soft sage accent strip (muted green-grey, ~15% opacity) running vertically along the left edge, grounding the layout in EHN's colour world without overwhelming.\n\nTop section: small circular headshot (100px diameter, cream border radius, positioned 40px from top-left) of a clinician or relatable figure in natural light, wearing warm neutral tones. Directly to the right of the circle, name + credential in Satoshi Bold (charcoal, ~32px relative size, left-aligned, tight line height).\n\nHeadline block (positioned ~180px from top, left-aligned, full card width minus 60px margins): \"Small steps, **big** shifts\" — where **big** appears in green #39B54A italic + bold, ~95px+ relative headline scale, Satoshi Bold. Single line, maximum breathing room.\n\nSupporting passage (~240px from top, left-aligned, same margin): \"The work of change happens quietly. You choose the walk. You cook instead of ordering. You rest without guilt. Nobody applauds, but your body remembers every choice.\" — Satoshi Medium, charcoal, ~50px relative body scale, loose line-height (1.6), warm and conversational.\n\nBottom: green #39B54A horizontal divider line (2px, 60px from bottom), then \"Elemental Health & Nutrition\" baseline in Satoshi Medium (green #39B54A, ~28px relative size, centre-aligned), very subtle.\n\nOverall feel: minimal, spacious, clinical-warm, anchored by green without being overwhelming. The cream + sage palette harmonizes naturally with green; the layout mirrors the winner's simplicity and hierarchy.",
+      "design_recipe": "Canvas: single square card (1080 × 1080px). Background: warm cream or soft neutral, with a subtle sage or muted complementary-green accent strip (10–15% opacity) on the left edge as a visual anchor to EHN green.\n\nCircular headshot zone (top-left, ~100px diameter, tight cream border) + name/credential in Satoshi Bold charcoal (~32px relative, right-aligned beside circle).\n\nHeadline block (left-aligned, ~180px from top, full width minus margins): **[One meaningful word in green #39B54A italic bold]** + supporting headline words in charcoal, Satoshi Bold, ~95px+ relative scale. Maximum single or double-line, loose whitespace.\n\nBody passage (left-aligned, ~240px from top, same margins): **[supporting text, 16–20 words]** in Satoshi Medium charcoal, ~50px relative body scale, line-height 1.6, warm/conversational register.\n\nDivider (green #39B54A, 2px horizontal line, ~60px from card bottom).\n\nFooter: \"Elemental Health & Nutrition\" in Satoshi Medium green #39B54A, ~28px relative, centre-aligned.\n\nOverall: minimalist, spacious, clinician-credible. Green #39B54A anchors the palette; complementary neutrals (cream, sage, charcoal) harmonize. Never pure black, never competitor colours. Headings Satoshi Bold, body Satoshi Medium. Legibility floor: text >=36px, body >=40px, headline >=95px relative.",
+      "on_image": "Circular headshot (name + credential below in small text) | Headline: \"Small steps, big shifts\" (with **big** in green) | Body: \"The work of change happens quietly. You choose the walk. You cook instead of ordering. You rest without guilt. Nobody applauds, but your body remembers every choice.\" | Footer: \"Elemental Health & Nutrition\"",
+      "caption": "Movement isn't about grand gestures or perfect intensity. It's about the quiet choices you make every day — a walk instead of scrolling, cooking instead of ordering, rest without the guilt. These small decisions compound, and your nervous system feels the difference long before your head catches up. What small choice are you making today? Share it in the comments — we see you, even if nobody else does. Ready to explore how movement fits your unique health story? Let's talk. #MovementMatters #FunctionalHealth #QuietStrength #WellnessChoice #AdelaideClinic",
+      "gmb_caption": "Movement isn't about perfection — it's about the quiet choices that build real health. Whether it's a daily walk or choosing rest without guilt, these small decisions matter. If you'd like to explore how movement and lifestyle fit your unique health needs, we're here in Eastwood, Adelaide. Book an appointment today.",
+      "slide_count": 1,
+      "recency_window": "7d",
+      "routing": {
+        "pillar": "trust",
+        "day_fit": "Sat",
+        "image_need": "still",
+        "face_branded": true,
+        "fb_text_only": false,
+        "gbp_card_required": true,
+        "instagram": {
+          "kind": "image"
+        },
+        "facebook": {
+          "kind": "image",
+          "source": "hook_card"
+        },
+        "googlebusiness": {
+          "image": "hook_card_required"
+        },
+        "gate1_risk": false,
+        "gate1_note": null
+      }
+    },
+    {
+      "slot": 7,
+      "modelled_on": {
+        "account": "doctorwillcole",
+        "score": 5.87,
+        "platform": "facebook",
+        "region": "us",
+        "url": "https://www.facebook.com/doctorwillcole/posts/pfbid02Gymo9LxzFA4vtRDhCufsGEpvT5jVvGTdNZ23293yDT1UWUtogPDkufoyDr5K8AHAl",
+        "post_date": "2026-12-18"
+      },
+      "format": "text-only",
+      "hook": "myth-bust",
+      "topic": "hormones/perimenopause",
+      "register": "authority",
+      "has_face": false,
+      "is_text_card": true,
+      "visual_recipe": "Text-only Facebook post with no image media. Long-form educational caption (~320 words) in standard font on plain background. Opens with a connective statement reframing virus function, moves through clinical mechanisms (mast cell activation, histamine intolerance), lists symptom manifestations, expands scope to multiple triggers (mold, stress, trauma), then pivots to practitioner's treatment protocol. Closes with authority signal (team-based, 1:1 telehealth model, holistic approach). Heavy use of medical terminology and PMIDs to establish credibility.",
+      "image_url": null,
+      "angle": "Oestrogen withdrawal in perimenopause doesn't just shift your mood—it rewires how your body handles stress hormones, triggering a cascade of inflammation you can actually address.",
+      "build_brief": "Format: Text-only Facebook/Instagram post, plain background (soft cream or warm white), no image media. Layout mirrors the winner's long-form educational structure with heavy whitespace and clear typographic hierarchy.\n\nCanvas: Vertical feed card (1080 × 1350px) or horizontal variant (1200 × 628px), depending on platform choice.\n\nColour palette: Soft cream background (#F5F3F0 or similar warm neutral) anchored by EHN green #39B54A as the primary visual accent. No secondary colours beyond green and charcoal body text—keep it clean and clinical.\n\nHeadline treatment: Use Satoshi Bold (~100px+ relative scale on 1080 canvas). Lead with one impactful word in green #39B54A italic (e.g., \"Oestrogen\" or \"Withdrawal\"), followed by the rest of the headline in charcoal. Example: \"*Oestrogen* withdrawal rewires your stress response.\" Ensure headline sits high on the card with generous whitespace below.\n\nBody copy: Satoshi Medium, charcoal (#2D2D2D or neutral), set in a single column with ample line spacing (1.5–1.8 leading). Structure in short paragraphs (2–3 sentences each) to mirror the winner's clinical-but-readable flow. Open with a connective reframe (e.g., how perimenopause shifts hormone metabolism), move through mechanism (oestrogen's role in cortisol regulation, HPA axis function), list symptom manifestations (fatigue, brain fog, temperature dysregulation, mood shifts), expand scope to multiple triggers (lifestyle stress, sleep disruption, nutrient status, previous trauma), then close with EHN's treatment philosophy (individualised assessment, root-cause work, 1:1 telehealth model, team-based care).\n\nMedical credibility: Weave in clinical language (HPA axis, oestrogen metabolite pathways, cortisol dysregulation, neurotransmitter sensitivity) and reference research signals (e.g., \"research in Maturitas and Climacteric journals show…\") without overdoing PMIDs—keep it warm and accessible, not academic-cold.\n\nClosing: Brand line \"Elemental Health & Nutrition\" in green, optionally with a soft CTA (e.g., \"Book a consultation to explore your perimenopause pathway\").\n\nLegibility: Headline ≥95px relative, body ≥40px relative. All text ≥36px. Shorten copy rather than shrink font—aim for ~300–350 words to match the winner's density without crowding.\n\nOverall feel: Clinical authority with warmth, grounded and Australian in tone, never alarmist or supplement-driven. White/cream background keeps it clean; green anchor ensures EHN brand presence without visual clutter.",
+      "design_recipe": "Reusable text-only educational post template for Elemental Health & Nutrition.\n\nCanvas format: Vertical feed card (1080 × 1350px for feed; 1200 × 628px for horizontal variant). Text-only, plain background.\n\nBackground: Soft neutral (cream, warm white, or soft sage) that harmonises with EHN green #39B54A. NEVER pure black or clashing secondary colours.\n\nHeadline structure (Satoshi Bold, ~100px+ relative scale on 1080): Lead line with ONE meaningful word in green #39B54A italic, followed by charcoal body text. Example format: \"*[key clinical term]* [rest of headline claim].\" Position headline in upper third of card with generous whitespace below.\n\nBody copy structure (Satoshi Medium, charcoal, ~40px+ relative on 1080): Single-column layout with ample line spacing (1.5–1.8 leading). Organise in discrete short paragraphs:\n  1. Opening reframe: connective statement that shifts perspective on [topic].\n  2. Mechanism: 2–3 sentences explaining the clinical pathway(s).\n  3. Symptom manifestations: list how [condition/state] shows up in the body/mind.\n  4. Trigger expansion: mention multiple contributors (lifestyle, environmental, trauma, nutrient, stress).\n  5. Practitioner protocol: EHN's approach—individualised assessment, root-cause focus, 1:1 telehealth, team-based care.\n  6. Closing CTA: soft invite to book or explore further.\n\nMedical language anchor: Weave in clinical terminology and research signals (e.g., \"research in [journal] shows\") to establish credibility without overloading with PMIDs. Warm, plain-English register—accessible to lay readers with health literacy.\n\nColour anchoring: EHN green #39B54A appears only in the headline accent word(s) and optionally in the brand close line. No other secondary colours; charcoal text on neutral background keeps visual simplicity.\n\nBrand close: \"Elemental Health & Nutrition\" in green (small, unobtrusive), optionally with soft CTA e.g. \"Book a consultation.\"\n\nLegibility floor: Headline ≥95px, body ≥40px, all text ≥36px relative. If copy exceeds space, trim the message—never shrink font below legibility floor.\n\nOverall tone: Clinical authority + warm accessibility, grounded, evidence-based, Australian-natural in register. Never alarmist, never supplement-sales. The layout mirrors competitor's long-form educational structure; the palette and voice are entirely EHN.",
+      "on_image": "Headline: \"*Oestrogen* withdrawal rewires your stress response.\n\nBody (continuous text, structured in short paragraphs):\nPerimenopause doesn't just shift your mood—it rewires how your nervous system handles stress. As oestrogen declines, your HPA axis (the brain-adrenal stress pathway) becomes more reactive. Your cortisol rhythms flatten. Your body struggles to regulate temperature, sleep, and emotional response.\n\nThe research is clear: oestrogen metabolites help dampen inflammatory signalling and stabilise neurotransmitter sensitivity. When they drop, your threshold for overwhelm drops too.\n\nThis shows up as: fatigue that sleep doesn't fix. Brain fog and memory slips. Heart palpitations and temperature dysregulation. Mood shifts that feel disproportionate to circumstance. Disrupted sleep, even when you're exhausted.\n\nBut it's not just hormones. Sleep quality, nutrient status (especially B vitamins, magnesium, iron), chronic stress, unprocessed trauma, and metabolic load all amplify the picture. That's why a symptom checklist alone misses the mark.\n\nAt Elemental, we map your unique perimenopause pathway—oestrogen metabolism, nutrient sufficiency, nervous system resilience, lifestyle load. We don't prescribe a one-size-fits-all answer. We work 1:1, via telehealth, as a team, to address root drivers and rebuild stability.\n\nIf perimenopause symptoms are eroding your life, we're here to help you understand why and chart a pathway forward.\n\nElemental Health & Nutrition. Book a consultation.\"",
+      "caption": "Perimenopause isn't just about hot flushes and mood swings. As oestrogen declines, your whole stress-response system shifts—and your body becomes more reactive to everything from sleep disruption to unfinished business.\n\nThe good news? Understanding *why* this is happening is the first step to addressing it. We work with women in perimenopause to map their unique picture—oestrogen metabolism, nutrient status, nervous system load, the lot—and build a pathway to stability.\n\nIf you're noticing shifts in your mood, energy, sleep, or how your body handles stress, it's worth exploring. We're here for a conversation.\n\nReady to understand your perimenopause? Book a 20-minute discovery call with us.\n\n#Perimenopause #HormoneHealth #FunctionalMedicine #WomensHealth #EstrogenHealth",
+      "gmb_caption": "Perimenopause rewires your stress response—and it doesn't have to feel like a guessing game. At Elemental Health & Nutrition in Eastwood, Adelaide, we map your unique hormonal and lifestyle picture and build a plan that actually works for you. If perimenopause symptoms are affecting your life, let's talk. Book an appointment today.",
+      "slide_count": 1,
+      "recency_window": "7d",
+      "routing": {
+        "pillar": "education",
+        "day_fit": "Mon/Wed/Fri",
+        "image_need": "none",
+        "face_branded": false,
+        "fb_text_only": true,
+        "gbp_card_required": true,
+        "instagram": {
+          "kind": "image"
+        },
+        "facebook": {
+          "image": null,
+          "text_only": true
+        },
+        "googlebusiness": {
+          "image": "hook_card_required"
+        },
+        "gate1_risk": false,
+        "gate1_note": null
+      }
+    },
+    {
+      "slot": 8,
+      "modelled_on": {
         "account": "samwithveggies",
-        "score": 3.75,
+        "score": 7.22,
         "platform": "instagram",
         "region": "au",
         "url": "https://www.instagram.com/p/Dg2AQ0KGOtk/",
@@ -175,16 +410,16 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Full-body shot of fit female subject in bikini standing on sandy beach, shot from low angle against clear bright blue sky and ocean backdrop. Subject faces away with head turned toward camera, displaying athletic physique. Bright natural sunlight creates strong contrast between tanned skin and sky. Minimal text overlay (text appears in caption only). Clean, aspirational fitness/lifestyle photography with high production value and professional composition.",
-      "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958182674_18656699875014288_8034651952318655688_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMTA3NTgzMzI1NDQ2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=wVMr9Yxxue8Q7kNvwGMdY8C&_nc_oc=AdpdSYBm7yRVMqvTVHbhGf5mJISftiylOquiSkX6s2hXsFlE7gqP7c1GRn6nE1jm558&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=OQUxkaEBjnDo1KJfgdskXQ&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW1Y8wZFyqFFEGipS0qY4wITzTVP4nxtzK4CARUUAoPVg&oe=6B2399AB",
-      "angle": "Five nutrition foundations for sustained energy and cellular health — no quick fixes, just what actually works.",
-      "build_brief": "Canvas: square carousel, 5 slides.\n\nSlide 1 (Hook/Hero):\n- Full-bleed background: soft cream (off-white, warm undertone, not pure white) transitioning subtly to a muted sage-green at the base, maintaining high contrast against sky-like openness.\n- Composition: mirror the winner's low-angle, aspirational framing — but render it as an editorial still-life rather than a figure. Compose a layered overhead/side-angle shot of a wooden board with fresh whole foods: a ripe avocado (cut), mixed berries, a glass of water with lemon, olive oil in a small pour, a soft linen napkin in sage or cream. Soft natural light from the left, casting gentle shadows. The arrangement should feel abundant, clinical, grounded — not styled; real nutritionist's desk energy.\n- Text overlay: minimal. Place headline \"Five Nutrition *Foundations*\" (Satoshi Bold, ~95px, with the word \"Foundations\" in EHN green #39B54A italic) in the upper third, left-aligned, in charcoal. Leave generous whitespace below the food composition. No body copy on this slide — let the visual breathe.\n- Brand lock: small EHN logo (top right, unobtrusive, ~40px) + \"Elemental Health & Nutrition\" baseline in green #39B54A (40px, Satoshi Medium, bottom left corner).\n\nSlide 2 (Tip 1):\n- Background: white or cream, very minimal.\n- Compose a small editorial icon/graphic (sage-green circle, ~180px diameter, centre-left) with a simple line icon inside: a fork and grain symbol, or a gentle upward arrow, in charcoal.\n- Headline: \"Eat *Consistently*\" (Satoshi Bold, ~85px, word \"Consistently\" in green #39B54A italic, charcoal body).\n- Body text (Satoshi Medium, 40px, charcoal): \"Three square meals, plus two nourishing snacks. Consistency supports stable energy and digestion.\"\n- Whitespace: substantial (match winner's sparse text density). No clutter.\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nSlide 3 (Tip 2):\n- Background: white or cream.\n- Icon/graphic (sage-green circle, ~180px, centre-left): a water droplet or a plate symbol, charcoal line.\n- Headline: \"Prioritise *Whole Foods*\" (Satoshi Bold, ~85px, \"Whole Foods\" in green italic).\n- Body: \"Skip the processed shortcuts. Real food has the nutrients your body recognises and uses.\" (Satoshi Medium, 40px, charcoal).\n- Whitespace: match Slide 2.\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nSlide 4 (Tip 3):\n- Background: white or cream.\n- Icon/graphic (sage-green circle, ~180px, centre-left): a digestive-system or leaf symbol, charcoal.\n- Headline: \"Support Your *Digestion*\" (Satoshi Bold, ~85px, \"Digestion\" in green italic).\n- Body: \"Chew well, eat slowly, include fibre and fermented foods. Good digestion begins at the mouth.\" (Satoshi Medium, 40px, charcoal).\n- Whitespace: match previous slides.\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nSlide 5 (Tip 4 & 5 combined wrap):\n- Background: soft cream with a very subtle sage-green tint or border frame (not full-bleed, just a breathing room).\n- Icon/graphic (larger, ~220px): a stylised cell or wellness symbol in EHN green, centre.\n- Headline: \"Adapt *Mindfully*\" (Satoshi Bold, ~85px, \"Mindfully\" in green italic).\n- Body: \"What works for someone else may not work for you. Listen to your energy, digestion, and how you feel. Work with a clinician to tailor your approach.\" (Satoshi Medium, 40px, charcoal).\n- Final call-to-action line (Satoshi Medium, 36px, in green #39B54A, centre-bottom): \"Ready to dial in your nutrition? Book a consultation.\"\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nOVERALL CAROUSEL FEEL:\n- Whitespace and minimal text density match the winner's sparse, high-impact register (aspirational, not cluttered).\n- Muted sage-green and cream palette harmonises with EHN green #39B54A anchor; no clashing secondary colours (no purples, bright pinks, neons).\n- Each slide feels editorial and clinical, grounded in real nutrition practice — never stock wellness clichés.\n- Typography hierarchy (Satoshi Bold headlines with one green-italic keyword, Satoshi Medium body) is consistent, legible, and professional.\n- Logo placement is small and unobtrusive; brand line is clear, green, and present on every slide (never the suburb).\n",
-      "design_recipe": "Canvas: square carousel, 5 slides (reusable structure for any listicle/5-tip functional-medicine topic).\n\nSlide 1 (Hero Hook):\n- Full-bleed background: soft cream transitioning subtly to muted sage at base. Sky-like openness, high contrast.\n- Composition: editorial overhead/side-angle still-life or hero image in EHN's grounded, clinical style (whole foods, nature, wellness objects — never posed figures, never stock photography). Soft natural light, gentle shadows.\n- Text overlay: minimal. Headline in Satoshi Bold (~95px relative), with one meaningful word in EHN green #39B54A italic; left-aligned, upper third. Charcoal body text. Generous whitespace below image.\n- Logo and brand lock: small EHN logo (top right, ~40px), \"Elemental Health & Nutrition\" in green #39B54A (40px, Satoshi Medium, bottom left corner).\n\nSlides 2–4 (Supporting Points):\n- Background: white or cream, minimal.\n- Icon/graphic: muted sage-green or charcoal circle (~180px diameter, centre-left) with a simple line icon (clinical, grounded symbols only).\n- Headline: Satoshi Bold (~85px), one keyword in green #39B54A italic or complementary accent; charcoal body.\n- Body text: Satoshi Medium, 40px, charcoal; short, punchy phrase or 1–2 sentences.\n- Whitespace: substantial, sparse text density (match Slide 1 register).\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nSlide 5 (Closing/CTA):\n- Background: cream with subtle sage tint or muted frame border (breathing room, not full-bleed).\n- Icon/graphic: larger symbol (~220px, centre) in EHN green, clinical and grounded.\n- Headline: Satoshi Bold (~85px), one keyword in green italic.\n- Body: Satoshi Medium, 40px, charcoal; concise, clinician-warm closing statement.\n- CTA line: Satoshi Medium, 36px, in green #39B54A (centre-bottom), clear action verb + booking prompt.\n- Brand lock: \"Elemental Health & Nutrition\" (green, 36px, Satoshi Medium, bottom centre).\n\nCOLOUR PALETTE (Reusable):\n- Primary anchor: EHN green #39B54A (headlines, icons, CTA, brand lock).\n- Secondary harmonies: muted sage, soft grey-blue, warm cream, charcoal (never pure black, never clashing colours).\n- Backgrounds: cream, white, or muted complementary — never pure black, never competitor's exact palette, never full green.\n\nTYPOGRAPHY (Locked):\n- Headings: Satoshi Bold (700), ~95px (Slide 1), ~85px (Slides 2–5), one meaningful word in green italic or accent colour.\n- Body: Satoshi Medium (500), 40px minimum, charcoal or neutral.\n- CTA/brand: Satoshi Medium, 36px+ (green for brand lock and CTA).\n\nLEGIBILITY FLOORS (Hard):\n- Any text ≥36px; body ≥40px; headline ~95px+ (Slide 1).\n- Never shrink font below these floors — shorten copy instead.\n- Express size as relative hierarchy, never as point size implying sub-36px.\n\nCOMPOSITION (Reusable):\n- Slide 1: hero image + minimal headline + whitespace (aspirational, sparse register).\n- Slides 2–4: icon + headline + body + whitespace (consistent, clinical rhythm).\n- Slide 5: larger icon + headline + body + CTA + brand lock (closing register, action-oriented).\n- Overall: whitespace and density match the winner's layout; editorial, grounded, never cluttered; clinical-but-warm throughout.\n\nBRAND FLOOR (Non-negotiable):\n- EHN green #39B54A as visual anchor on every slide.\n- Logo lock (small, unobtrusive, top right on Slide 1).\n- Brand line \"Elemental Health & Nutrition\" (green, Satoshi Medium, 36–40px) on every slide — never the suburb.\n- CTA leading to booking; compliance (no cure/treat/guarantee/miracle/before-after claims).\n",
-      "on_image": "Slide 1: \"Five Nutrition Foundations\" (word \"Foundations\" in green italic)\n\nSlide 2: \"Eat Consistently\" (word \"Consistently\" in green italic) | \"Three square meals, plus two nourishing snacks. Consistency supports stable energy and digestion.\"\n\nSlide 3: \"Prioritise Whole Foods\" (phrase \"Whole Foods\" in green italic) | \"Skip the processed shortcuts. Real food has the nutrients your body recognises and uses.\"\n\nSlide 4: \"Support Your Digestion\" (word \"Digestion\" in green italic) | \"Chew well, eat slowly, include fibre and fermented foods. Good digestion begins at the mouth.\"\n\nSlide 5: \"Adapt Mindfully\" (word \"Mindfully\" in green italic) | \"What works for someone else may not work for you. Listen to your energy, digestion, and how you feel. Work with a clinician to tailor your approach.\" | CTA line: \"Ready to dial in your nutrition? Book a consultation.\"\n\nBrand/close line (all slides): \"Elemental Health & Nutrition\"",
-      "caption": "Fasting and restrictive eating get all the headlines — but the real nutrition game-changer is consistency and tuning to what your body actually needs.\n\nThese five foundations aren't trendy. They're just what functional medicine teaches us works: eating regularly to stabilise energy, choosing whole foods your body recognises, supporting your digestion from the inside out, and adapting your approach based on how you *feel*, not what a protocol says.\n\nEveryone's different. What matters is finding your rhythm and working with someone who gets your individual picture.\n\nReady to dial in your nutrition approach? Let's have a conversation about what's right for you.\n\n#NutritionFundamentals #FunctionalMedicine #IntuitiveNutrition #DigestiveHealth #EnergySupport #AdelaideClinic #WellnessJourney",
-      "gmb_caption": "Tired of food noise and conflicting advice? Our five nutrition foundations aren't quick fixes — they're evidence-based principles that actually work when tailored to your unique body. Book an appointment at Elemental Health & Nutrition in Adelaide to dial in an approach that feels sustainable and right for you.",
+      "visual_recipe": "Confident, fit woman in white bikini shot from behind against clear blue sky on sandy beach, shot at low angle looking upward; bright natural daylight, ocean and beach landscape visible in soft focus background. High contrast, clean aesthetic with strong blue/tan/white colour palette. No text overlay on the image itself.",
+      "image_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/946721529_1450609987141911_881562601820258276_n.png?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDQyMTA3NTgzMzI1NDQ2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=U2tP0OgEhogQ7kNvwE8sQpq&_nc_oc=AdplLrjUFBSBe_BWtNHy1mXpukAUJBm0ozDcVXbOJI_KuwkwrUSIIuBvd7APLBXxazi8MnmYbMx3TwJ2Oc2CRWxA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-g3XloPx0qYT4Pbj1CmFfg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUHJfogo7m_k9c5hmyWpY0HjVTlCfvmPtd1c11LuWD5HA&oe=6B2CD8E0",
+      "angle": "Five nutrition principles for sustained energy and stable blood sugar — no fads, just clinical sense.",
+      "build_brief": "Canvas: square carousel (5 slides, 1080 × 1080px each). Background palette: soft warm cream (#F5F3F0) with sage green (#9CAF88) and charcoal (#2C2C2C) accents. Slide 1 (hook): Full-bleed image of relaxed, nourished person in natural daylight (soft golden hour light, garden or park setting — grounded, Australian aesthetic, shot at eye level or low angle for aspirational feel without artifice) against cream background. Image occupies upper 70% of slide; bottom 30% is cream with EHN green #39B54A as a thin horizontal accent bar. No text overlay on image. Slide 2–5 (listicle): White or cream card, 60% image/icon (botanical line-art illustration, food illustration, or clinical diagram in green #39B54A and sage), 40% text. Headline sits above image in Satoshi Bold (~95px equivalent on full canvas, one word in green #39B54A italic or accent colour). Body copy in Satoshi Medium, charcoal, flush left, 2–3 short lines (phrase-length, not paragraphs). EHN green #39B54A as the primary visual anchor throughout — appears as accent bars, icon colour, text highlight, or border. Whitespace: generous gutters (60–80px), card edge radius 12–16px, density sparse and clinical (not cluttered). Close line \"Elemental Health & Nutrition\" in Satoshi Bold, green #39B54A, bottom right corner (12px margin). Logo small and unobtrusive (bottom left). Overall register: hopeful, grounded, clinical warmth — never fitness-magazine aesthetic.",
+      "design_recipe": "Canvas: square carousel (5 slides, 1080 × 1080px). Background palette: soft warm cream with sage green and charcoal accents, anchored by EHN green #39B54A as the primary visual guide. Slide 1 (hook): full-bleed lifestyle image (natural daylight, grounded Australian aesthetic, eye-level or low angle) in upper 70%; cream background in lower 30% with thin EHN green #39B54A accent bar. No text overlay. Slides 2–5 (listicle): white/cream card, 60% botanical/clinical illustration in green #39B54A and sage (never photographic stock), 40% text. Headline in Satoshi Bold (~95px equivalent, one meaningful word in green #39B54A italic or complementary accent). Body in Satoshi Medium, charcoal, 2–3 short phrase-lines (never paragraph blocks). EHN green #39B54A as the consistent visual anchor — accent bars, icon stroke, text highlight, or subtle border. Whitespace: generous gutters, card radius 12–16px, sparse clinical density. Close line \"Elemental Health & Nutrition\" Satoshi Bold green #39B54A, bottom right (12px). Logo small, unobtrusive, bottom left. Register: clinical warmth, hopeful, grounded — editorial, not magazine.",
+      "on_image": "Slide 1: (No text overlay — hook image only)\n\nSlide 2: Five principles for *sustained* energy | Eating regularly keeps your blood sugar steady.\n\nSlide 3: Prioritise *protein* at each meal | It slows digestion, reduces cravings, supports muscle.\n\nSlide 4: Include *fibre* with carbs | Vegetables and whole grains buffer blood sugar spikes.\n\nSlide 5: Hydration and *movement* matter | Water aids digestion; gentle activity improves insulin sensitivity.",
+      "caption": "Fasting has its place — but for most of us, eating regular meals is the clinical baseline for stable energy, clear thinking, and sustainable health.\n\nThis carousel unpacks five evidence-backed nutrition principles that actually work, without the drama. No restriction, no guilt — just what your body needs to run well.\n\nReady to build a eating pattern that *feels* good and works for you? Let's talk during a consultation.\n\n#FunctionalNutrition #BloodSugarBalance #EvidenceBasedEating #AdelaideNutritionist #FunctionalMedicine",
+      "gmb_caption": "Stable blood sugar and sustained energy start with regular, nourishing meals. Our functional-nutrition approach helps you build an eating pattern tailored to your body and goals — no fads, just clinical sense. Book an appointment in Eastwood, Adelaide to explore how nutrition can optimise your health.",
       "slide_count": 5,
-      "recency_window": "7d",
+      "recency_window": "30d",
       "routing": {
         "pillar": "trust",
         "day_fit": "Tue",
@@ -208,57 +443,10 @@
       }
     },
     {
-      "slot": 4,
-      "modelled_on": {
-        "account": "stevenjudgenaturopath",
-        "score": 2.2,
-        "platform": "facebook",
-        "region": "au",
-        "url": "https://www.facebook.com/stevenjudgenaturopath/posts/pfbid02nrc7Bxb68SwUi2NRk1cvdfW9ngpRBY6axFERMKndTxGYCH7G7mPMSyZtGjmvA2BCl",
-        "post_date": "2026-11-18"
-      },
-      "format": "text-only",
-      "hook": "comment-to-DM",
-      "topic": "other",
-      "register": "curiosity",
-      "has_face": false,
-      "is_text_card": true,
-      "visual_recipe": "Text-only Facebook post with no image available. Caption uses direct call-to-action hook asking users to comment a specific keyword (HISTAMINE) to join waitlist. Likely formatted as simple text post with fire emoji (🔥) for visual accent. High engagement mechanism: low-friction participation + scarcity/exclusivity framing (waitlist, FREE webinar, upcoming). Topic centres on mast cells and histamine intolerance—niche health concern with high curiosity/pain-point salience.",
-      "image_url": null,
-      "angle": "Gut dysbiosis and food sensitivity: a functional medicine webinar on root-cause testing",
-      "build_brief": "Format: TEXT-ONLY Facebook post (no image). Layout mirrors the winner's direct-engagement hook with high whitespace, single CTA, and scarcity framing.\n\nCanvas: Single-column text post optimised for Facebook feed (vertical scroll).\n\nVisual anchor: Use EHN green #39B54A as the ONLY colour accent throughout — employ it strategically in typography hierarchy and emoji/decorative breaks. No secondary palette on this text-only card; green is the brand signal.\n\nTypography hierarchy:\n- Headline (approx. 95px relative scale on 1080): Satoshi Bold, centre-aligned, one meaningful word in green #39B54A italic (e.g., \"discover\" or \"roots\"). Keep headline to ~8 words max.\n- Body copy (approx. 40px relative, Satoshi Medium, charcoal): 2–3 short lines, plain-English, clinical-warm tone. Address a pain point (food sensitivity confusion, testing questions).\n- CTA line (approx. 40px, Satoshi Bold, green #39B54A): Direct instruction mirroring the winner's keyword-comment hook (e.g., \"Comment DYSBIOSIS to join\").\n\nWhitespace & density: Match the winner's generous line breaks between headline, body, and CTA. Use green emoji (🟢) or a simple visual separator (e.g., ✓ or →) to punctuate sections without cluttering.\n\nComposition: Centre-aligned, sparse, conversational. No background graphic; plain white or cream background. Close with \"Elemental Health & Nutrition\" in green, small text, centre-aligned.\n\nTone: Curiosity-driven, low-friction participation (comment to join), scarcity/exclusivity (FREE webinar, waitlist, limited seats, upcoming date). Functional medicine credibility without jargon.",
-      "design_recipe": "REUSABLE TEXT-ONLY COMMENT-TO-DM TEMPLATE\nFormat: Single-column text post for Facebook feed.\nCanvas: Vertical scroll, optimised for mobile + desktop readability.\n\nVisual anchor: EHN green #39B54A is the ONLY colour signal. No competing palette; green alone establishes brand recognition and hierarchy.\n\nTypography recipe:\n- Headline tier (Satoshi Bold, ~95px relative scale, centre-aligned, max ~8 words): [HEADLINE with ONE meaningful word in green #39B54A italic].\n- Body tier (Satoshi Medium, ~40px relative scale, centre-aligned, 2–3 lines max): [SUPPORTING PAIN-POINT LINE] + [HOOK/PROMISE LINE].\n- CTA tier (Satoshi Bold, ~40px relative scale, centre-aligned, green #39B54A): Comment [KEYWORD] to join.\n\nWhitespace structure: \n- Clear line break after headline.\n- Clear line break after body.\n- CTA stands alone, visually distinct.\n- Small green emoji or separator (e.g., ✓ or 🟢) may punctuate transitions.\n\nComposition: Centre-aligned, sparse, conversational. White or cream background (no texture, no image). Close with centre-aligned \"Elemental Health & Nutrition\" (green text, small scale, Satoshi Medium).\n\nEngagement mechanism: low-friction comment participation + scarcity framing (waitlist, FREE offer, upcoming date, limited availability). No stock wellness language; clinical curiosity register.",
-      "on_image": "Discover your *roots*\n\nMany of us react to foods we thought were safe. The culprit isn't always allergy—it's often dysbiosis or food sensitivity that testing can clarify.\n\nJoin our FREE webinar on functional gut testing & how to find YOUR triggers.\n\nComment DYSBIOSIS to join the waitlist 🟢\n\nElemental Health & Nutrition",
-      "caption": "If you're reacting to foods that used to be fine, the answer rarely lives in elimination alone—it lives in understanding what's actually happening in your gut. We're running a FREE webinar on how functional medicine approaches dysbiosis and food sensitivity, what testing reveals, and how to get back to confident eating. Comment DYSBIOSIS below to join the waitlist; we'll send you all the details. Limited spots, so grab yours early. 🟢\n\n#GutHealth #FoodSensitivity #FunctionalMedicine #DysbiosisAwareness #AdelaideWellness",
-      "gmb_caption": "Struggling with food reactions? Our upcoming FREE webinar explores root causes of dysbiosis and food sensitivity using functional medicine testing. Comment DYSBIOSIS or book a consultation at our Eastwood clinic to learn more.",
-      "slide_count": 1,
-      "recency_window": "30d",
-      "routing": {
-        "pillar": "conversion",
-        "day_fit": "Sun",
-        "image_need": "none",
-        "face_branded": false,
-        "fb_text_only": true,
-        "gbp_card_required": true,
-        "instagram": {
-          "kind": "image"
-        },
-        "facebook": {
-          "image": null,
-          "text_only": true
-        },
-        "googlebusiness": {
-          "image": "hook_card_required"
-        },
-        "gate1_risk": false,
-        "gate1_note": null
-      }
-    },
-    {
-      "slot": 5,
+      "slot": 9,
       "modelled_on": {
         "account": "karlyravennaturopath",
-        "score": 5.79,
+        "score": 5.83,
         "platform": "instagram",
         "region": "au",
         "url": "https://www.instagram.com/p/DgmHBOnzcGj/",
@@ -270,206 +458,16 @@
       "register": "hope",
       "has_face": true,
       "is_text_card": false,
-      "visual_recipe": "Video frame of a female speaker in cream/beige linen shirt presenting at a podium during a live event. A burgundy branded banner (Kelora) with white serif typography reading \"Restoration over Restriction\" is prominently displayed stage-left. The background screen shows listicle-style text overlay in light blue and white. Warm, professional lighting with wooden podium and water pitcher foreground. Shot captures the authority and community aspect of a large practitioner event.",
-      "image_url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/945717373_18107176823381311_2033819692325994214_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTk1MjE4NTk4NDIwNTIxOTE4MTA3MTc2ODIwMzgxMzEx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=wFIgR7siMcsQ7kNvwGx0Ery&_nc_oc=AdpaUfn65BnbPqzL73N-sJqMtsDmART9jJIAw0mNiOZFVUthtu5BHrZ1thWB6EuBQec&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=UugJvomuvIgz_TVOaI9cHA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVGFQwSyAE32Nc3RIyIxTXbH8x0Y2mO9myhWHkQ0kLiag&oe=6B23A4A6",
-      "angle": "Gut health isn't about cutting out foods — it's about restoring balance and rebuilding a thriving microbiome.",
-      "build_brief": "Format: vertical reel/video (1080×1920 with safe frame for Instagram Reels). Structure: Borrow the winner's LAYOUT faithfully — a presenter speaking at a live event, shot from a distance capturing authority and community warmth. Render it entirely in EHN's green-anchored world.\n\nVISUAL COMPOSITION:\n- Primary visual anchor: EHN green #39B54A used prominently (consider: a soft sage or muted green-teal accent banner behind the speaker's podium, NOT burgundy).\n- Speaker: EHN clinician (or representative) in calm, professional attire (cream, sage, charcoal, or soft neutral linen).\n- Stage/background: Warm, clinical-but-inviting setting (wooden podium, water pitcher, soft warm lighting — match the winner's professional authority feel).\n- Secondary colour palette: Pair EHN green with sage, warm cream, soft grey-blue, or charcoal. NO purple, bright pink, orange, or strong red.\n- Text overlay/graphic: Listicle-style headline and supporting text in soft cream, charcoal, or white — positioned stage-left or center, hierarchical and readable, anchored by green typography or accent.\n- Whitespace & density: Match the winner's generous whitespace and clear text hierarchy — headline bold and large (~95px+ scale), supporting line (~60-70px), body (~40px minimum). Never crowd the frame.\n\nON-SCREEN TEXT:\nSlide 1 (hook frame): \"Restoration not *Restriction*\" — with the word \"Restriction\" in green #39B54A italic, clean and bold against the warm, professional event background.\nSlide 2–3 (beat structure): Supporting text that echoes the winner's listicle energy (\"Real practitioners. Real evidence. One goal: healing.\") — keep lines SHORT so text renders legibly at 36px+.\n\nDESIGN DETAILS:\n- Use Satoshi Bold for headline, Satoshi Medium for body.\n- EHN logo small and unobtrusive (bottom corner).\n- Close line: \"Elemental Health & Nutrition\" in green (never the suburb).\n- Lighting & colour: Warm, wooden, cream, sage — clinical but human. Never flat or sterile, never pure black background, never the competitor's burgundy/blue palette.\n- Overall feel: Authority, hope, community restoration — the same register as the winner, but entirely EHN brand.",
-      "design_recipe": "REUSABLE REEL TEMPLATE — Topic-Agnostic Layout\n\nFormat: Vertical Reel (1080×1920, optimised for Instagram Reels). \n\nCOMPOSITION & STRUCTURE:\n- Primary anchor: EHN green #39B54A used as a visual/textual accent (banner, text highlight, or graphic element behind or beside the speaker).\n- Secondary palette: Sage, warm cream, soft grey-blue, charcoal — harmonizing with green, never clashing.\n- Speaker/presenter: Professional, calm, real (shot from a distance to capture authority and warmth; warm lighting, wooden/natural materials in foreground).\n- Background/environment: Warm, clinical-but-inviting (podium, natural wood, soft lighting). No pure black; no competitor's exact palette.\n\nTEXT HIERARCHY:\n- Headline (reel hook frame): ~95px+ scale, Satoshi Bold. ONE meaningful word in green #39B54A italic or accent colour. Keep headline ≤8 words.\n- Supporting line: ~60–70px scale, Satoshi Medium, charcoal or cream text on neutral background.\n- Body/caption text (if on screen): ≥40px, Satoshi Medium, hierarchical and sparse. SHORT lines only — never sub-36px.\n- Whitespace: Generous, matching the winner's calm, authoritative feel. Never dense or cluttered.\n\nVISUAL ELEMENTS:\n- EHN logo: small, unobtrusive (bottom corner or top corner).\n- Close line: \"Elemental Health & Nutrition\" in green (business name, not suburb).\n- Graphic overlays (listicle, stat, or icon): Minimal, editorial, grounded. No stock-wellness clichés.\n\nMOOD & REGISTER:\n- Professional, warm, evidence-based, community-focused.\n- Real human moment (live event, practitioner community, clinical authority).\n- Hope-register: restoration, balance, evidence, shared mission.\n- Australian-natural, grounded, never overstated or hypey.\n\nThis template grafts [headline], [supporting line], [speaker context], and [close message] onto ANY functional-medicine or clinical topic while maintaining the same reel structure, colour anchor, and authority feel.",
-      "on_image": "Slide 1 (hook frame):\n\"Restoration not *Restriction*\"\n(word \"Restriction\" in green #39B54A italic, Satoshi Bold ~95px)\n\nSlide 2:\n\"Real practitioners.\nReal evidence.\nOne message.\"\n(Satoshi Bold ~70px, charcoal or cream on soft background, with EHN green accent banner or graphic element)\n\nSlide 3 (close):\n\"Elemental Health & Nutrition\"\n(Satoshi Bold, green #39B54A, ~50px)\n\nVideo visual throughout: EHN clinician or practitioner speaking at a warm, professional live event setting — wooden podium, soft lighting, cream/sage/charcoal colour palette, capturing community and clinical authority. No text below 36px. All copy SHORT so legibility is guaranteed.",
-      "caption": "Over 100 practitioners gathering around one message: *restoration over restriction*.\n\nSustainable gut healing isn't about cutting out entire food groups — it's about understanding *why* your digestion is struggling, then rebuilding a thriving microbiome. Whether it's SIBO, dysbiosis, or just a weary gut, our clinical approach is evidence-based, individualised, and grounded in what actually works.\n\nMissed the event? We're here to bring that same evidence and hope to your clinic, your kitchen, your healing journey.\n\nReady to explore your gut the right way? Book a consultation.\n\n#GutHealth #SIBO #FunctionalMedicine #Microbiome #RestorationNotRestriction #EvidenceBased",
-      "gmb_caption": "Join us and discover how sustainable gut healing—from SIBO support to microbiome restoration—works best when we focus on *restoration, not restriction*. Book your appointment at Elemental Health & Nutrition in Eastwood, Adelaide today.",
+      "visual_recipe": "Speaking engagement event video: woman in cream/neutral blazer at podium with presentation slide behind her showing listicle (\"02\" and myth-busting statements). Left side features burgundy branded banner (Kelora branding, \"Restoration over Restriction\"). Mid-ground wooden table with water glass. Warm, professional conference setting with earth tones (taupe, burgundy, cream). Text overlay on slide reads approximately 45 words across numbered points. Cinematic, aspirational event footage conveying authority and community.",
+      "image_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/945717373_18107176823381311_2033819692325994214_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTk1MjE4NTk4NDIwNTIxOTE4MTA3MTc2ODIwMzgxMzEx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=YTdLzI9EfSkQ7kNvwEVKgar&_nc_oc=AdpRFkQeEI7RSAmb_a8fP6qOemZ6zFR11tYj_zRtBLM2cKJzOru3PDW38W7l3gXSbav_VjoVMEqMfxWHGxkTYO0o&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Ioif4o__rtHmMubVnCVl4g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUGdUn_PkKHobLD-U2IXcSHGTyNJFCJCy6fekIVi9I3lw&oe=6B2CDF26",
+      "angle": "Breaking down five SIBO myths at our Adelaide gut-health forum — what every person with digestive trouble should know",
+      "build_brief": "Format: Reel/video (cinematic event footage, speaking engagement).\n\nCanvas: 1080 × 1920px vertical reel cover frame + 2–3 video beats.\n\nComposition (borrow winner's exact structure):\n- Setting: clinician in sage or charcoal open-neck top at a speaking podium/table, holding water glass, warm neutral background (cream, soft taupe, warm grey).\n- Mid-ground visual anchor: EHN-branded lectern panel or slide backdrop in GREEN #39B54A (not burgundy; this is EHN's restoration anchor).\n- Slide behind speaker: numbered listicle (\"01,\" \"02,\" \"03,\" etc.) with myth-busting SIBO statements — each point 1–2 short lines, mirroring the winner's scale/density.\n- Left/right margin: soft sage or cream negative space, no harsh borders.\n- Text overlay on slide (on-screen copy): ~40–50 words total, broken into 3–5 numbered points, each roughly 8–12 words. Font hierarchy: headline ~95px+ (Satoshi Bold, one word in green italic); body/points ~50–60px (Satoshi Medium, charcoal).\n- Warm colour palette: cream/off-white background, sage accents, GREEN #39B54A as the primary visual anchor (lectern panel, one highlight word), charcoal body text, natural wood table detail.\n- Logo: EHN lockup small and unobtrusive (bottom left or corner).\n- Close line: \"Elemental Health & Nutrition\" in green, bottom centre.\n- Mood: aspirational, clinical authority, community-forward (like the winner's \"conference hope\" register), warm lighting, earth-tone cinema.\n\nGraphic build (Canva instruction):\n1. Create a 1080 × 1920 vertical reel template.\n2. Background: soft cream (#F5F3F0 or similar warm neutral).\n3. Place a speaker photo (clinician in professional, calm attire) in the left-centre frame; leave right side open for slide/text.\n4. Behind/beside the speaker: a vertical lectern or slide panel in EHN green (#39B54A). Add subtle texture (or leave solid).\n5. On the green panel, overlay numbered myth statements in Satoshi Medium (charcoal, ~50px, all caps or title case; keep lines short).\n6. Above the numbered list: a Satoshi Bold headline (~95px) with ONE word in green italic (e.g., \"MYTHS\" or \"RESTORE\").\n7. Add a small water glass detail (wooden table edge) in the foreground, slightly out of focus (warm, grounded detail from winner's layout).\n8. Bottom: \"Elemental Health & Nutrition\" in Satoshi Medium (charcoal) or green, centre-aligned.\n9. Bottom left corner: EHN logo, small (20–30px), neutral or green tone.\n10. Ensure all text is ≥36px minimum (headline ~95px+, body/points ~50–60px), and no copy below 36px.\n\nOverall feel: Warm, professional, evidence-based, event-driven, Australian-natural (soft earth palette), never hype or clinical-cold.",
+      "design_recipe": "Reusable Template: \"Speaking Event Listicle Reel\"\n\nCanvas: 1080 × 1920px vertical reel (cinematic event-footage format).\n\nFixed Structure:\n- Composition: clinician/practitioner speaking at podium/table, holding water glass (foreground detail, warm/grounded); mid-ground: branded vertical panel (EHN green #39B54A anchor); background: cream or soft neutral (warm taupe, sage, off-white).\n- Left/right margins: generous cream or sage negative space (no harsh borders).\n- Logo placement: small, unobtrusive (bottom left corner, 20–30px).\n- Close line: \"Elemental Health & Nutrition\" (green or charcoal), centre-aligned, bottom.\n\nColour Palette (locked, topic-agnostic):\n- Primary anchor: GREEN #39B54A (lectern/panel, one headline accent word).\n- Secondary: sage, cream, soft warm taupe, charcoal for text.\n- Background: warm cream (#F5F3F0 or equivalent), never pure white or black.\n- Text: Satoshi Bold (headlines), Satoshi Medium (body), all in charcoal (#3A3A3A or neutral).\n\nTypography Hierarchy:\n- Headline: Satoshi Bold, ~95px+, one meaningful word in green italic.\n- Numbered points/body: Satoshi Medium, ~50–60px, charcoal, short phrases (max ~12 words per line).\n- All text ≥36px minimum (no exceptions).\n\nLayout Grid:\n1. Speaker/clinician occupies left-centre to full-frame, calm and authoritative.\n2. Green vertical panel (EHN #39B54A) sits mid-ground or as a slide behind, housing [headline] and [numbered points].\n3. Headline at top of green panel (Satoshi Bold, ~95px, one accent word in green italic).\n4. [Numbered points] below, each aligned left, ~50–60px, Satoshi Medium, charcoal (01 / 02 / 03 / 04 format or plain text).\n5. Water glass detail (warm wood table, slightly out of focus) in foreground, adds grounding and warmth.\n6. Soft negative space (cream/sage) on right and edges; no clutter.\n7. Logo and close line at bottom (centered or left-aligned).\n\nRendering Notes:\n- Replace [headline] with ONE word + supporting phrase (e.g., \"MYTHS / [supporting line]\").\n- Replace [numbered points] with short, punchy statements (max ~12 words each, 3–5 points total).\n- Maintain cinematic, aspirational event photography feel (warm lighting, professional framing, community register).\n- Never use pure black, purple, neon, or strong red.\n- Always harmonize secondary colours with green #39B54A (sage, teal, warm taupe work; bright pink, orange clash).\n- Keep the \"restoration hope\" tone — authority + warmth, not clinical-cold.\n\nThis template works for ANY gut/digestive/functional-medicine topic (SIBO, dysbiosis, IBS, food sensitivity, digestion myths, etc.) or any \"speaking event\" or \"expert myth-bust\" listicle, so long as the topic fits a 3–5 point breakdown and the voice remains clinical-warm.",
+      "on_image": "Slide 1 (hook frame, on-screen):\n\"Five SIBO Myths / You Don't Have to Know\"\n\nSlide 2 (numbered listicle, overlaid on green panel):\n\"01 SIBO means you'll always struggle with food\n\n02 Antibiotics are the only answer\n\n03 You need to cut out all carbs\n\n04 Symptoms mean the diagnosis is definitely SIBO\n\n05 Gut healing takes years\"\n\nClosing frame (reel out):\n\"Elemental Health & Nutrition\"\n(small logo + locality reference can sit in GBP caption)",
+      "caption": "Five common SIBO beliefs we hear — and what the evidence actually says.\n\nAt our recent gut-health forum in Adelaide, we walked through the myths that keep people stuck in restriction, and the clinical approaches that restore function. SIBO is real, but so is the possibility of moving forward with clarity and confidence, not fear.\n\nIf your digestion has been a mystery, or you've hit a wall with standard advice, that's exactly what we're here for. Let's work it out together.\n\nReady to reset your gut story? Book an appointment with one of our clinicians.\n\n#SIBOMythlBusting #GutHealth #FunctionalMedicine #FoodSensitivity #DigestionSupport",
+      "gmb_caption": "Missed our SIBO myth-busting forum in Eastwood, Adelaide? We've got the five biggest beliefs keeping people stuck — and what functional medicine actually shows. Book an appointment with our clinicians to get answers that fit your digestion.",
       "slide_count": null,
       "recency_window": "30d",
-      "routing": {
-        "pillar": "education",
-        "day_fit": "Mon/Wed/Fri",
-        "image_need": "footage",
-        "face_branded": true,
-        "fb_text_only": false,
-        "gbp_card_required": true,
-        "instagram": {
-          "kind": "reel",
-          "asset": "footage"
-        },
-        "facebook": {
-          "kind": "image",
-          "source": "hook_card"
-        },
-        "googlebusiness": {
-          "image": "hook_card_required"
-        },
-        "gate1_risk": false,
-        "gate1_note": null
-      }
-    },
-    {
-      "slot": 6,
-      "modelled_on": {
-        "account": "doctorwillcole",
-        "score": 18.18,
-        "platform": "facebook",
-        "region": "us",
-        "url": "https://www.facebook.com/doctorwillcole/posts/pfbid0pbxGU2F1FJga4GpSEQSexf8Fwz5RBQJ5WfKgxSuXmVrSe6LgEznHEvEdBZSxWd8nl",
-        "post_date": "2026-12-11"
-      },
-      "format": "text-only",
-      "hook": "myth-bust",
-      "topic": "autoimmune",
-      "register": "hope",
-      "has_face": false,
-      "is_text_card": true,
-      "visual_recipe": "Text-only Facebook post with no image media. Multi-paragraph carousel/caption-style content structured as: opening hook (myth-bust on EBV), credibility layer (Stanford study + clinical observation), numbered 3-step protocol, and call-to-action (comment CALM). Likely displayed as plain white/off-white background with black text; designed for scrolling engagement and comment harvesting.",
-      "image_url": null,
-      "angle": "Reactivated EBV may be driving autoimmune flare-ups — here's the clinical protocol to calm it down.",
-      "build_brief": "Format: Text-only, single-card design for Facebook/Instagram feed (no carousel, no image media).\n\nCanvas: Square 1080px card with cream (#F5F3F0 or soft off-white) background.\n\nLayout & hierarchy (BORROW THE WINNER'S STRUCTURE EXACTLY):\n- Opening hook (myth-bust): Headline in Satoshi Bold ~95px, single line or tight two-line break. First meaningful word (\"Reactivated\" or \"EBV\") in green #39B54A italic; remainder in charcoal (#2C2C2C). Set flush-left with generous left margin (60px).\n- Whitespace: substantial breathing room (120px) between headline and credibility layer.\n- Credibility layer: Body text in Satoshi Medium 40px, charcoal, 2–3 lines max. Reference the clinical observation (e.g. \"We see this pattern often in clinic: a flare-up follows a stressor or infection\"). No study citation on-card; keep it conversational.\n- Whitespace: 80px gap before protocol.\n- Numbered 3-step protocol: Satoshi Medium 40px, charcoal. Each step as a short phrase (e.g. \"1. Screen for active reactivation | 2. Address the viral driver | 3. Rebuild immune tolerance\"). Bullet-style vertical stack, left-aligned, 50px between lines.\n- Whitespace: 100px before CTA.\n- Call-to-action: Satoshi Medium 40px, charcoal. Soft invite (e.g. \"Comment PROTOCOL below — let's talk about your pattern.\").\n- Close line: \"Elemental Health & Nutrition\" in Satoshi Bold 32px, green #39B54A, flush-left, 60px margin from bottom.\n\nColour palette: Cream background (#F5F3F0), charcoal body text (#2C2C2C), green #39B54A for headline anchor word + close line. No secondary colours; pure, clean, clinical minimalism.\n\nWhitespace ratio: Generous margins (60px left/right), tall breathing room between sections (100–120px). Mimic the winner's calm, scrollable density — NOT cramped.\n\nTone: Clinical, warm, grounded. No images, no icons, no flourishes. Pure typography, trust the words.",
-      "design_recipe": "Reusable template (topic-agnostic):\n\nFormat: Text-only, single-card design for Facebook/Instagram feed. Square 1080px with cream (#F5F3F0) background.\n\nLayout shell:\n1. **Headline** (Satoshi Bold ~95px): One meaningful word in green #39B54A italic; remainder in charcoal (#2C2C2C). Flush-left, 60px left margin. Tight single or two-line break.\n2. **Whitespace buffer** (120px).\n3. **Credibility/context line** (Satoshi Medium 40px, charcoal): 2–3 lines, conversational evidence or clinical observation. Flush-left, 60px margin.\n4. **Whitespace buffer** (80px).\n5. **Numbered protocol or key points** (Satoshi Medium 40px, charcoal): 3 short phrases in a vertical stack, left-aligned. Each line ~50px apart. Use numbers (1. / 2. / 3.) or bullets.\n6. **Whitespace buffer** (100px).\n7. **Soft CTA** (Satoshi Medium 40px, charcoal): Invitation to engage (e.g. \"Comment [KEYWORD] below…\").\n8. **Close line** (Satoshi Bold 32px, green #39B54A): \"Elemental Health & Nutrition\", flush-left, 60px margin from bottom edge.\n\nColour palette (fixed):\n- Background: Cream (#F5F3F0).\n- Text: Charcoal (#2C2C2C).\n- Accent: Green #39B54A (headline anchor word + close line only).\n- No secondary colours; minimalist, trust the typography.\n\nWhitespace ratio: Generous—60px left/right margins, 100–120px between major sections. Designed for calm scrolling and comment harvesting, never cramped.\n\nTone: Clinical, warm, grounded, text-only. No images, icons, or flourishes.",
-      "on_image": "Reactivated\nEBV.\n\nWe see this pattern often in clinic: a flare-up follows a stressor or infection.\n\n1. Screen for active reactivation\n2. Address the viral driver\n3. Rebuild immune tolerance\n\nComment PROTOCOL below — let's talk about your pattern.\n\nElemental Health & Nutrition",
-      "caption": "Most of us carry Epstein-Barr without trouble — but when it reactivates, it can tip an autoimmune flare into overdrive.\n\nWe see this pattern often in clinic: someone's doing well, then a stressor or infection hits, and their symptoms roar back. The viral reactivation is the lever.\n\nHere's the protocol we work through:\n\n**1. Screen for active reactivation** — IgM antibodies and viral capsid antigen tell us if EBV is *active* right now, not just present.\n\n**2. Address the viral driver** — once we know it's active, we can target it: immune support, stress management, sleep architecture. No shortcuts, but it works.\n\n**3. Rebuild immune tolerance** — gut healing, nutrient density, and anti-inflammatory food patterns help reset the immune system's response.\n\nThe goal isn't to 'kill' the virus (it's here to stay) — it's to lower the reactivation trigger and restore your immune resilience.\n\nIf you've noticed flare-ups following stress or illness, this might be worth investigating. Comment PROTOCOL below and let's talk through your pattern.\n\n#AutoimmuneHealth #EBV #FunctionalMedicine #ImmuneResilience #AdelaideClinic",
-      "gmb_caption": "Reactivated EBV often sits behind autoimmune flares. At Elemental Health & Nutrition in Eastwood, Adelaide, we screen for active viral reactivation and work through a three-step protocol to restore immune resilience. If you've noticed a pattern of flares after stress or illness, book an appointment to explore it with us.",
-      "slide_count": 1,
-      "recency_window": "7d",
-      "routing": {
-        "pillar": "education",
-        "day_fit": "Mon/Wed/Fri",
-        "image_need": "none",
-        "face_branded": false,
-        "fb_text_only": true,
-        "gbp_card_required": true,
-        "instagram": {
-          "kind": "image"
-        },
-        "facebook": {
-          "image": null,
-          "text_only": true
-        },
-        "googlebusiness": {
-          "image": "hook_card_required"
-        },
-        "gate1_risk": false,
-        "gate1_note": null
-      }
-    },
-    {
-      "slot": 7,
-      "modelled_on": {
-        "account": "natkringoudis",
-        "score": 530.44,
-        "platform": "instagram",
-        "region": "au",
-        "url": "https://www.instagram.com/p/DghVMPRuhiY/",
-        "post_date": "2026-12-04"
-      },
-      "format": "image",
-      "hook": "humour",
-      "topic": "lab-interpretation",
-      "register": "humour",
-      "has_face": false,
-      "is_text_card": true,
-      "visual_recipe": "Solid mauve-pink background with diagonal wave texture overlay. Centered white sans-serif bold text (approx 48-56pt, medium-heavy weight) spanning 6 lines. Text uses humorous irony about iron deficiency paradox. Minimal branding/domain text at bottom in small white font.",
-      "image_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/940861057_18649748158060131_8185709825626442783_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDYwNzE0MDM2OTQwNjEwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=3jCfLdlCKOEQ7kNvwHddNzw&_nc_oc=Adry1pMeZRa9o0DN8sSlQNHnKOxXUhuJFqtlGXcl0f5mCff1c2C-3WQpx-l4-YisAt0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=yPivlWxJSq6iVZkazh7aUg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVgUA2xo-LnWHADYBLdS2yE6Tbv2Lrzy2-dwXVqPT-0Xg&oe=6B2393E1",
-      "angle": "The confusing world of iron labs—when you feel exhausted but \"normal\" tests come back normal",
-      "build_brief": "Canvas: single square card (1080×1080px), no carousel.\n\nBackground: soft cream (#F5F3F0) with a subtle diagonal wave texture overlay (muted, low-opacity sage #A8C5A0 wave, 5–10% opacity—just enough texture, nothing garish).\n\nLayout & composition (replicating the winner's whitespace and hierarchy):\n- Generous top margin (140px) of cream breathing room.\n- Centred white sans-serif text block occupying the middle 70% of the card (approximately 480–600px wide, leaving equal left/right margins).\n- Text: Satoshi Bold (700), warm charcoal (#2C2C2C) instead of white—ensuring accessibility and clinical warmth against the cream base.\n- Primary headline spans 5–7 lines, ~88–100px relative height per line to ensure legibility without shrinking. Example headline: \"Your iron levels look fine. / Your exhaustion isn't.\" One meaningful word (e.g., \"fine\" or \"exhaustion\") in green #39B54A italic, 700 weight.\n- Supporting line (optional, smaller hierarchy) below in charcoal, ~44–48px relative size, plain Satoshi Medium (500).\n- Bottom 100px: minimal space, small green accent bar (10–15px height, full width), then \"Elemental Health & Nutrition\" in green #39B54A, Satoshi Bold, ~32–36px, centre-aligned. Logo small and unobtrusive (20×20px) top-left of the text.\n\nColour palette:\n- Anchor: green #39B54A (one meaningful word in the headline, the bar, and the brand line).\n- Background: cream #F5F3F0 (warm, clinical, restful).\n- Texture wave: soft sage #A8C5A0 (5–10% opacity, harmonizes with green, adds visual depth without clashing).\n- Text: warm charcoal #2C2C2C (readable, professional, warm).\n- Accents: green only.\n\nFeel: clinical but warm, editorial, grounded—Australian natural palette (cream, sage, charcoal, green). No stock wellness imagery. Clean, dense text hierarchy like the winner, but softer and more accessible in tone.\n\nTypography:\n- Headline: Satoshi Bold (700), ~88–100px relative (line by line), one word in green italic.\n- Supporting line (if used): Satoshi Medium (500), ~44–48px relative.\n- Brand line: Satoshi Bold (700), ~32–36px.\n- Never use Libre Caslon. Never specify sub-36px point sizes.",
-      "design_recipe": "Canvas: single square card (1080×1080px).\n\nBackground: soft cream (#F5F3F0) with a subtle diagonal wave texture overlay in muted sage (#A8C5A0, 5–10% opacity).\n\nLayout (reusable template):\n- Top margin: generous breathing room (~140px).\n- Central text block: 70% card width, centre-aligned, equal left/right margins.\n- Headline (Satoshi Bold 700): spans 5–7 lines, ~88–100px relative height per line. ONE meaningful word in green #39B54A italic. Warm charcoal (#2C2C2C) base text.\n- Supporting line (optional, Satoshi Medium 500): ~44–48px relative height, charcoal.\n- Bottom: 10–15px green #39B54A accent bar (full width), followed by \"Elemental Health & Nutrition\" (Satoshi Bold, green, ~32–36px, centre-aligned). Small unobtrusive logo (20×20px, top-left of brand line).\n\nColour palette (locked):\n- Primary anchor: green #39B54A (highlight word, accent bar, brand line).\n- Background: cream #F5F3F0.\n- Texture: sage #A8C5A0 (soft overlay, low opacity).\n- Text: warm charcoal #2C2C2C.\n\nTypographic hierarchy (locked):\n- Headline: Satoshi Bold (700), ~88–100px relative per line.\n- Supporting: Satoshi Medium (500), ~44–48px relative.\n- Brand: Satoshi Bold (700), ~32–36px.\n\nFeel: clinical-warm, editorial, grounded, Australian-natural palette. Minimal branding, maximum legibility. This template accepts any functional-medicine topic by swapping [headline], [supporting line], and optional [image placeholder].",
-      "on_image": "Your iron levels look fine.\nYour exhaustion isn't.\n\nThat paradox? We see it every week—and it's worth investigating.\n\nElemental Health & Nutrition",
-      "caption": "Here's the thing: \"normal\" iron serum tests often miss the whole picture. Your ferritin, transferrin saturation, and iron-binding capacity tell a much richer story than a simple serum iron number—and fatigue is often the first hint something's worth exploring.\n\nIf you're exhausted and your GP says your iron is fine, it might be time for a functional lens. We dig deeper.\n\nReady to understand what your labs are really saying? Let's chat.\n\n#IronDeficiency #LabInterpretation #FunctionalMedicine #Exhaustion #AdelaideWellness",
-      "gmb_caption": "Exhausted but your iron tests came back \"normal\"? We see this pattern often. A functional approach to iron—looking at ferritin, saturation, and binding capacity—can reveal what standard tests miss. Book an appointment in Eastwood, Adelaide to explore what your labs are really telling you.",
-      "slide_count": 1,
-      "recency_window": "30d",
-      "routing": {
-        "pillar": "education",
-        "day_fit": "Mon/Wed/Fri",
-        "image_need": "still",
-        "face_branded": false,
-        "fb_text_only": false,
-        "gbp_card_required": true,
-        "instagram": {
-          "kind": "image"
-        },
-        "facebook": {
-          "kind": "image",
-          "source": "hook_card"
-        },
-        "googlebusiness": {
-          "image": "hook_card_required"
-        },
-        "gate1_risk": false,
-        "gate1_note": null
-      }
-    },
-    {
-      "slot": 8,
-      "modelled_on": {
-        "account": "function",
-        "score": 14.77,
-        "platform": "instagram",
-        "region": "us",
-        "url": "https://www.instagram.com/p/DgNs4-El1X0/",
-        "post_date": "2026-11-26"
-      },
-      "format": "carousel",
-      "hook": "personal-story",
-      "topic": "longevity",
-      "register": "validation",
-      "has_face": false,
-      "is_text_card": true,
-      "visual_recipe": "Handwritten script in navy blue ink on a cream/beige textured background. Casual, intimate cursive font rendered at medium-large size (approx 40-50% of frame height). Minimal negative space with text centered. Function logo in burnt sienna placed at bottom. No photography, faces, or overlays—purely typographic with organic paper texture.",
-      "image_url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/926787502_18662588593014857_2960191649247676328_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTA4MTUzNjA4MzQwOTY1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=dPrK6EtFRCMQ7kNvwFXrZvF&_nc_oc=AdoMrFY0C60bol3vC4OWO4PsrZ-Vs5uDuyPBrQsdRYP6dsC5OJm1_m5RwbQahIISqTcmmgqwgPnZMkptFqXY-YWc&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=mmjjGb4LqABOTYpG6ckPkw&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUkL7n2Y9_eR3CTq5ZoPI0lfWQQL_LD3w6XvF9N22UQ0g&oe=6B23B6CB",
-      "angle": "The quiet power of feeling truly held: how belonging shapes how long we live well.",
-      "build_brief": "Canvas: single-slide carousel (or adapts to static square card, 1080×1080px).\n\nBackground: warm cream (#F5F1ED or similar soft natural linen tone) with a subtle organic texture overlay (fine linen weave, paper grain, or natural fabric pattern at ~5% opacity — warmth without clutter).\n\nComposition & hierarchy:\n- Handwritten-style serif or flowing body-text treatment (Satoshi Medium, NOT script—simulate warmth through generous letterspacing and line-height, rendered at ~48-54px on a 1080 canvas for headline words, ~44-48px for supporting lines).\n- Headline: ONE meaningful word in green #39B54A (italic, Satoshi Bold 700), rest in warm charcoal (#2C2C2C). Example: \"The *longevity* we don't measure: connection.\"\n- Textblock centered vertically and horizontally, single justified or centre-aligned column, 60–70% of frame width; ample whitespace above and below (top margin ~15%, bottom margin ~20%).\n- No photography, faces, or overlays—purely typographic, mirroring the winner's intimate, handmade feel.\n- Small EHN logo (or \"EH\" lockup) in soft sage or muted teal accent colour, placed discreetly at bottom-right corner (20–30px height, ~8% opacity if needed for subtlety).\n- Close line \"Elemental Health & Nutrition\" in green #39B54A, Satoshi Bold, ~32–36px, positioned at bottom center (or bottom-right), 2–3 lines of breathing room above.\n\nColour palette:\n- Primary anchor: green #39B54A (the one italicised word + close line + logo accent).\n- Secondary: warm cream background + muted sage or soft teal accent (logo, optional underline or border flourish).\n- Text: charcoal (#2C2C2C) for body, green for highlights.\n- NO burnt sienna, navy, or competitor's exact tones. Feel: calm, clinical, belonging-centred.\n\nOverall feel: intimate, typographic, clinician-credible. The layout mirrors the winner's handwritten warmth but rendered in EHN's grounded editorial voice and green-anchored palette. No jargon, no product plugs—validation and belonging.",
-      "design_recipe": "Canvas: single-slide square card (1080×1080px), or adapts to vertical reel cover (1080×1920px).\n\nReusable layout shell:\n- Background: warm, soft neutral (cream, linen, or pale greige) with optional fine organic texture overlay (~5% opacity for depth without clutter).\n- Textblock: centre-aligned, single column, 60–70% frame width, vertically centred. Ample whitespace (top ~15%, bottom ~20% for logo/close line).\n- Hierarchy:\n  - [Headline]: Satoshi Bold 700, ~48–54px, one meaningful word in green #39B54A italic, rest in warm charcoal (#2C2C2C). Keep headline to ~6–8 words max.\n  - [Supporting line/subheading]: Satoshi Medium 500, ~44–48px, charcoal or muted secondary colour (sage, soft teal), emphasizes the topic without clutter.\n  - [Body copy, if used]: Satoshi Medium 500, ~40–44px, charcoal, 1.6+ line-height for breathing room.\n- Accent colour: one muted, harmonious secondary (sage, soft teal, warm grey-blue, muted terracotta) used sparingly for logo or optional border flourish—never clashes with green.\n- Logo placement: small EHN lockup or \"EH\" mark, bottom-right or bottom-centre, ~20–30px height, in logo brand colour or muted secondary accent.\n- Close line: \"Elemental Health & Nutrition\", green #39B54A, Satoshi Bold, ~32–36px, bottom-centre, 2–3 lines of breathing room above.\n\nMood & feel:\n- Typographic, intimate, clinician-grounded. Validation-register (warm, belonging-centred, not prescriptive).\n- NO photography, faces, or stock imagery—purely text-based to maintain focus and intimacy.\n- Organic texture (linen, paper grain) for warmth; muted, complementary palette that always anchors to EHN green.\n- Render copy short so all type sits >=36px (body >=40px); if topic copy is long, shorten rather than shrink.\n\nThis template works for any EHN longevity, belonging, or functional-medicine topic: swap [headline], [supporting line], and [body copy] while keeping the layout, colour scheme, and typographic hierarchy locked.",
-      "on_image": "Slide 1 (or single card):\n\nHeadline: \"The *longevity* we don't measure\"\n\nSupporting line: \"Connection shapes how long we live well.\"\n\nBody (optional): \"The friend who shows up. The family who understands without asking. The practitioner who listens.\n\nThese are the holds that add years.\"\n\nClose line: \"Elemental Health & Nutrition\"",
-      "caption": "Sometimes the most powerful medicine isn't what we swallow—it's who we share the table with.\n\nLongevity research keeps shining a light on what our grandmothers knew: we're wired to belong. Deep friendships, trusted community, people who understand your story without you having to explain—these aren't luxuries. They're measurable, biological pillars of health.\n\nAt Elemental, we listen to the whole picture. That includes the relationships that hold you up. If you'd like to explore how connection fits into your wellness journey, we're here.\n\nWhat relationships matter most to yours?\n\n#longevity #functionalhealth #belongingmatters #wellnessjourney #AdelaideWellness",
-      "gmb_caption": "Connection is a cornerstone of longevity—and we explore it as part of your whole-health picture at Elemental Health & Nutrition in Eastwood, Adelaide. Book an appointment to discover how your lifestyle, relationships, and choices shape your long-term wellbeing.",
-      "slide_count": 1,
-      "recency_window": "30d",
-      "routing": {
-        "pillar": "trust",
-        "day_fit": "Sat",
-        "image_need": "still",
-        "face_branded": false,
-        "fb_text_only": false,
-        "gbp_card_required": true,
-        "instagram": {
-          "kind": "slides",
-          "slides": 1
-        },
-        "facebook": {
-          "kind": "image",
-          "source": "hook_card"
-        },
-        "googlebusiness": {
-          "image": "hook_card_required"
-        },
-        "gate1_risk": false,
-        "gate1_note": null
-      }
-    },
-    {
-      "slot": 9,
-      "modelled_on": {
-        "account": "drdanielamen",
-        "score": 8.68,
-        "platform": "facebook",
-        "region": "us",
-        "url": "https://www.facebook.com/reel/2512601199563514/",
-        "post_date": "2026-12-08"
-      },
-      "format": "reel/video",
-      "hook": "stat-drop",
-      "topic": "mental-health",
-      "register": "fear/urgency",
-      "has_face": true,
-      "is_text_card": false,
-      "visual_recipe": "Talking-head format: male presenter in navy t-shirt, seated indoors with office background (windows, plants, framed pictures). Bold white text overlay on chest reads \"ADHD Tied to Higher Risk of Dementia, new study finds\" in sans-serif font. Direct camera gaze, conversational posture creates authority and engagement for stat-driven health claim.",
-      "image_url": "https://scontent.xx.fbcdn.net/v/t51.71878-10/951703471_1208104365122559_4078816056055177446_n.jpg?stp=dst-jpg_tt6&cstp=mx640x1136&ctp=p296x100&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=hZ-C1nM8UUcQ7kNvwEIKKz-&_nc_oc=AdqfIQWv3Udu3cCyY-2OlD_1iD0gGHXBO-GXrxNQ9kFMl57z9lnWV6ix3XmzRalavtTJfwcqKinmOImU1KAJyBxZ&_nc_zt=23&_nc_ht=scontent.fmem1-1.fna&_nc_gid=hkDq4L6cW1ZUZMIZ4sWvzQ&_nc_ss=70389&oh=00_AQXGgM1F4v2tA63elvZoOjaeBssnjsiWaQTXXBO2mWmhLA&oe=6B23B5B4",
-      "angle": "Gut-brain axis: how digestive health shapes mood, focus and mental resilience",
-      "build_brief": "Format: Reel/video hook card (single frame, talking-head style).\n\nCanvas: 1080 × 1920px vertical reel cover.\n\nComposition (replicating the winner's layout exactly):\n- Seated presenter (EHN clinician, warm neutral clothing — olive or sage tones, not navy) in calm clinical setting (desk/window background, soft natural light, one plant visible — grounded, not corporate).\n- Direct camera gaze, conversational posture — authority + approachability.\n- Bold text overlay positioned on upper-centre/chest area (mirroring the winner's placement), using Satoshi Bold 700 at ~95–110px relative scale.\n- Text reads: \"Gut *bacteria* shapes your mental health\" (one meaningful word — \"*bacteria*\" — rendered in EHN green #39B54A italic or complementary sage-teal accent; the rest in charcoal or white for contrast).\n- Whitespace: generous, clean — no clutter, hierarchy mirrors the competitor's stat-drop format (hook lands fast, visual authority is the clinician's presence + the bold claim).\n- Supporting subline below (smaller hierarchy, Satoshi Medium 500, ~40–50px): \"The microbiome-mood connection matters\" — charcoal or soft grey, readable but secondary.\n\nColour palette (EHN green-anchored, never the competitor's navy + white):\n- Primary visual anchor: EHN green #39B54A (the word \"*bacteria*\" in italic green, creates the brand lock instantly).\n- Background: soft warm cream or pale sage (complements green, feels calm, never pure white or black).\n- Text hierarchy: charcoal (#2C2C2C) for main text, with green accent; if background is cream, white can be a secondary text layer for depth.\n- Overall mood: clinical-warm, editorial, grounded — Australian natural palette (sage, cream, soft grey-green tones), never stock wellness clichés.\n\nLegibility locks:\n- Headline: Satoshi Bold, ~95–110px relative (one word italic green).\n- Subline: Satoshi Medium, ~40–50px relative.\n- All text >=36px minimum; no sub-36px rendering.\n- Shorten copy ruthlessly — if the reel frame feels crowded, strip to 2–3 words per line.\n\nBranding:\n- Small EHN logo lockup (bottom-left or centre-bottom, unobtrusive, cream/charcoal, ~50–80px width).\n- Close line: \"Elemental Health & Nutrition\" (green text, Satoshi Bold 500, ~36px, bottom-right or centre-bottom).\n- No suburb name on the reel card.\n\nFinal feel: Calm authority + stat-drop urgency (matching the winner's hook register), but rendered in EHN's clinical-warm green palette. The clinician's presence + green text anchor = instant brand recognition.",
-      "design_recipe": "Reusable EHN Reel Hook Template (topic-agnostic):\n\nCanvas: 1080 × 1920px vertical reel cover.\n\nLayout (fixed structure, replicable across all health topics):\n- Talking-head format: seated clinician in calm interior setting (soft natural light, one plant/desk element, window suggested in background). Direct camera gaze, conversational posture.\n- Text overlay positioned on upper-centre/chest area, Satoshi Bold 700 at ~95–110px relative scale.\n- Overlay structure: \"[Hook claim]\" with ONE meaningful word in EHN green #39B54A italic (rest in charcoal or white).\n- Subline below (Satoshi Medium 500, ~40–50px): \"[Supporting phrase or stat]\" in charcoal or soft grey.\n- Whitespace: generous, hierarchy-led (hook lands fast; clinician presence + bold text = authority).\n\nColour palette (EHN green-anchored, flexible by topic):\n- Primary anchor: EHN green #39B54A (applied to one meaningful word in italic, or as a thin accent bar/underline).\n- Background: soft warm cream, pale sage, or muted soft grey-blue (complements green, calms the frame, never pure black/white or clashing secondary colours like purple/neon).\n- Text hierarchy: charcoal (#2C2C2C) for primary text; green italic accent; white as secondary layer if cream background.\n- Mood by topic: clinical warmth, editorial grounding, Australian natural tones (sage, cream, soft grey-greens).\n\nLegibility locks (hard floors, 1080 canvas):\n- Headline: Satoshi Bold 700, ~95–110px relative (one word italic green, rest charcoal/white).\n- Subline: Satoshi Medium 500, ~40–50px relative.\n- All text >=36px minimum; no sub-36px rendering.\n- Rule: shorten copy, never shrink font. Max 2–3 words per line on headline; short phrase on subline.\n\nBranding (fixed, all reel hooks):\n- EHN logo lockup: small, unobtrusive (bottom-left or centre-bottom, cream/charcoal, ~50–80px width).\n- Close line: \"Elemental Health & Nutrition\" (green text, Satoshi Bold 500, ~36px, bottom-right or centre-bottom).\n- No suburb name on card.\n\nReusable across topics: Mental health, digestion, immunity, sleep, hormones, stress, inflammation, energy, etc. Same layout, same colour anchor (green), same hierarchy — only the words, stat, and clinician's styling flex.",
-      "on_image": "Slide 1 (single reel frame):\nHeadline (on clinician's chest area): \"Gut *bacteria* shapes your mental health\" (word \"*bacteria*\" in EHN green #39B54A italic; rest in charcoal)\nSubline (below): \"The microbiome-mood connection matters\" (Satoshi Medium, charcoal, ~40–50px relative)\nLogo + close: Small EHN logo (bottom-left) + \"Elemental Health & Nutrition\" in green (bottom-right, Satoshi Bold 500)",
-      "caption": "Your gut isn't just digesting — it's chatting with your brain. The microbiome produces neurotransmitters like serotonin and GABA, the very messengers that regulate mood, focus and anxiety. When dysbiosis takes hold, the conversation breaks down, and mental fog, low mood and restlessness can follow.\n\nThat's why functional medicine doesn't treat the brain in isolation. We look at the gut first. A simple stool assessment, targeted dietary tweaks, and strategic supplementation can restore the microbiome-brain axis and help you feel like yourself again.\n\nIf brain fog, anxiety or low energy feel like your baseline, let's talk about what's happening downstream. Book a free discovery call.\n\n#GutBrainAxis #MicrobiomeMentalHealth #FunctionalMedicine #MentalWellness #AdaHealthClinic",
-      "gmb_caption": "Your gut and brain are in constant conversation — and when your microbiome is out of balance, your mental health suffers. We assess the gut-brain axis and restore digestive balance to help you feel clearer, calmer and more focused. Book an appointment in Eastwood, Adelaide today.",
-      "slide_count": null,
-      "recency_window": "7d",
       "routing": {
         "pillar": "education",
         "day_fit": "Mon/Wed/Fri",
@@ -495,34 +493,34 @@
     {
       "slot": 10,
       "modelled_on": {
-        "account": "drmarkhyman",
-        "score": 11.78,
+        "account": "natkringoudis",
+        "score": 476.57,
         "platform": "instagram",
-        "region": "us",
-        "url": "https://www.instagram.com/p/Dgq4tB6BLPr/",
-        "post_date": "2026-12-08"
+        "region": "au",
+        "url": "https://www.instagram.com/p/DghVMPRuhiY/",
+        "post_date": "2026-12-04"
       },
       "format": "image",
-      "hook": "myth-bust",
-      "topic": "sleep",
-      "register": "validation",
-      "has_face": true,
-      "is_text_card": false,
-      "visual_recipe": "Circular headshot portrait (tan/beige background) of a smiling male professional in top-left with name and verified badge, followed by two text blocks in heavy black sans-serif (medium to large font) on clean white background. First block is the main permission-granting statement, second is a smaller supporting statement. High contrast, minimal design with breathing room around text.",
-      "image_url": "https://scontent-det1-1.cdninstagram.com/v/t51.82787-15/946619007_18654120868033109_3784125387989740703_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NzI5NjYwMDE3NDAxNTQ2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=BPEhlN8n-AkQ7kNvwGCp7le&_nc_oc=AdpX3tFgXED3PvLVKX3K-OsZALj4fUcNNEUcnLGzx3ysi9xr-3yFEKnxsuAt7GSm-OuloMw6Cj21AYo4nW3Lwqsc&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=OCvEr27LzNwgaOWJpmEMKQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXmWIFVxmYSKXr0euBvFnXKrMnTiWoI-zgkDvCyn_jERg&oe=6B2395B7",
-      "angle": "Winter sleep disruption is a clinical pattern, not a character flaw — here's what's really happening.",
-      "build_brief": "Canvas: 1080 × 1350px square card (vertical format).\n\nBackground: Soft cream (#F5F3F0) top half transitioning to warm white (#FAFAF8) for breathing room.\n\n**Top-left portrait section:**\nCircular headshot (200px diameter) of a warm, credible EHN clinician (or founder) in a soft sage or cream-toned background. Place in top-left corner with 60px margin. Overlay a small verified checkmark in EHN green #39B54A (12px) next to their name. Name + credential (e.g., \"Sarah M. | Functional Medicine Practitioner\") in Satoshi Medium, 36px, charcoal, sits directly below the circle with 20px breathing room.\n\n**Main content block:**\nStarting 300px from top, centre-left on the cream field. Headline in Satoshi Bold, ~95px, charcoal, with ONE meaningful word (\"sleep\" or \"disrupted\") in EHN green #39B54A italic. Headline should read something like \"Winter *disrupts* your sleep — and that's biology.\"\n\nBelow headline: 40px breathing space.\n\n**Permission-granting statement:**\nSatoshi Medium, 40px, charcoal, 2–3 short lines maximum. E.g.: \"Shorter days, lower light, and cold stress shift your circadian rhythm. It's not weakness. It's your nervous system adapting to seasonal pressure.\"\n\n40px breathing space.\n\n**Supporting statement:**\nSatoshi Medium, 36px, muted teal or sage accent (#7BA89F or similar warm-grey-blue that harmonizes with green), 1–2 lines. E.g.: \"Understanding what's happening is the first step to sleeping better.\"\n\n**Visual anchor:**\nA small, minimalist illustration (60–80px) of a moon or sleep-stage icon in EHN green #39B54A, placed subtly in the bottom-right corner of the cream field.\n\n**Bottom branding bar:**\nWhite footer bar (120px height) with \"Elemental Health & Nutrition\" in Satoshi Medium, 32px, EHN green #39B54A, left-aligned with 40px margin. No suburb name. Small EHN logo lockup (if available) in top-right of footer, 50px wide, monochrome charcoal.\n\n**Overall feel:** Clinical validation (the clinician's presence anchors trust), warm permission-granting, minimal design, abundant whitespace, green visual anchor that feels intentional and grounded — not wellness-cliché.",
-      "design_recipe": "**Reusable template: Clinician-Validated Permission Card**\n\nCanvas: 1080 × 1350px square (vertical).\n\nBackground: Soft cream top half (#F5F3F0), transitioning to warm white (#FAFAF8) for breathing room and legibility.\n\n**Portrait + credential anchor (top-left):**\nCircular headshot portrait (200px diameter) on a soft complementary background (cream, sage, or pale grey-blue). Position top-left with 60px margin. Overlay verified checkmark in EHN green #39B54A (12px). Name + title in Satoshi Medium, 36px, charcoal, 20px below circle.\n\n**Main messaging hierarchy (centre-left, starting 300px from top):**\n- Headline: Satoshi Bold, ~95px, charcoal, ONE meaningful word in EHN green #39B54A italic. \n- 40px breathing space.\n- **[Main permission statement]**: Satoshi Medium, 40px, charcoal, 2–3 short lines. Must validate the reader's experience, name the clinical pattern.\n- 40px breathing space.\n- **[Supporting statement]**: Satoshi Medium, 36px, in a complementary accent (sage, teal, warm grey-blue — colours that harmonize with EHN green #39B54A, never clash). 1–2 lines. Signals next step (understanding, action, normalcy).\n\n**Visual anchor:**\nSmall icon or illustration (60–80px) in EHN green #39B54A, placed discreetly in the lower-right of the main content area. Reinforces green as the dominant visual thread.\n\n**Bottom branding bar:**\nWhite footer (120px), \"Elemental Health & Nutrition\" in Satoshi Medium, 32px, EHN green #39B54A, left-aligned (40px margin). Small EHN logo (50px, monochrome charcoal) top-right corner of footer. No suburb name on card.\n\n**Colour palette lock:**\n- Primary anchor: EHN green #39B54A (headline word + icon + branding).\n- Secondary/accent: Sage, teal, soft grey-blue, or warm neutral that harmonizes with green (never clashes — no purple, pink, orange, neon).\n- Background: Cream, white, or muted neutral; abundant whitespace.\n- Text: Charcoal on light background (high contrast, clinical legibility).\n\n**Typography lock:**\n- Satoshi Bold (headline, 95px+ for main word).\n- Satoshi Medium (body, supporting, branding — all >= 36px).\n- Never sub-36px on-card text; shorten copy if needed.\n\n**Overall register:**\nValidation + permission + clinical grounding. Clinician portrait builds trust. Whitespace and hierarchy signal professionalism. Green anchor and muted palette harmonize with EHN brand identity — editorial, warm, grounded, never stock-wellness.",
-      "on_image": "**Slide/Card (single image):**\n\n**Headline:** \"Winter *disrupts* your sleep — and that's biology\"\n\n**Main permission-granting statement:** \"Shorter days, lower light, and cold stress shift your circadian rhythm. It's not weakness. It's your nervous system adapting to seasonal pressure.\"\n\n**Supporting statement:** \"Understanding what's happening is the first step to sleeping better.\"\n\n**Clinician name/credential (below portrait):** \"Dr [Name] | Functional Medicine Practitioner [Verified]\"\n\n**Footer branding:** \"Elemental Health & Nutrition\"",
-      "caption": "Winter sleep disruption isn't a personal failing — it's a clinical pattern. When daylight drops and temperatures fall, your circadian rhythm naturally shifts. Your nervous system is working overtime to adapt. \n\nUnderstanding what's actually happening (rather than blaming yourself) is where better sleep starts. If you're waking earlier, sleeping lighter, or struggling to wind down during the dark months, you're responding to real seasonal stress — and that's something we can address.\n\nIf winter sleep feels like a yearly battle, let's work out what's driving it.\n\nBook an appointment with us — we're here to help you sleep through the season.\n\n#SleepWellness #FunctionalMedicine #WinterHealth #SleepSupport #AdelaideClinician",
-      "gmb_caption": "Winter sleep disruption is a nervous-system pattern, not a personal failing. If shorter days and colder nights are affecting your sleep, let's work out what's really happening. Book an appointment in Eastwood, Adelaide — we specialise in functional sleep support through the dark months.",
+      "hook": "personal-story",
+      "topic": "lab-interpretation",
+      "register": "humour",
+      "has_face": false,
+      "is_text_card": true,
+      "visual_recipe": "Solid rose/coral pink background (#E85A7F) with diagonal wave/fabric texture overlay. Large, bold white sans-serif text (heavy weight, ~60-70pt) centered in frame, delivering a relatable personal observation about iron deficiency and unwanted facial hair growth. Website URL (natkringoudis.com) in smaller white text at bottom. No faces, photography, or imagery—pure typography on color.",
+      "image_url": "https://instagram.fric1-1.fna.fbcdn.net/v/t51.71878-15/945605788_1681191070721771_983963981786938853_n.png?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDYwNzE0MDM2OTQwNjEwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=JTpAcE1nqq8Q7kNvwEp3oBY&_nc_oc=AdqXmMVBJxhyLXLnW4MnMtMI7AxMxr-bKJZnBRTcvpIVS-iwY6vYCTVjZUO8pxDTneA&_nc_zt=23&_nc_ht=instagram.fric1-1.fna&_nc_gid=ZGnmkaHcaVsZiEiHjbozZQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQW9d8lP3ZlW1_Bc5DE4ZBzQN64QyHmUGvRSrWwphUSDxw&oe=6B2D0280",
+      "angle": "Why your blood iron and your mood might be more connected than you think — a lab-reading story.",
+      "build_brief": "Canvas: single square card (1080×1080px), vertical composition. Background: warm cream (#F5F3F0) with a subtle diagonal wave texture overlay (soft, organic, never harsh). Primary visual anchor: EHN green #39B54A appears as a vertical accent bar or geometric frame element (left or right edge, ~80–120px wide) anchoring the entire composition. Headline: Satoshi Bold, ~95–110px, one meaningful word in green #39B54A italic (\"Iron\", \"Mood\", or \"Connected\") to split the visual weight; remaining headline in charcoal (#2C2C2C). Hierarchy: headline dominates centre-left or centre-right of frame, leaving generous whitespace around it (mirror the winner's bold, spare typography). Body copy: Satoshi Medium, 40px minimum, in charcoal, 2–3 short lines max (e.g., \"Your ferritin tells more than you think\" / \"Fatigue. Mood dips. Brain fog.\" / \"Lab work, unmasked.\"). No photography, no faces. Close line: \"Elemental Health & Nutrition\" in Satoshi Medium, ~36px, green #39B54A or charcoal, positioned at bottom right or centre-bottom. Overall feel: clinical, warm, typographic-led; diagonal texture adds organic softness without clutter. The green bar or frame must feel like the structural anchor—intentional, not decorative. Legibility: all headline text >=95px, body >=40px; no text below 36px. The composition breathes; whitespace is as important as the type.",
+      "design_recipe": "Canvas: single square card (1080×1080px), vertical layout. Background: warm, neutral palette (cream, soft grey-beige, or muted warm white) with a subtle diagonal wave or fabric texture overlay (organic, soft, never harsh or photographic). Primary visual anchor: EHN green #39B54A as a vertical accent bar or geometric frame element (~80–120px) positioned left or right edge, anchoring the entire card—this is the design's structural heartbeat. Headline: Satoshi Bold, ~95–110px, with ONE meaningful word in green #39B54A italic and the rest in charcoal (#2C2C2C). Headline sits centre-left, centre, or centre-right with large surrounding whitespace (spare, bold, typographic). Body copy: Satoshi Medium, minimum 40px, charcoal, 2–3 short lines maximum. No photography, faces, or illustrative imagery—pure typography + colour + texture. Close line: \"Elemental Health & Nutrition\" in Satoshi Medium, ~36px, green #39B54A or charcoal, bottom-right or centre-bottom. Overall mood: clinical-warm, editorial, grounded; the green bar feels intentional and structural, not decorative. Legibility floor: headline >=95px, body >=40px, all other text >=36px. Whitespace is compositional.",
+      "on_image": "Slide (single card): \"Your iron levels shape more than you realise. | Fatigue. Mood swings. Brain fog. | Lab work, *unmasked* | Elemental Health & Nutrition\"",
+      "caption": "Iron deficiency doesn't always announce itself loudly—sometimes it whispers through mood dips, fatigue, or stubborn brain fog. Your ferritin (iron storage) is one of the first things we check in functional medicine, because the picture it paints is so often missed. We've seen patients feel 100% better once their iron is properly supported. The lab work is never just a number; it's a conversation with your body. If you've been feeling off and your GP's standard bloods look \"normal\", it might be time to dig deeper. Book in for a consultation to unpack what your labs are really telling us. 💚\n\n#FunctionalMedicine #LabInterpretation #IronDeficiency #AdelaideFunctional #WellnessClinic",
+      "gmb_caption": "Iron deficiency often hides behind fatigue, mood swings, and brain fog—yet standard labs might miss it. At Elemental Health & Nutrition in Eastwood, Adelaide, we dig deeper into what your blood work is really telling you. Book an appointment to explore your lab results with a fresh clinical lens.",
       "slide_count": 1,
-      "recency_window": "7d",
+      "recency_window": "30d",
       "routing": {
-        "pillar": "education",
-        "day_fit": "Mon/Wed/Fri",
+        "pillar": "trust",
+        "day_fit": "Sat",
         "image_need": "still",
-        "face_branded": true,
+        "face_branded": false,
         "fb_text_only": false,
         "gbp_card_required": true,
         "instagram": {
